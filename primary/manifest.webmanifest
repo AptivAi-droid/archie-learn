@@ -1,0 +1,12 @@
+{
+  "name": "Archie Learn Primary",
+  "short_name": "Archie Primary",
+  "description": "Reading and maths practice for primary school learners. Grade 3 pilot.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ee",
+  "theme_color": "#1b5a8a",
+  "lang": "en",
+  "icons": [{ "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

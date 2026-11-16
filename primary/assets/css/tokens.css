@@ -1,0 +1,81 @@
+/* Archie Learn Primary · design tokens (single source of truth; rules reference these by name).
+ * Hex, not OKLCH, on purpose: older low-cost Android browsers do not parse oklch() and would
+ * lose every colour. Contrast pairs were checked against WCAG 2.2 AA (see docs/primary/accessibility.md). */
+:root {
+  --color-paper: #fbf7ee;
+  --color-surface: #ffffff;
+  --color-surface-2: #f1ece0;
+  --color-ink: #1d2433;
+  --color-ink-soft: #4a5365;
+  --color-line: #6b7385;
+  --color-accent: #1b5a8a;
+  --color-accent-ink: #ffffff;
+  --color-accent-soft: #dcebf6;
+  --color-good-bg: #e1f2e4;
+  --color-good-line: #23683a;
+  --color-try-bg: #fdefd2;
+  --color-try-line: #7a5200;
+  --color-warn-bg: #fbe4e1;
+  --color-warn-line: #8f2318;
+  --color-focus: #1d2433;
+  --color-focus-halo: #ffffff;
+  --color-block: #1b5a8a;
+  --color-block-2: #c9dff0;
+
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --font-serif: Georgia, "Noto Serif", "Times New Roman", serif;
+  --font-wide: Verdana, Tahoma, "DejaVu Sans", sans-serif;
+  --font-current: var(--font-body);
+
+  --text-scale: 100%;
+  --text-sm: 0.9rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.35rem;
+  --text-xl: 1.7rem;
+  --text-2xl: 2.1rem;
+  --leading: 1.6;
+  --tracking: 0;
+  --word-gap: 0;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --rule: 2px;
+  --target: 3rem;
+  --measure: 34rem;
+  --dur: 120ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+:root[data-contrast="high"] {
+  --color-paper: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #ffffff;
+  --color-ink: #000000;
+  --color-ink-soft: #000000;
+  --color-line: #000000;
+  --color-accent: #00264d;
+  --color-accent-soft: #ffffff;
+  --color-good-bg: #ffffff;
+  --color-good-line: #003d14;
+  --color-try-bg: #ffffff;
+  --color-try-line: #4d3300;
+  --color-warn-bg: #ffffff;
+  --color-warn-line: #660000;
+  --color-block: #000000;
+  --color-block-2: #ffffff;
+  --rule: 3px;
+}
+
+:root[data-text="2"] { --text-scale: 118%; }
+:root[data-text="3"] { --text-scale: 137%; }
+:root[data-spacing="wide"] { --leading: 1.95; --tracking: 0.05em; --word-gap: 0.14em; }
+:root[data-font="serif"] { --font-current: var(--font-serif); }
+:root[data-font="wide"] { --font-current: var(--font-wide); }

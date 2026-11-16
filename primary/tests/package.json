@@ -1,0 +1,13 @@
+{
+  "name": "archie-learn-primary-tests",
+  "private": true,
+  "type": "module",
+  "description": "Test-only tooling for the primary client. The client itself has no build step and no runtime dependencies.",
+  "scripts": {
+    "test:unit": "node --test unit.test.mjs",
+    "test:e2e": "node --test --test-concurrency=1 e2e.test.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2"
+  }
+}
