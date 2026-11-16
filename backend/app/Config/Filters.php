@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Config;
 
 use App\Filters\ApiAuthFilter;
+use App\Filters\LearnerAuthFilter;
 use App\Filters\RoleFilter;
 use App\Filters\ThrottleFilter;
 use CodeIgniter\Config\Filters as BaseFilters;
@@ -42,6 +43,7 @@ class Filters extends BaseFilters
         'api-auth'      => ApiAuthFilter::class,
         'role'          => RoleFilter::class,
         'throttle'      => ThrottleFilter::class,
+        'learner-auth'  => LearnerAuthFilter::class,
     ];
 
     /**

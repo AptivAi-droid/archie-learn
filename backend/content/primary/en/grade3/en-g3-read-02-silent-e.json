@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-read-02-silent-e",
+  "version": 1,
+  "grade": 3,
+  "subject": "reading",
+  "language": "en",
+  "order": 2,
+  "title": "The e at the end",
+  "learner_goal": "I can read words that end with a silent e.",
+  "objective": "Read and build words with the long vowel plus silent e pattern (a-e, i-e, o-e, u-e) and tell them apart from short vowel words.",
+  "skill": "reading.decoding.silent_e",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), English Home Language, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Reading and Phonics",
+    "topic": "Phonics: long vowel sounds with silent e (split digraphs)",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": true,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 8,
+  "adult_support": [
+    "Write a short word such as kit on paper. Add an e and read both words together: kit, kite.",
+    "Praise the trying, not only the right answer. Mistakes show which pattern to practise next."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "A quiet e changes the word",
+      "text": [
+        "Some words end with an e that makes no sound.",
+        "The quiet e tells the other vowel to say its name.",
+        "cap becomes cape. The a now says its name.",
+        "kit becomes kite. The i now says its name."
+      ],
+      "examples": [
+        "cap - cape",
+        "kit - kite",
+        "hop - hope",
+        "tub - tube"
+      ]
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I read a word",
+      "lines": [
+        "The word is: made",
+        "I see an e at the end. It is quiet.",
+        "So the a says its name.",
+        "I blend the sounds: m, then a saying its name, then d. Made!"
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? Tim flies a ___ in the wind.",
+        "answer": "kite",
+        "hints": [
+          "One word ends with a quiet e. Read both words slowly.",
+          "You fly a kite. Kite has a quiet e at the end."
+        ],
+        "feedback": {
+          "correct": "Yes. kit with a quiet e is kite.",
+          "reveal": "The word is kite. The e is quiet and the i says its name."
+        },
+        "options": [
+          "kit",
+          "kite"
+        ]
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "build",
+        "prompt": "Build the word for something sweet you eat at a birthday party.",
+        "answer": [
+          "c",
+          "a",
+          "k",
+          "e"
+        ],
+        "hints": [
+          "This word ends with a quiet e.",
+          "c, a, k, e. The e goes last."
+        ],
+        "feedback": {
+          "correct": "Yes. c - a - k - e makes cake.",
+          "reveal": "The word is cake: c, a, k, e."
+        },
+        "tiles": [
+          "k",
+          "e",
+          "c",
+          "a"
+        ]
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? I ___ you get well soon.",
+        "answer": "hope",
+        "hints": [
+          "Read both words. Which one makes sense in the sentence?",
+          "I hope you get well. Hope has a quiet e."
+        ],
+        "feedback": {
+          "correct": "Yes. hop with a quiet e is hope.",
+          "reveal": "The word is hope. The o says its name."
+        },
+        "options": [
+          "hop",
+          "hope"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Add a quiet e to pin. Which word do you get?",
+        "answer": "pine",
+        "hints": [
+          "Keep the letters p, i, n and put e at the end.",
+          "p - i - n - e makes pine. A pine is a kind of tree."
+        ],
+        "feedback": {
+          "correct": "Yes. pin with a quiet e is pine.",
+          "reveal": "The word is pine: p, i, n, e."
+        },
+        "options": [
+          "pane",
+          "pine",
+          "pin"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? I drink from a ___.",
+        "answer": "cup",
+        "hints": [
+          "Not every answer has a quiet e. Read both words.",
+          "You drink from a cup. Cup has a short u."
+        ],
+        "feedback": {
+          "correct": "Yes. You drink from a cup. No quiet e this time.",
+          "reveal": "The word is cup. A cube is a shape, like a block."
+        },
+        "options": [
+          "cup",
+          "cube"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? Mom ___ a pot of soup.",
+        "answer": "made",
+        "hints": [
+          "Read both words. Which one makes sense?",
+          "Mom made soup. Made has a quiet e."
+        ],
+        "feedback": {
+          "correct": "Yes. mad with a quiet e is made.",
+          "reveal": "The word is made. The a says its name."
+        },
+        "options": [
+          "mad",
+          "made"
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? The sun will ___ today.",
+        "answer": "shine",
+        "hints": [
+          "One word has a quiet e at the end.",
+          "The sun will shine. A shin is part of your leg."
+        ],
+        "feedback": {
+          "correct": "Yes. shin with a quiet e is shine.",
+          "reveal": "The word is shine. The i says its name."
+        },
+        "options": [
+          "shin",
+          "shine"
+        ]
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "build",
+        "prompt": "Build the word for something you can skip with.",
+        "answer": [
+          "r",
+          "o",
+          "p",
+          "e"
+        ],
+        "hints": [
+          "This word ends with a quiet e.",
+          "r, o, p, e. The e goes last."
+        ],
+        "feedback": {
+          "correct": "Yes. r - o - p - e makes rope.",
+          "reveal": "The word is rope: r, o, p, e."
+        },
+        "tiles": [
+          "p",
+          "r",
+          "e",
+          "o"
+        ]
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? I ___ my cap on my bed.",
+        "answer": "hid",
+        "hints": [
+          "Not every answer has a quiet e. Read both words.",
+          "I hid my cap. To hide is the word with a quiet e."
+        ],
+        "feedback": {
+          "correct": "Yes. I hid my cap. No quiet e this time.",
+          "reveal": "The word is hid. Hide has the quiet e."
+        },
+        "options": [
+          "hid",
+          "hide"
+        ]
+      }
+    }
+  ]
+}

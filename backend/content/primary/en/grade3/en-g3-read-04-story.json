@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-read-04-story",
+  "version": 1,
+  "grade": 3,
+  "subject": "reading",
+  "language": "en",
+  "order": 4,
+  "title": "Reading a story for meaning",
+  "learner_goal": "I can read a story and answer questions about it.",
+  "objective": "Read a short story independently and answer literal, sequencing and simple inferential questions about characters, setting and events.",
+  "skill": "reading.comprehension.story",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), English Home Language, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Reading and Phonics",
+    "topic": "Reading comprehension: answering questions on a text read independently",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 12,
+  "adult_support": [
+    "After reading, ask your child to tell you the story in their own words before answering questions.",
+    "Ask one \"why do you think\" question. There can be more than one sensible answer; ask what in the story makes them think so.",
+    "If reading the story alone is hard today, read it together. That still builds understanding."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Good readers go back and look",
+      "text": [
+        "When you answer a question about a story, you may look back at the story.",
+        "Some answers are written in the story.",
+        "For some answers you must think about the clues."
+      ],
+      "examples": []
+    },
+    {
+      "id": "passage",
+      "type": "passage",
+      "title": "Sipho and the lost goat",
+      "paragraphs": [
+        "Sipho lives with his gogo near a river. Every morning he takes the goats to the hill to eat grass.",
+        "One afternoon, Sipho counted the goats. One was missing. It was Bontle, the smallest goat.",
+        "Sipho looked behind the rocks. He looked under the thorn tree. Then he heard a soft sound near the river.",
+        "Bontle was stuck in the mud. Sipho pulled and pulled until she was free.",
+        "He carried her all the way home. Gogo smiled and said, \"You did not give up. I am proud of you.\""
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "Who does Sipho live with?",
+        "answer": "His gogo",
+        "hints": [
+          "Look at the first sentence of the story.",
+          "The story says: Sipho lives with his gogo."
+        ],
+        "feedback": {
+          "correct": "Yes. The first sentence tells you.",
+          "reveal": "Sipho lives with his gogo. It is in the first sentence."
+        },
+        "options": [
+          "His uncle",
+          "His gogo",
+          "His teacher"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which goat was missing?",
+        "answer": "Bontle, the smallest goat",
+        "hints": [
+          "Look at the second part of the story.",
+          "The story says: It was Bontle, the smallest goat."
+        ],
+        "feedback": {
+          "correct": "Yes. Bontle was missing.",
+          "reveal": "Bontle, the smallest goat, was missing."
+        },
+        "options": [
+          "The biggest goat",
+          "Bontle, the smallest goat",
+          "All the goats"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Where did Sipho find Bontle?",
+        "answer": "In the mud near the river",
+        "hints": [
+          "Where did the soft sound come from?",
+          "The sound came from near the river. Bontle was stuck in the mud."
+        ],
+        "feedback": {
+          "correct": "Yes. She was stuck in the mud near the river.",
+          "reveal": "Bontle was in the mud near the river."
+        },
+        "options": [
+          "Behind the rocks",
+          "Under the thorn tree",
+          "In the mud near the river"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "build",
+        "prompt": "Put what happened in order. Choose what happened first, then next, then last.",
+        "answer": [
+          "Sipho counted the goats.",
+          "Sipho heard a soft sound.",
+          "Sipho carried Bontle home."
+        ],
+        "hints": [
+          "What did Sipho do before he knew a goat was missing?",
+          "First he counted. Then he heard the sound. Last he carried her home."
+        ],
+        "feedback": {
+          "correct": "Yes. That is the order in the story.",
+          "reveal": "First he counted the goats, then he heard a sound, and last he carried Bontle home."
+        },
+        "tiles": [
+          "Sipho carried Bontle home.",
+          "Sipho counted the goats.",
+          "Sipho heard a soft sound."
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Why was Gogo proud of Sipho?",
+        "answer": "He did not give up",
+        "hints": [
+          "Read what Gogo says at the end.",
+          "Gogo says: You did not give up."
+        ],
+        "feedback": {
+          "correct": "Yes. He kept looking and pulling until Bontle was free.",
+          "reveal": "Gogo was proud because Sipho did not give up."
+        },
+        "options": [
+          "He ran very fast",
+          "He did not give up",
+          "He counted to ten"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p5",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "How do you think Sipho felt when he saw that a goat was missing?",
+        "answer": "Worried",
+        "hints": [
+          "The story does not say. Think about how you would feel.",
+          "He looked everywhere for her. That shows he was worried."
+        ],
+        "feedback": {
+          "correct": "Yes. He looked everywhere, which shows he was worried.",
+          "reveal": "A good answer is worried. He looked everywhere for her."
+        },
+        "options": [
+          "Worried",
+          "Sleepy",
+          "Bored"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "When does Sipho take the goats to the hill?",
+        "answer": "Every morning",
+        "hints": [
+          "Look at the first part of the story.",
+          "The story says: Every morning he takes the goats to the hill."
+        ],
+        "feedback": {
+          "correct": "Yes. Every morning.",
+          "reveal": "He takes them every morning."
+        },
+        "options": [
+          "Every morning",
+          "Every night",
+          "Only on Sunday"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Why did Sipho pull and pull?",
+        "answer": "Bontle was stuck in the mud",
+        "hints": [
+          "What was wrong with Bontle?",
+          "She was stuck in the mud, so he pulled until she was free."
+        ],
+        "feedback": {
+          "correct": "Yes. He pulled to get her out of the mud.",
+          "reveal": "He pulled because Bontle was stuck in the mud."
+        },
+        "options": [
+          "Bontle was stuck in the mud",
+          "Bontle was asleep",
+          "The rope was too long"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "What is this story mostly about?",
+        "answer": "A boy who finds and saves a lost goat",
+        "hints": [
+          "Think about the whole story, not one small part.",
+          "Sipho loses a goat, looks for her, and saves her."
+        ],
+        "feedback": {
+          "correct": "Yes. That is what the whole story is about.",
+          "reveal": "The story is mostly about a boy who finds and saves a lost goat."
+        },
+        "options": [
+          "A river that is very deep",
+          "A boy who finds and saves a lost goat",
+          "A gogo who cooks supper"
+        ],
+        "passage": true
+      }
+    }
+  ]
+}

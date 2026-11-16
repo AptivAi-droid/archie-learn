@@ -78,4 +78,52 @@ $routes->group('api/v1', ['namespace' => 'App\Controllers\Api'], static function
         $routes->get('sessions/(:num)/messages', 'AdminController::sessionMessages/$1');
         $routes->put('applications/(:num)', 'AdminController::decideApplication/$1');
     });
+
+    // ── Archie Learn Primary (Grades 1-7; Grade 3 pilot). Contract: docs/primary/API.md ──
+    $routes->group('primary', ['namespace' => 'App\Controllers\Api\Primary'], static function (RouteCollection $routes): void {
+        // Guardians (existing `parent` role, admin-approved adult accounts)
+        $routes->post('guardian/learners/(:num)/classes', 'GuardianController::joinClass/$1', ['filter' => ['throttle:linking', 'api-auth', 'role:parent']]);
+        $routes->group('guardian', ['filter' => ['api-auth', 'role:parent']], static function (RouteCollection $routes): void {
+            $routes->get('consent-notice', 'GuardianController::consentNotice');
+            $routes->get('learners', 'GuardianController::index');
+            $routes->post('learners', 'GuardianController::create');
+            $routes->get('learners/(:num)', 'GuardianController::show/$1');
+            $routes->put('learners/(:num)', 'GuardianController::update/$1');
+            $routes->delete('learners/(:num)', 'GuardianController::delete/$1');
+            $routes->post('learners/(:num)/consent/withdraw', 'GuardianController::withdrawConsent/$1');
+            $routes->post('learners/(:num)/consent/grant', 'GuardianController::grantConsent/$1');
+            $routes->post('learners/(:num)/sessions', 'GuardianController::startSession/$1');
+            $routes->delete('learners/(:num)/sessions', 'GuardianController::revokeSessions/$1');
+            $routes->get('learners/(:num)/activity', 'GuardianController::activity/$1');
+            $routes->get('learners/(:num)/export', 'GuardianController::export/$1');
+            $routes->get('learners/(:num)/access-log', 'GuardianController::accessLog/$1');
+            $routes->delete('learners/(:num)/classes/(:num)', 'GuardianController::leaveClass/$1/$2');
+        });
+
+        // Children: their own device session only (never a Shield token, never an id in the URL)
+        $routes->group('learner', ['filter' => 'learner-auth'], static function (RouteCollection $routes): void {
+            $routes->get('me', 'LearnerController::me');
+            $routes->get('catalog', 'LearnerController::catalog');
+            $routes->get('lessons/(:segment)', 'LearnerController::lesson/$1');
+            $routes->post('sync', 'LearnerController::sync');
+            $routes->put('settings', 'LearnerController::settings');
+            $routes->post('signout', 'LearnerController::signOut');
+        });
+
+        // Teachers
+        $routes->group('teacher', ['filter' => ['api-auth', 'role:teacher']], static function (RouteCollection $routes): void {
+            $routes->get('classes', 'TeacherController::index');
+            $routes->post('classes', 'TeacherController::create');
+            $routes->get('classes/(:num)', 'TeacherController::show/$1');
+            $routes->delete('classes/(:num)', 'TeacherController::delete/$1');
+            $routes->get('classes/(:num)/learners/(:num)', 'TeacherController::learner/$1/$2');
+            $routes->delete('classes/(:num)/learners/(:num)', 'TeacherController::removeLearner/$1/$2');
+        });
+
+        // Educator-facing content map (objectives, CAPS reference, review status; no answers)
+        $routes->get('content', 'ContentController::index', ['filter' => ['api-auth', 'role:parent,teacher,admin']]);
+
+        // Admins: counts, content status and access trail only
+        $routes->get('admin/overview', 'AdminController::overview', ['filter' => ['api-auth', 'role:admin']]);
+    });
 });

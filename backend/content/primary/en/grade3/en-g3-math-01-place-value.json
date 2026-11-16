@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-math-01-place-value",
+  "version": 1,
+  "grade": 3,
+  "subject": "maths",
+  "language": "en",
+  "order": 1,
+  "title": "Hundreds, tens and ones",
+  "learner_goal": "I can say what each digit in a number stands for.",
+  "objective": "Recognise the place value of three-digit numbers to 999 and decompose them into hundreds, tens and ones.",
+  "skill": "maths.number.place_value",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), Mathematics, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Numbers, Operations and Relationships",
+    "topic": "Place value: recognise the place value of three-digit numbers; decompose into hundreds, tens and ones",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 8,
+  "adult_support": [
+    "Use bundles of ten sticks or bottle tops with single ones to build a number together, then say it.",
+    "Ask what a digit stands for in a number you see together, such as a house number or a price."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Every digit has a place",
+      "text": [
+        "A number with three digits has hundreds, tens and ones.",
+        "Look at 243.",
+        "The 2 stands for 2 hundreds. That is 200.",
+        "The 4 stands for 4 tens. That is 40.",
+        "The 3 stands for 3 ones. That is 3."
+      ],
+      "examples": [
+        "243 = 200 + 40 + 3"
+      ],
+      "visual": {
+        "type": "blocks",
+        "hundreds": 2,
+        "tens": 4,
+        "ones": 3
+      }
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I read the blocks",
+      "lines": [
+        "I count the big squares. There are 3. That is 300.",
+        "I count the long sticks. There are 5. That is 50.",
+        "I count the small blocks. There are 2. That is 2.",
+        "300 + 50 + 2 = 352"
+      ],
+      "visual": {
+        "type": "blocks",
+        "hundreds": 3,
+        "tens": 5,
+        "ones": 2
+      }
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "How many tens are in 352?",
+        "answer": 5,
+        "hints": [
+          "Look at the middle digit.",
+          "352 has 3 hundreds, 5 tens and 2 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. The middle digit shows 5 tens.",
+          "reveal": "352 has 5 tens. The middle digit shows the tens."
+        },
+        "visual": {
+          "type": "blocks",
+          "hundreds": 3,
+          "tens": 5,
+          "ones": 2
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "What number do the blocks show?",
+        "answer": 416,
+        "hints": [
+          "Count the big squares, then the long sticks, then the small blocks.",
+          "4 hundreds, 1 ten and 6 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. 400 + 10 + 6 = 416.",
+          "reveal": "The blocks show 416: 4 hundreds, 1 ten, 6 ones."
+        },
+        "visual": {
+          "type": "blocks",
+          "hundreds": 4,
+          "tens": 1,
+          "ones": 6
+        }
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "What does the 7 stand for in 728?",
+        "answer": "700",
+        "hints": [
+          "Where is the 7? Is it the first, middle or last digit?",
+          "The first digit shows hundreds. 7 hundreds is 700."
+        ],
+        "feedback": {
+          "correct": "Yes. The 7 is in the hundreds place, so it stands for 700.",
+          "reveal": "The 7 stands for 700. It is in the hundreds place."
+        },
+        "options": [
+          "7",
+          "70",
+          "700"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "300 + 40 + 5 = ?",
+        "answer": 345,
+        "hints": [
+          "How many hundreds, tens and ones?",
+          "3 hundreds, 4 tens, 5 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. 300 + 40 + 5 = 345.",
+          "reveal": "The answer is 345."
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "Which number has 6 hundreds, 0 tens and 9 ones?",
+        "answer": 609,
+        "hints": [
+          "Write the hundreds digit first, then tens, then ones.",
+          "6, then 0, then 9."
+        ],
+        "feedback": {
+          "correct": "Yes. The 0 holds the tens place, so the number is 609.",
+          "reveal": "The number is 609. The 0 shows there are no tens."
+        }
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "What number do the blocks show?",
+        "answer": 270,
+        "hints": [
+          "Count the big squares and the long sticks. Are there any small blocks?",
+          "2 hundreds, 7 tens and 0 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. 200 + 70 + 0 = 270.",
+          "reveal": "The blocks show 270: 2 hundreds, 7 tens, no ones."
+        },
+        "visual": {
+          "type": "blocks",
+          "hundreds": 2,
+          "tens": 7,
+          "ones": 0
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "How many ones are in 580?",
+        "answer": 0,
+        "hints": [
+          "Look at the last digit.",
+          "580 has 5 hundreds, 8 tens and 0 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. The last digit is 0, so there are no ones.",
+          "reveal": "There are 0 ones in 580."
+        }
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "What number do the blocks show?",
+        "answer": 199,
+        "hints": [
+          "Count each kind of block carefully.",
+          "1 hundred, 9 tens and 9 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. 100 + 90 + 9 = 199.",
+          "reveal": "The blocks show 199."
+        },
+        "visual": {
+          "type": "blocks",
+          "hundreds": 1,
+          "tens": 9,
+          "ones": 9
+        }
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "500 + 8 = ?",
+        "answer": 508,
+        "hints": [
+          "There are no tens. What digit holds the tens place?",
+          "5 hundreds, 0 tens, 8 ones."
+        ],
+        "feedback": {
+          "correct": "Yes. 500 + 8 = 508.",
+          "reveal": "The answer is 508. The 0 holds the tens place."
+        }
+      }
+    }
+  ]
+}

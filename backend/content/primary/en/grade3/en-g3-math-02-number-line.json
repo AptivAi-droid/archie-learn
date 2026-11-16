@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-math-02-number-line",
+  "version": 1,
+  "grade": 3,
+  "subject": "maths",
+  "language": "en",
+  "order": 2,
+  "title": "Numbers on a number line",
+  "learner_goal": "I can find, compare and order numbers up to 999.",
+  "objective": "Describe, compare and order whole numbers to 999 using a number line, including 10 and 100 more or less than a number.",
+  "skill": "maths.number.compare_order",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), Mathematics, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Numbers, Operations and Relationships",
+    "topic": "Describe, compare and order numbers to 999; number lines",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 8,
+  "adult_support": [
+    "Draw a line on paper, mark 0 and 100, and ask where 50 or 75 would go.",
+    "Compare two prices or two page numbers together and ask which is more and how you know."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "A number line puts numbers in order",
+      "text": [
+        "On a number line, numbers get bigger as you move to the right.",
+        "A number further to the right is the bigger number.",
+        "This line counts in tens from 300 to 400.",
+        "The arrow points to 340."
+      ],
+      "examples": [],
+      "visual": {
+        "type": "numberline",
+        "min": 300,
+        "max": 400,
+        "step": 10,
+        "labels": "all",
+        "arrow": 340
+      }
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I compare two numbers",
+      "lines": [
+        "Which is bigger, 465 or 456?",
+        "Both have 4 hundreds. So I look at the tens.",
+        "465 has 6 tens. 456 has 5 tens.",
+        "6 tens is more than 5 tens. So 465 is bigger."
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "What number is at the arrow?",
+        "answer": 370,
+        "hints": [
+          "The line counts in tens. Count on from 300.",
+          "300, 310, 320, 330, 340, 350, 360, 370."
+        ],
+        "feedback": {
+          "correct": "Yes. The arrow is at 370.",
+          "reveal": "The arrow points to 370."
+        },
+        "visual": {
+          "type": "numberline",
+          "min": 300,
+          "max": 400,
+          "step": 10,
+          "labels": "ends",
+          "arrow": 370
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which number is bigger?",
+        "answer": "538",
+        "hints": [
+          "Both have 5 hundreds. Look at the tens.",
+          "538 has 3 tens. 529 has 2 tens."
+        ],
+        "feedback": {
+          "correct": "Yes. 3 tens is more than 2 tens, so 538 is bigger.",
+          "reveal": "538 is bigger. It has more tens than 529."
+        },
+        "options": [
+          "529",
+          "538"
+        ]
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "build",
+        "prompt": "Put the numbers in order. Start with the smallest.",
+        "answer": [
+          "215",
+          "251",
+          "512"
+        ],
+        "hints": [
+          "Look at the hundreds first.",
+          "Two numbers have 2 hundreds. Compare their tens: 215 has 1 ten, 251 has 5 tens."
+        ],
+        "feedback": {
+          "correct": "Yes. 215, then 251, then 512.",
+          "reveal": "The order is 215, 251, 512."
+        },
+        "tiles": [
+          "512",
+          "215",
+          "251"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "What number is 10 more than 395?",
+        "answer": 405,
+        "hints": [
+          "Count on in ones if you like: 396, 397, 398, 399, 400 ...",
+          "395 + 5 = 400. Then 5 more is 405."
+        ],
+        "feedback": {
+          "correct": "Yes. 10 more than 395 is 405.",
+          "reveal": "10 more than 395 is 405."
+        },
+        "visual": {
+          "type": "numberline",
+          "min": 390,
+          "max": 410,
+          "step": 5,
+          "labels": "all",
+          "jumps": [
+            {
+              "from": 395,
+              "to": 405,
+              "label": "+10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "What number is 100 less than 740?",
+        "answer": 640,
+        "hints": [
+          "Only the hundreds digit changes.",
+          "7 hundreds take away 1 hundred is 6 hundreds."
+        ],
+        "feedback": {
+          "correct": "Yes. 100 less than 740 is 640.",
+          "reveal": "100 less than 740 is 640."
+        }
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "What number is at the arrow?",
+        "answer": 600,
+        "hints": [
+          "This line counts in hundreds from 0 to 1000.",
+          "0, 100, 200, 300, 400, 500, 600."
+        ],
+        "feedback": {
+          "correct": "Yes. The arrow is at 600.",
+          "reveal": "The arrow points to 600."
+        },
+        "visual": {
+          "type": "numberline",
+          "min": 0,
+          "max": 1000,
+          "step": 100,
+          "labels": "ends",
+          "arrow": 600
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which number is between 480 and 520?",
+        "answer": "505",
+        "hints": [
+          "It must be bigger than 480 and smaller than 520.",
+          "475 is too small. 530 is too big."
+        ],
+        "feedback": {
+          "correct": "Yes. 505 is bigger than 480 and smaller than 520.",
+          "reveal": "505 is between 480 and 520."
+        },
+        "options": [
+          "475",
+          "505",
+          "530"
+        ]
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "What number is 1 more than 499?",
+        "answer": 500,
+        "hints": [
+          "What comes after 499 when you count?",
+          "499, then 500."
+        ],
+        "feedback": {
+          "correct": "Yes. 1 more than 499 is 500.",
+          "reveal": "1 more than 499 is 500."
+        }
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "build",
+        "prompt": "Put the numbers in order. Start with the biggest.",
+        "answer": [
+          "903",
+          "390",
+          "309"
+        ],
+        "hints": [
+          "Look at the hundreds first. Which has the most hundreds?",
+          "903 has 9 hundreds. Then compare 390 and 309 by their tens."
+        ],
+        "feedback": {
+          "correct": "Yes. 903, then 390, then 309.",
+          "reveal": "The order is 903, 390, 309."
+        },
+        "tiles": [
+          "390",
+          "309",
+          "903"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-math-03-add-subtract",
+  "version": 1,
+  "grade": 3,
+  "subject": "maths",
+  "language": "en",
+  "order": 3,
+  "title": "Adding and taking away in steps",
+  "learner_goal": "I can add and subtract by breaking numbers into tens and ones.",
+  "objective": "Add and subtract whole numbers with answers to 999 using breaking down and number-line strategies.",
+  "skill": "maths.operations.add_subtract",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), Mathematics, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Numbers, Operations and Relationships",
+    "topic": "Addition and subtraction to 999: building up and breaking down numbers; number lines",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 10,
+  "adult_support": [
+    "Ask your child to explain their steps aloud. There is more than one good way to add or subtract.",
+    "Use real things, such as counting money or sweets, before moving to written sums."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Break the number into tens and ones",
+      "text": [
+        "Big sums are easier in small steps.",
+        "To add 46 + 37, break 37 into 30 and 7.",
+        "First add the tens: 46 + 30 = 76.",
+        "Then add the ones: 76 + 7 = 83."
+      ],
+      "examples": [
+        "46 + 37 = 83"
+      ],
+      "visual": {
+        "type": "numberline",
+        "min": 40,
+        "max": 90,
+        "step": 10,
+        "labels": "all",
+        "jumps": [
+          {
+            "from": 46,
+            "to": 76,
+            "label": "+30"
+          },
+          {
+            "from": 76,
+            "to": 83,
+            "label": "+7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I take away",
+      "lines": [
+        "82 - 37. I break 37 into 30 and 7.",
+        "First take away the tens: 82 - 30 = 52.",
+        "Then take away the ones: 52 - 7 = 45.",
+        "So 82 - 37 = 45."
+      ],
+      "visual": {
+        "type": "numberline",
+        "min": 40,
+        "max": 90,
+        "step": 10,
+        "labels": "all",
+        "jumps": [
+          {
+            "from": 82,
+            "to": 52,
+            "label": "-30"
+          },
+          {
+            "from": 52,
+            "to": 45,
+            "label": "-7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "34 + 25 = ?",
+        "answer": 59,
+        "hints": [
+          "Break 25 into 20 and 5. Add the 20 first.",
+          "34 + 20 = 54. Then 54 + 5."
+        ],
+        "feedback": {
+          "correct": "Yes. 34 + 20 = 54 and 54 + 5 = 59.",
+          "reveal": "34 + 25 = 59. First 34 + 20 = 54, then 54 + 5 = 59."
+        }
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "67 - 24 = ?",
+        "answer": 43,
+        "hints": [
+          "Break 24 into 20 and 4. Take away the 20 first.",
+          "67 - 20 = 47. Then 47 - 4."
+        ],
+        "feedback": {
+          "correct": "Yes. 67 - 20 = 47 and 47 - 4 = 43.",
+          "reveal": "67 - 24 = 43. First 67 - 20 = 47, then 47 - 4 = 43."
+        }
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "58 + 26 = ?",
+        "answer": 84,
+        "hints": [
+          "Break 26 into 20 and 6.",
+          "58 + 20 = 78. Then 78 + 6."
+        ],
+        "feedback": {
+          "correct": "Yes. 58 + 26 = 84.",
+          "reveal": "58 + 26 = 84. First 58 + 20 = 78, then 78 + 6 = 84."
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "73 - 28 = ?",
+        "answer": 45,
+        "hints": [
+          "Break 28 into 20 and 8.",
+          "73 - 20 = 53. Then 53 - 8."
+        ],
+        "feedback": {
+          "correct": "Yes. 73 - 28 = 45.",
+          "reveal": "73 - 28 = 45. First 73 - 20 = 53, then 53 - 8 = 45."
+        }
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "245 + 132 = ?",
+        "answer": 377,
+        "hints": [
+          "Add the hundreds, then the tens, then the ones.",
+          "200 + 100 = 300. 40 + 30 = 70. 5 + 2 = 7."
+        ],
+        "feedback": {
+          "correct": "Yes. 300 + 70 + 7 = 377.",
+          "reveal": "245 + 132 = 377. That is 300 + 70 + 7."
+        }
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "90 - 36 = ?",
+        "answer": 54,
+        "hints": [
+          "Break 36 into 30 and 6.",
+          "90 - 30 = 60. Then 60 - 6."
+        ],
+        "feedback": {
+          "correct": "Yes. 90 - 36 = 54.",
+          "reveal": "90 - 36 = 54. First 90 - 30 = 60, then 60 - 6 = 54."
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "45 + 38 = ?",
+        "answer": 83,
+        "hints": [
+          "Break 38 into 30 and 8.",
+          "45 + 30 = 75. Then 75 + 8."
+        ],
+        "feedback": {
+          "correct": "Yes. 45 + 38 = 83.",
+          "reveal": "45 + 38 = 83."
+        }
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "156 + 27 = ?",
+        "answer": 183,
+        "hints": [
+          "Break 27 into 20 and 7.",
+          "156 + 20 = 176. Then 176 + 7."
+        ],
+        "feedback": {
+          "correct": "Yes. 156 + 27 = 183.",
+          "reveal": "156 + 27 = 183."
+        }
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "64 - 19 = ?",
+        "answer": 45,
+        "hints": [
+          "Break 19 into 10 and 9.",
+          "64 - 10 = 54. Then 54 - 9."
+        ],
+        "feedback": {
+          "correct": "Yes. 64 - 19 = 45.",
+          "reveal": "64 - 19 = 45."
+        }
+      }
+    }
+  ]
+}

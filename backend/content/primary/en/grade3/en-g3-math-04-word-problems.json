@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-math-04-word-problems",
+  "version": 1,
+  "grade": 3,
+  "subject": "maths",
+  "language": "en",
+  "order": 4,
+  "title": "Story sums, one step at a time",
+  "learner_goal": "I can solve a story sum in small steps.",
+  "objective": "Solve word problems in context involving addition, subtraction and repeated addition leading to multiplication, and explain the solution with a number sentence.",
+  "skill": "maths.operations.word_problems",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), Mathematics, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Numbers, Operations and Relationships",
+    "topic": "Problem solving in context: addition, subtraction and repeated addition leading to multiplication; number sentences",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 12,
+  "adult_support": [
+    "Read the story sum together and ask: what is happening? Draw it if that helps.",
+    "A child who can do the sum but not the story sum may need help with the words, not the maths. Try telling the story in your home language.",
+    "Accept any sensible method, such as counting on, drawing or breaking down."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Four small steps",
+      "text": [
+        "A story sum is a story with numbers in it.",
+        "Step 1: Read the story. What is happening?",
+        "Step 2: What must you find out?",
+        "Step 3: Write a number sentence.",
+        "Step 4: Work it out and check that your answer makes sense."
+      ],
+      "examples": []
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I solve a story sum",
+      "lines": [
+        "Zinhle has 12 crayons. Her friend gives her 9 more. How many crayons does she have now?",
+        "What is happening? She gets more crayons. So I add.",
+        "Number sentence: 12 + 9",
+        "12 + 9 = 21. She has 21 crayons. That makes sense, because she has more than before."
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "Lerato has 24 beads. Gogo gives her 18 more beads. What must you find out?",
+        "answer": "How many beads Lerato has now",
+        "hints": [
+          "Read the story again. What changes for Lerato?",
+          "She gets more beads. We want to know how many she has in the end."
+        ],
+        "feedback": {
+          "correct": "Yes. We must find how many beads she has now.",
+          "reveal": "We must find how many beads Lerato has now."
+        },
+        "options": [
+          "How many beads Gogo has left",
+          "How many beads Lerato has now",
+          "How old Lerato is"
+        ],
+        "context": "Lerato has 24 beads. Gogo gives her 18 more beads. How many beads does Lerato have now?"
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "equation",
+        "prompt": "Write a number sentence for the story.",
+        "answer": [
+          [
+            24,
+            "+",
+            18
+          ],
+          [
+            18,
+            "+",
+            24
+          ]
+        ],
+        "hints": [
+          "Lerato gets more beads. Do you add or take away?",
+          "Add the two numbers: 24 and 18."
+        ],
+        "feedback": {
+          "correct": "Yes. She gets more, so we add.",
+          "reveal": "A number sentence is 24 + 18. You can also write 18 + 24."
+        },
+        "context": "Lerato has 24 beads. Gogo gives her 18 more beads. How many beads does Lerato have now?"
+      }
+    },
+    {
+      "id": "g3",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "number",
+        "prompt": "How many beads does Lerato have now?",
+        "answer": 42,
+        "hints": [
+          "Break 18 into 10 and 8.",
+          "24 + 10 = 34. Then 34 + 8."
+        ],
+        "feedback": {
+          "correct": "Yes. Lerato has 42 beads.",
+          "reveal": "Lerato has 42 beads. 24 + 10 = 34 and 34 + 8 = 42."
+        },
+        "context": "Lerato has 24 beads. Gogo gives her 18 more beads. How many beads does Lerato have now?"
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "equation",
+        "prompt": "Write a number sentence for the story.",
+        "answer": [
+          [
+            35,
+            "-",
+            12
+          ]
+        ],
+        "hints": [
+          "Some learners get off the bus. Are there more or fewer on the bus?",
+          "Fewer. Start with 35 and take away 12."
+        ],
+        "feedback": {
+          "correct": "Yes. Some get off, so we take away.",
+          "reveal": "A number sentence is 35 - 12."
+        },
+        "context": "There are 35 learners on the bus. 12 learners get off. How many learners are still on the bus?"
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "How many learners are still on the bus?",
+        "answer": 23,
+        "hints": [
+          "Break 12 into 10 and 2.",
+          "35 - 10 = 25. Then 25 - 2."
+        ],
+        "feedback": {
+          "correct": "Yes. 23 learners are still on the bus.",
+          "reveal": "23 learners are still on the bus. 35 - 10 = 25 and 25 - 2 = 23."
+        },
+        "context": "There are 35 learners on the bus. 12 learners get off. How many learners are still on the bus?"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "equation",
+        "prompt": "Write a number sentence for the story.",
+        "answer": [
+          [
+            4,
+            "x",
+            5
+          ],
+          [
+            5,
+            "x",
+            4
+          ]
+        ],
+        "hints": [
+          "There are 4 bags with the same number in each bag.",
+          "4 groups of 5. You can write 4 x 5."
+        ],
+        "feedback": {
+          "correct": "Yes. 4 bags of 5 is 4 x 5. Adding 5 + 5 + 5 + 5 also works.",
+          "reveal": "A number sentence is 4 x 5. You can also add 5 + 5 + 5 + 5."
+        },
+        "context": "Mama packs 4 bags. She puts 5 oranges in each bag. How many oranges does she pack?"
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "How many oranges does Mama pack?",
+        "answer": 20,
+        "hints": [
+          "Count in fives, four times.",
+          "5, 10, 15, 20."
+        ],
+        "feedback": {
+          "correct": "Yes. Mama packs 20 oranges.",
+          "reveal": "Mama packs 20 oranges. 5, 10, 15, 20."
+        },
+        "context": "Mama packs 4 bags. She puts 5 oranges in each bag. How many oranges does she pack?"
+      }
+    },
+    {
+      "id": "p5",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "number",
+        "prompt": "Thabo has 15 marbles. He needs 40 marbles to fill his jar. How many more marbles does he need?",
+        "answer": 25,
+        "hints": [
+          "You can take away: 40 - 15. Or count on from 15 up to 40.",
+          "15 + 5 = 20. 20 + 20 = 40. So 5 + 20 more."
+        ],
+        "feedback": {
+          "correct": "Yes. He needs 25 more. Taking away and counting on both work.",
+          "reveal": "He needs 25 more marbles. 40 - 15 = 25."
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "A farmer has 48 eggs. She sells 23 eggs. How many eggs are left?",
+        "answer": 25,
+        "hints": [
+          "She sells some, so there are fewer. Take away.",
+          "48 - 20 = 28. Then 28 - 3."
+        ],
+        "feedback": {
+          "correct": "Yes. 25 eggs are left.",
+          "reveal": "25 eggs are left. 48 - 23 = 25."
+        }
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "There are 3 tables. 6 learners sit at each table. How many learners are there?",
+        "answer": 18,
+        "hints": [
+          "3 groups of 6. Count in sixes or add 6 + 6 + 6.",
+          "6 + 6 = 12. 12 + 6 = 18."
+        ],
+        "feedback": {
+          "correct": "Yes. There are 18 learners.",
+          "reveal": "There are 18 learners. 6 + 6 + 6 = 18."
+        }
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "number",
+        "prompt": "Aisha read 27 pages on Monday and 35 pages on Tuesday. How many pages did she read?",
+        "answer": 62,
+        "hints": [
+          "She read some, then some more. Add.",
+          "27 + 30 = 57. Then 57 + 5."
+        ],
+        "feedback": {
+          "correct": "Yes. She read 62 pages.",
+          "reveal": "She read 62 pages. 27 + 35 = 62."
+        }
+      }
+    }
+  ]
+}

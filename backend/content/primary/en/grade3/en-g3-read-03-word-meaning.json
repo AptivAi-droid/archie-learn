@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-read-03-word-meaning",
+  "version": 1,
+  "grade": 3,
+  "subject": "reading",
+  "language": "en",
+  "order": 3,
+  "title": "Working out what a word means",
+  "learner_goal": "I can use the words around a new word to work out what it means.",
+  "objective": "Use context clues in a short text to work out the meaning of unfamiliar words, and use the new words in a different sentence.",
+  "skill": "reading.vocabulary.context",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), English Home Language, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Reading and Phonics",
+    "topic": "Vocabulary: working out word meaning from context during shared and group reading",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": false,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 10,
+  "adult_support": [
+    "When you read together and meet a new word, ask: which other words in the sentence help us?",
+    "Use the new word again later in the day in ordinary talk. Hearing a word several times helps it stay.",
+    "If English is not the language you speak at home, talk about the word in your home language too. Knowing a word in one language helps with the other."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Clues around a word",
+      "text": [
+        "Sometimes you meet a word you do not know.",
+        "Do not stop. Read the words around it.",
+        "The other words give you clues about what it means."
+      ],
+      "examples": [
+        "The puppy was tiny. It could sit in one hand.",
+        "The clue is: it could sit in one hand. So tiny means very small."
+      ]
+    },
+    {
+      "id": "passage",
+      "type": "passage",
+      "title": "Market day",
+      "paragraphs": [
+        "On Saturday, Aisha went to the market with her uncle. The market was crowded. People stood close together and it was hard to walk.",
+        "Aisha saw an enormous watermelon. It was so big that she could not lift it.",
+        "\"Look at that,\" she whispered to her uncle. She spoke very softly so the seller would not hear.",
+        "Her uncle bought some warm vetkoek. Aisha took a bite. \"This is delicious,\" she said. She ate every last bit."
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "The market was crowded. Which words in the story tell you what crowded means?",
+        "answer": "People stood close together",
+        "hints": [
+          "Read the sentence after the word crowded.",
+          "The story says people stood close together and it was hard to walk."
+        ],
+        "feedback": {
+          "correct": "Yes. That clue tells you crowded means full of people.",
+          "reveal": "The clue is: people stood close together."
+        },
+        "options": [
+          "On Saturday",
+          "People stood close together",
+          "Her uncle bought some"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "What does enormous mean?",
+        "answer": "very big",
+        "hints": [
+          "Read the sentence after the word enormous.",
+          "She could not lift it because it was so big."
+        ],
+        "feedback": {
+          "correct": "Yes. Enormous means very big.",
+          "reveal": "Enormous means very big. The clue is: so big that she could not lift it."
+        },
+        "options": [
+          "very sweet",
+          "very big",
+          "very old"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "What does whispered mean?",
+        "answer": "spoke very softly",
+        "hints": [
+          "Read the sentence after the word whispered.",
+          "She spoke very softly so the seller would not hear."
+        ],
+        "feedback": {
+          "correct": "Yes. To whisper is to speak very softly.",
+          "reveal": "Whispered means spoke very softly."
+        },
+        "options": [
+          "shouted loudly",
+          "spoke very softly",
+          "sang a song"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "What does delicious mean?",
+        "answer": "tastes very good",
+        "hints": [
+          "Think about what Aisha did after her first bite.",
+          "She ate every last bit. So she liked the taste."
+        ],
+        "feedback": {
+          "correct": "Yes. Delicious means it tastes very good.",
+          "reveal": "Delicious means it tastes very good. The clue is: she ate every last bit."
+        },
+        "options": [
+          "too hot",
+          "tastes very good",
+          "very hard"
+        ],
+        "passage": true
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which sentence uses enormous in the right way?",
+        "answer": "An elephant is an enormous animal.",
+        "hints": [
+          "Enormous means very big. Which thing is very big?",
+          "An elephant is very big. An ant and a seed are small."
+        ],
+        "feedback": {
+          "correct": "Yes. An elephant is very big, so enormous fits.",
+          "reveal": "The answer is the elephant sentence. Enormous means very big."
+        },
+        "options": [
+          "An ant is an enormous insect.",
+          "An elephant is an enormous animal.",
+          "I planted an enormous little seed."
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "The taxi was crowded. What was the taxi like?",
+        "answer": "full of people",
+        "hints": [
+          "Crowded was in the market story. What was the market like?",
+          "Crowded means full of people."
+        ],
+        "feedback": {
+          "correct": "Yes. A crowded taxi is full of people.",
+          "reveal": "Crowded means full of people."
+        },
+        "options": [
+          "empty",
+          "full of people",
+          "very fast"
+        ]
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Thabo whispered in the library. Why?",
+        "answer": "So he would not disturb others",
+        "hints": [
+          "To whisper is to speak very softly.",
+          "People speak softly in a library so that others can read."
+        ],
+        "feedback": {
+          "correct": "Yes. He spoke softly so others could read.",
+          "reveal": "He whispered so he would not disturb others."
+        },
+        "options": [
+          "So everyone could hear him",
+          "So he would not disturb others",
+          "Because he was running"
+        ]
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "The soup was freezing. Lerato warmed it on the stove. What does freezing mean?",
+        "answer": "very cold",
+        "hints": [
+          "What did Lerato do to the soup?",
+          "She warmed it. So it was very cold before."
+        ],
+        "feedback": {
+          "correct": "Yes. The clue is that she warmed it. Freezing means very cold.",
+          "reveal": "Freezing means very cold. The clue is: she warmed it."
+        },
+        "options": [
+          "very cold",
+          "very salty",
+          "very full"
+        ]
+      }
+    }
+  ]
+}

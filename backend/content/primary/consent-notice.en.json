@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-draft1",
+  "status": "draft",
+  "legal_review": "NOT REVIEWED. This wording was drafted by the build team and has not been checked by a lawyer against POPIA. It must not be used with real families until it has been.",
+  "title": "Permission to use Archie Learn Primary",
+  "intro": "You are setting up a profile for a child. Please read this first.",
+  "authority_statement": "I am this child's parent or legal guardian, or I have the legal authority to give permission for this child.",
+  "purposes": [
+    { "key": "practice", "text": "Save the child's practice answers so that lessons can continue where they stopped and show which skills are done." },
+    { "key": "guardian_view", "text": "Show me, the adult who manages this profile, what the child practised and where more practice may help." },
+    { "key": "teacher_view", "text": "Show the same practice information to a teacher, but only if I add the child to that teacher's class with a class code. I can remove the child from the class at any time." }
+  ],
+  "what_we_store": [
+    "A nickname and a grade. Please do not use the child's full name.",
+    "The answers the child gives in lessons, and which hints were opened.",
+    "Display choices such as text size.",
+    "Your own account details as the managing adult."
+  ],
+  "what_we_do_not_store": [
+    "No surname, birth date, photo, voice recording, address or location for the child.",
+    "No diagnosis or health information. The app does not ask for it and does not work one out.",
+    "No time-in-app tracking, advertising or third-party tracking."
+  ],
+  "your_choices": [
+    "You can see, download or delete the child's information at any time from the adult area.",
+    "You can withdraw this permission at any time. The child's sessions then stop working until you give permission again or delete the profile."
+  ],
+  "limits": "Archie Learn Primary is extra practice. It does not replace a teacher or a professional assessment and cannot tell whether a child has a learning difficulty."
+}

@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "en-g3-read-01-digraphs",
+  "version": 1,
+  "grade": 3,
+  "subject": "reading",
+  "language": "en",
+  "order": 1,
+  "title": "Two letters, one sound: sh, ch, th",
+  "learner_goal": "I can read words with sh, ch and th.",
+  "objective": "Recognise the consonant digraphs sh, ch and th at the start and end of words, and use them to read and build single-syllable words.",
+  "skill": "reading.decoding.digraphs",
+  "caps": {
+    "document": "Curriculum and Assessment Policy Statement (CAPS), English Home Language, Foundation Phase Grades R-3 (Department of Basic Education, 2011)",
+    "grade": 3,
+    "content_area": "Reading and Phonics",
+    "topic": "Phonics: consonant digraphs (sh, ch, th)",
+    "verification": "unverified",
+    "verification_note": "Mapped from the authoring team's reading of CAPS. Page and term references have not been checked against the official document; an educator must confirm before use."
+  },
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "notes": "Not yet reviewed by a qualified Foundation Phase educator. Do not treat as approved teaching material."
+  },
+  "rights": {
+    "text": "Original text written for Archie Learn Primary by Aptiv Consulting. Not copied from any textbook or reader.",
+    "images": "No image files. Diagrams are drawn by the app from the numbers in this file.",
+    "audio": "No recorded audio. Read-aloud uses the device's own speech voice where one exists."
+  },
+  "accessibility": {
+    "decoding_objective": true,
+    "timed": false,
+    "relies_on_colour": false,
+    "relies_on_sound": false,
+    "read_aloud": "instructions"
+  },
+  "estimated_minutes": 8,
+  "adult_support": [
+    "Ask your child to find sh, ch or th words on a food packet or a street sign.",
+    "If a word is hard, cover the end, say the first sound together, then uncover the rest. Avoid saying the whole word for them straight away.",
+    "Short, calm practice on a few days helps more than one long sitting."
+  ],
+  "steps": [
+    {
+      "id": "t1",
+      "type": "teach",
+      "heading": "Two letters can make one sound",
+      "text": [
+        "Sometimes two letters work together and make one sound.",
+        "s and h together say sh, like in ship.",
+        "c and h together say ch, like in chin.",
+        "t and h together say th, like in thin."
+      ],
+      "examples": [
+        "sh: ship, fish",
+        "ch: chin, lunch",
+        "th: thin, bath"
+      ]
+    },
+    {
+      "id": "x1",
+      "type": "example",
+      "heading": "Watch how I read a word",
+      "lines": [
+        "The word is: shop",
+        "I see s and h together. They say sh.",
+        "Then o. Then p.",
+        "I blend the sounds: sh - o - p. Shop!"
+      ]
+    },
+    {
+      "id": "g1",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "choice",
+        "prompt": "A big boat on the sea is a __ip. Which two letters are missing?",
+        "answer": "sh",
+        "hints": [
+          "Say the word slowly. Listen to the first sound.",
+          "A ship is a big boat. Ship starts with sh."
+        ],
+        "feedback": {
+          "correct": "Yes. sh - i - p makes ship.",
+          "reveal": "The word is ship. It starts with sh."
+        },
+        "options": [
+          "sh",
+          "ch",
+          "th"
+        ]
+      }
+    },
+    {
+      "id": "g2",
+      "type": "question",
+      "phase": "guided",
+      "item": {
+        "kind": "build",
+        "prompt": "Build the word for the part of your face under your mouth.",
+        "answer": [
+          "ch",
+          "i",
+          "n"
+        ],
+        "hints": [
+          "This word starts with ch.",
+          "Put ch first, then i, then n."
+        ],
+        "feedback": {
+          "correct": "Yes. ch - i - n makes chin.",
+          "reveal": "The word is chin: ch, i, n."
+        },
+        "tiles": [
+          "n",
+          "ch",
+          "i"
+        ]
+      }
+    },
+    {
+      "id": "p1",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "__ank you for the gift. Which two letters are missing?",
+        "answer": "th",
+        "hints": [
+          "Say the word slowly: ...ank you.",
+          "Thank starts with th."
+        ],
+        "feedback": {
+          "correct": "Yes. th - ank makes thank.",
+          "reveal": "The word is thank. It starts with th."
+        },
+        "options": [
+          "sh",
+          "th",
+          "ch"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "build",
+        "prompt": "Build the word for a place where you buy things.",
+        "answer": [
+          "sh",
+          "o",
+          "p"
+        ],
+        "hints": [
+          "This word starts with sh.",
+          "Put sh first, then o, then p."
+        ],
+        "feedback": {
+          "correct": "Yes. sh - o - p makes shop.",
+          "reveal": "The word is shop: sh, o, p."
+        },
+        "tiles": [
+          "o",
+          "p",
+          "sh"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word fits? The ___ swam in the sea.",
+        "answer": "fish",
+        "hints": [
+          "Read each word to the end. Look at the last two letters.",
+          "Something that swims is a fish. It ends with sh."
+        ],
+        "feedback": {
+          "correct": "Yes. A fish swims. Fish ends with sh.",
+          "reveal": "The word is fish. It ends with sh."
+        },
+        "options": [
+          "fist",
+          "fish",
+          "fit"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "type": "question",
+      "phase": "practice",
+      "item": {
+        "kind": "choice",
+        "prompt": "I brush my tee__. Which two letters are missing?",
+        "answer": "th",
+        "hints": [
+          "Say the word slowly. Listen to the last sound.",
+          "Teeth ends with th."
+        ],
+        "feedback": {
+          "correct": "Yes. tee - th makes teeth.",
+          "reveal": "The word is teeth. It ends with th."
+        },
+        "options": [
+          "ch",
+          "sh",
+          "th"
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "We eat lun__ at school. Which two letters are missing?",
+        "answer": "ch",
+        "hints": [
+          "Listen to the last sound in the word.",
+          "Lunch ends with ch."
+        ],
+        "feedback": {
+          "correct": "Yes. lun - ch makes lunch.",
+          "reveal": "The word is lunch. It ends with ch."
+        },
+        "options": [
+          "sh",
+          "ch",
+          "th"
+        ]
+      }
+    },
+    {
+      "id": "e2",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "build",
+        "prompt": "Build the word that means not thick.",
+        "answer": [
+          "th",
+          "i",
+          "n"
+        ],
+        "hints": [
+          "This word starts with th.",
+          "Put th first, then i, then n."
+        ],
+        "feedback": {
+          "correct": "Yes. th - i - n makes thin.",
+          "reveal": "The word is thin: th, i, n."
+        },
+        "tiles": [
+          "i",
+          "th",
+          "n"
+        ]
+      }
+    },
+    {
+      "id": "e3",
+      "type": "question",
+      "phase": "extra",
+      "item": {
+        "kind": "choice",
+        "prompt": "Which word starts with the same sound as ship?",
+        "answer": "shell",
+        "hints": [
+          "Ship starts with sh. Look for another word that starts with s and h.",
+          "Shell starts with sh, just like ship."
+        ],
+        "feedback": {
+          "correct": "Yes. Ship and shell both start with sh.",
+          "reveal": "The word is shell. It starts with sh, like ship."
+        },
+        "options": [
+          "chip",
+          "shell",
+          "sip"
+        ]
+      }
+    }
+  ]
+}
