@@ -1,0 +1,23 @@
+meta {
+  name: guardian-start-session
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/{{api}}/primary/guardian/learners/{{learner_id}}/sessions
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+body:json {
+  { "device_label": "Bruno" }
+}
+
+docs {
+  201 { token, expires_at, learner, pin }. Copy token into child_token. 404 if the learner is not yours. 403 CONSENT_REQUIRED.
+}

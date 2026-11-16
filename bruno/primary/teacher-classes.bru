@@ -1,0 +1,19 @@
+meta {
+  name: teacher-classes
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/teacher/classes
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 [ class ] (teacher token). 403 for a parent token.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: guardian-export
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/guardian/learners/{{learner_id}}/export
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 full export
+}

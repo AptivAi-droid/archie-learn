@@ -1,0 +1,47 @@
+FROM docker.io/php:8.5-apache
+
+# PHP extensions + common dev tools + Node/npm for JS/CSS tooling
+RUN apt-get update && apt-get install -y \
+    git unzip zip pkg-config \
+    nodejs npm \
+    libicu-dev libzip-dev libpng-dev libjpeg-dev libfreetype6-dev \
+    libxml2-dev libcurl4-openssl-dev libonig-dev \
+    && docker-php-ext-configure gd --with-freetype --with-jpeg \
+    && docker-php-ext-install mysqli pdo pdo_mysql gd mbstring intl xml zip \
+    && pecl install xdebug \
+    && docker-php-ext-enable xdebug \
+    && a2enmod rewrite \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Composer
+COPY --from=docker.io/composer:2 /usr/bin/composer /usr/local/bin/composer
+
+# Install PHP QA tools globally:
+# - phpcs/phpcbf: PHP_CodeSniffer
+# - CodeIgniter coding standard
+# - phpstan: static analysis
+RUN composer global require \
+    squizlabs/php_codesniffer \
+    codeigniter/coding-standard \
+    phpstan/phpstan
+
+# Make Composer global binaries available everywhere
+ENV PATH="/root/.config/composer/vendor/bin:/root/.composer/vendor/bin:${PATH}"
+
+RUN phpcs --config-set installed_paths \
+    /root/.config/composer/vendor/codeigniter/coding-standard
+
+# Install JS/CSS formatting and linting tools globally
+RUN npm install -g \
+    eslint \
+    prettier \
+    stylelint \
+    stylelint-config-standard
+
+COPY apache.conf /etc/apache2/sites-available/000-default.conf
+COPY xdebug.ini /usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini
+
+RUN echo "zlib.output_compression=Off" > /usr/local/etc/php/conf.d/zlib.ini
+
+WORKDIR /var/www/html

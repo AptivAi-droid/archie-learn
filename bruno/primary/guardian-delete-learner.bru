@@ -1,0 +1,23 @@
+meta {
+  name: guardian-delete-learner
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{base_url}}/{{api}}/primary/guardian/learners/{{learner_id}}
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+body:json {
+  { "confirm": "DELETE" }
+}
+
+docs {
+  200 { ok }. 422 without the confirm word.
+}

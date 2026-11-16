@@ -1,0 +1,19 @@
+meta {
+  name: learner-adult-route-blocked
+  type: http
+  seq: 14
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/guardian/learners
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{child_token}}
+}
+
+docs {
+  NEGATIVE: 401. A child token never reaches adult routes.
+}

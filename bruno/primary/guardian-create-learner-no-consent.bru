@@ -1,0 +1,23 @@
+meta {
+  name: guardian-create-learner-no-consent
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{base_url}}/{{api}}/primary/guardian/learners
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+body:json {
+  { "display_name": "Lulu", "grade": 3 }
+}
+
+docs {
+  NEGATIVE: 422 Permission is required.
+}

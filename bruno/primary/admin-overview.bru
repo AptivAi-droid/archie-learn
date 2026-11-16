@@ -1,0 +1,19 @@
+meta {
+  name: admin-overview
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/admin/overview
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 counts, settings, content, access_log (admin token). 403 otherwise. Contains no child names.
+}

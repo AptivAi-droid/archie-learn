@@ -1,0 +1,19 @@
+meta {
+  name: guardian-activity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/guardian/learners/{{learner_id}}/activity
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 { learner, lessons[], last_practised_at }
+}

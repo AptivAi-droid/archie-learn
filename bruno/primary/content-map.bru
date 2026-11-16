@@ -1,0 +1,19 @@
+meta {
+  name: content-map
+  type: http
+  seq: 18
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/content
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 { lessons[] } metadata only, never answers.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: guardian-withdraw-consent
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{base_url}}/{{api}}/primary/guardian/learners/{{learner_id}}/consent/withdraw
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 learner with consent.state = withdrawn. Child tokens then return 401.
+}

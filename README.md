@@ -22,3 +22,8 @@ cd frontend && npm ci && npm run dev            # http://localhost:5173/archie-l
 - `.github/workflows/deploy.yml` — builds `frontend/` for GitHub Pages (`master` + `dev`).
 
 Branches: `master` = production, `dev` = pilot/testing. Never commit `.env`.
+
+## Archie Learn Primary (Grade 3 pilot — local demo only)
+A separate experience for primary learners lives in `primary/` (static client) and `backend/app/**/Primary/`
+(additive API under `/api/v1/primary`). It is **not** ready for real children. Start with
+[docs/primary/README.md](docs/primary/README.md).

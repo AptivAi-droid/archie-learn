@@ -1,0 +1,23 @@
+meta {
+  name: guardian-create-learner
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{base_url}}/{{api}}/primary/guardian/learners
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+body:json {
+  { "display_name": "Lulu", "grade": 3, "avatar": "sun", "consent": { "version": "{{consent_version}}", "authority_confirmed": true, "accepted": true } }
+}
+
+docs {
+  201 learner. 422 without consent, with digits in the name, or grade outside 1-7. 409 over the profile limit.
+}

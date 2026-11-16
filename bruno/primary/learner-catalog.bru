@@ -1,0 +1,19 @@
+meta {
+  name: learner-catalog
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/learner/catalog
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{child_token}}
+}
+
+docs {
+  200 { content_status, lessons[], progress[] }. 401 with an adult token.
+}

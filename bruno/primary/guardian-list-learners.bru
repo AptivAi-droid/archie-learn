@@ -1,0 +1,19 @@
+meta {
+  name: guardian-list-learners
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{base_url}}/{{api}}/primary/guardian/learners
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{adult_token}}
+}
+
+docs {
+  200 [ learner ]. 401 without token, 403 for non-parent roles.
+}
