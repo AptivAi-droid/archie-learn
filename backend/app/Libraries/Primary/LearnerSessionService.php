@@ -9,6 +9,7 @@ use App\Libraries\Format;
 use App\Models\Primary\PrimaryConsentModel;
 use App\Models\Primary\PrimaryLearnerModel;
 use App\Models\Primary\PrimaryLearnerSessionModel;
+use App\Models\ProfileModel;
 use Config\Database;
 use Config\Primary;
 
@@ -71,6 +72,12 @@ class LearnerSessionService
             throw new ApiException('Please ask a grown-up to sign you in again.', 401);
         }
 
+        // The child's access hangs on the guardian's standing: if that adult account has been
+        // banned, deactivated or is no longer a parent account, the child session stops too.
+        if (! self::guardianInGoodStanding((int) $learner['guardian_id'])) {
+            throw new ApiException('Please ask a grown-up to sign you in again.', 401);
+        }
+
         if (! self::consentActive((int) $learner['id'])) {
             throw new ApiException('A grown-up needs to give permission again before you can carry on.', 403, [], ['code' => 'CONSENT_REQUIRED']);
         }
@@ -115,6 +122,19 @@ class LearnerSessionService
     public function touch(int $sessionId): void
     {
         Database::connect()->table('primary_learner_sessions')->where('id', $sessionId)->update(['last_used_at' => Format::now()]);
+    }
+
+    /**
+     * Whether the managing adult's account is still an active, unbanned parent account.
+     *
+     * @param int $guardianId Shield user id
+     */
+    public static function guardianInGoodStanding(int $guardianId): bool
+    {
+        $user    = auth()->getProvider()->findById($guardianId);
+        $profile = model(ProfileModel::class)->select('role')->where('user_id', $guardianId)->first();
+
+        return $user !== null && (bool) $user->active && ! $user->isBanned() && ($profile['role'] ?? null) === 'parent';
     }
 
     /**

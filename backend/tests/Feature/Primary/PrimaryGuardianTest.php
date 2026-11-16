@@ -165,6 +165,17 @@ final class PrimaryGuardianTest extends PrimaryTestCase
         $this->api('get', 'primary/learner/me', [], $b)->assertStatus(401);
     }
 
+    public function testBanningTheGuardianAccountStopsTheChildSessionToo(): void
+    {
+        $parent = $this->adult('parent');
+        $token  = $this->childToken($parent['token'], $this->child($parent['token']));
+        $this->api('get', 'primary/learner/me', [], $token)->assertStatus(200);
+
+        auth()->getProvider()->findById($parent['id'])->ban('test');
+        $this->api('get', 'primary/learner/me', [], $token)->assertStatus(401);
+        $this->sync($token, [])->assertStatus(401);
+    }
+
     public function testSessionTokenIsStoredOnlyAsAHashAndExpires(): void
     {
         $parent = $this->adult('parent');

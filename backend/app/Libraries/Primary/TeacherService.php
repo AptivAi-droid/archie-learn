@@ -194,7 +194,8 @@ class TeacherService
             ->orderBy('primary_learners.display_name', 'ASC')
             ->findAll();
 
-        return array_values(array_filter($rows, static fn (array $r): bool => LearnerSessionService::consentActive((int) $r['id'])));
+        return array_values(array_filter($rows, static fn (array $r): bool => LearnerSessionService::consentActive((int) $r['id'])
+            && LearnerSessionService::guardianInGoodStanding((int) $r['guardian_id'])));
     }
 
     /**
