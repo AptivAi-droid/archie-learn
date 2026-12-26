@@ -30,7 +30,7 @@ class AuthService
      *
      * @param array<string, mixed> $input { email, password, dob }
      * @return array{token: string, profile: array<string, mixed>}
-     * @throws ApiException 422 invalid / under 13 / adult (code ADULT), 409 duplicate email
+     * @throws ApiException 422 invalid or impossible date of birth / under 13 / adult (code ADULT), 409 duplicate email
      */
     public function register(array $input): array
     {
@@ -39,6 +39,12 @@ class AuthService
             'password' => 'required|min_length[8]|max_length[72]',
             'dob'      => 'required|valid_date[Y-m-d]',
         ], self::messages());
+
+        $dobProblem = Format::dobProblem((string) $input['dob']);
+
+        if ($dobProblem !== null) {
+            throw ApiException::validation(['dob' => $dobProblem]);
+        }
 
         $age = Format::age((string) $input['dob']);
 

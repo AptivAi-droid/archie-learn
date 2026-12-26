@@ -43,6 +43,26 @@ final class AuthTest extends ApiTestCase
         $this->assertSame('ADULT', $this->body($response)['code']);
     }
 
+    public function testRegisterRejectsABirthDateInTheFuture(): void
+    {
+        // 14 years ahead would otherwise read as age 14 and pass the 13-17 check.
+        $future   = gmdate('Y-m-d', strtotime('+14 years +10 days'));
+        $response = $this->api('post', 'auth/register', ['email' => $this->email(), 'password' => 'secret-pass-1', 'dob' => $future]);
+
+        $response->assertStatus(422);
+        $this->assertSame("Your date of birth can't be in the future.", $this->body($response)['errors']['dob']);
+    }
+
+    public function testRegisterRejectsImpossibleOrAncientBirthDates(): void
+    {
+        foreach (['2011-02-30', gmdate('Y-m-d', strtotime('-130 years'))] as $dob) {
+            $response = $this->api('post', 'auth/register', ['email' => $this->email(), 'password' => 'secret-pass-1', 'dob' => $dob]);
+
+            $response->assertStatus(422);
+            $this->assertArrayHasKey('dob', $this->body($response)['errors'], $dob);
+        }
+    }
+
     public function testRegisterDuplicateEmailIs409(): void
     {
         $email = $this->email();

@@ -174,6 +174,12 @@ class ApplicationService
             throw ApiException::validation(['application_data' => 'Please complete the application form.']);
         }
 
+        $dobProblem = Format::dobProblem((string) $input['dob']);
+
+        if ($dobProblem !== null) {
+            throw ApiException::validation(['dob' => $dobProblem]);
+        }
+
         if (Format::age((string) $input['dob']) < 18) {
             throw new ApiException('Adult signup is for ages 18 and older. Please sign up as a student.', 422);
         }

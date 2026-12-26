@@ -116,6 +116,18 @@ final class ApplicationAdminTest extends ApiTestCase
         $this->assertSame([], $this->claude->calls);
     }
 
+    public function testApplicantBirthDateCannotBeInTheFuture(): void
+    {
+        $input        = $this->application();
+        $input['dob'] = gmdate('Y-m-d', strtotime('+30 years'));
+
+        $response = $this->api('post', 'applications', $input);
+
+        $response->assertStatus(422);
+        $this->assertArrayHasKey('dob', $this->body($response)['errors']);
+        $this->assertSame([], $this->claude->calls);
+    }
+
     public function testAdminOverviewRequiresAdmin(): void
     {
         $student = $this->student();

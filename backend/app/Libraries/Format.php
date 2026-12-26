@@ -61,7 +61,37 @@ final class Format
             return 0;
         }
 
-        return $birth->diff(new \DateTimeImmutable('today', new \DateTimeZone('UTC')))->y;
+        $diff = $birth->diff(new \DateTimeImmutable('today', new \DateTimeZone('UTC')));
+
+        // A birth date in the future is not an age: diff() reports it as positive years.
+        return $diff->invert === 1 ? 0 : $diff->y;
+    }
+
+    /**
+     * Why a date of birth can't be right, or null when it is plausible.
+     * Catches a date in the future (which would otherwise read as a valid age)
+     * and one more than 120 years ago.
+     *
+     * @param string $dob Date of birth, Y-m-d, already format-checked
+     */
+    public static function dobProblem(string $dob): ?string
+    {
+        $birth = \DateTimeImmutable::createFromFormat('!Y-m-d', $dob, new \DateTimeZone('UTC'));
+        $today = new \DateTimeImmutable('today', new \DateTimeZone('UTC'));
+
+        if ($birth === false || $birth->format('Y-m-d') !== $dob) {
+            return 'Please enter your date of birth as YYYY-MM-DD.';
+        }
+
+        if ($birth > $today) {
+            return 'Your date of birth can\'t be in the future.';
+        }
+
+        if (self::age($dob) > 120) {
+            return 'Please check your date of birth.';
+        }
+
+        return null;
     }
 
     /**

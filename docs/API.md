@@ -39,7 +39,7 @@ This file is the contract between them. Change it first, then both sides.
 
 | Method | Path | Auth | Body | Response |
 |---|---|---|---|---|
-| POST | `/auth/register` | – (throttled) | `{ email, password, dob }` | `201 { token, profile }` — students only. `dob` → age 13–19 required: `<13` → `422 "Archie is for learners aged 13 and up."`; `≥18` → `422` with `"code": "ADULT"` (frontend routes adults to /apply). Password ≥ 8 chars. Duplicate email → `409`. |
+| POST | `/auth/register` | – (throttled) | `{ email, password, dob }` | `201 { token, profile }` — students only. `dob` → age 13–17 required. A date in the future, an impossible date or one over 120 years ago → `422` with `errors.dob`. `<13` → `422 "Archie is for learners aged 13 and up."`; `≥18` → `422` with `"code": "ADULT"` (frontend routes adults to /apply). Password ≥ 8 chars. Duplicate email → `409`. |
 | POST | `/auth/login` | – (throttled) | `{ email, password }` | `{ token, profile }`. Bad creds → `401 "That email and password don't match."` |
 | POST | `/auth/logout` | 🔒 | – | `{ ok: true }` (revokes current token) |
 | GET | `/me` | 🔒 | – | `{ profile }` |
@@ -52,7 +52,7 @@ This file is the contract between them. Change it first, then both sides.
 
 | Method | Path | Auth | Body | Response |
 |---|---|---|---|---|
-| POST | `/applications` | – (throttled) | `{ email, password, role: "teacher"\|"parent", dob, application_data: {…} }` | `{ status: "NEEDS_REVIEW"\|"REJECTED", message }` — never a token. Age must be ≥18. **No adult account is ever created automatically** (minors' safety): Claude (Sonnet 5.5, effort medium) vets `application_data` and its decision/confidence/reasoning/red flags are stored only as a recommendation for the admin. The application is stored as `NEEDS_REVIEW`, or `REJECTED` when the AI clearly rejects it. Only `PUT /admin/applications/{id}` with `APPROVED` creates the account. AI failure → `NEEDS_REVIEW` (fail safe). |
+| POST | `/applications` | – (throttled) | `{ email, password, role: "teacher"\|"parent", dob, application_data: {…} }` | `{ status: "NEEDS_REVIEW"\|"REJECTED", message }` — never a token. Age must be ≥18, and the same date-of-birth checks as `/auth/register` apply (no future, impossible or 120+ year dates). **No adult account is ever created automatically** (minors' safety): Claude (Sonnet 5.5, effort medium) vets `application_data` and its decision/confidence/reasoning/red flags are stored only as a recommendation for the admin. The application is stored as `NEEDS_REVIEW`, or `REJECTED` when the AI clearly rejects it. Only `PUT /admin/applications/{id}` with `APPROVED` creates the account. AI failure → `NEEDS_REVIEW` (fail safe). |
 
 ## Tutor chat (student)
 
