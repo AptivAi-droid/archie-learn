@@ -1,10 +1,11 @@
 /**
  * BUDDY SYSTEM — Archie Learn Companion
- * Based on Claude Code's buddy/ architecture (Anthropic, 2026).
+ * Species, names and descriptions are Archie Learn's own. Growth (XP, level, stage,
+ * stats) is worked out by the API from the learner's activity.
  * Deterministic species assignment via Mulberry32 PRNG seeded from userId.
  */
 
-// ─── Mulberry32 PRNG (same algorithm as Claude Code source) ─────────────────
+// ─── Mulberry32 PRNG (public-domain algorithm by Tommy Ettinger) ────────────
 function mulberry32(seed) {
   return function () {
     seed |= 0
