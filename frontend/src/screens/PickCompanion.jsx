@@ -32,17 +32,6 @@ function pickDeterministicChoices(userId, count = 8) {
   return shuffled.slice(0, count)
 }
 
-const STAT_NAMES = ['FOCUS', 'CURIOSITY', 'PERSISTENCE', 'COLLABORATION', 'SPEED', 'ACCURACY']
-
-function generateStats(seed) {
-  const rng = mulberry32(seed)
-  const stats = {}
-  for (const stat of STAT_NAMES) {
-    stats[stat] = Math.floor(rng() * 60) + 40 // 40-100
-  }
-  return stats
-}
-
 export default function PickCompanion() {
   const { user } = useAuth()
   const navigate = useNavigate()
@@ -60,18 +49,10 @@ export default function PickCompanion() {
     setSaving(true)
     setError('')
     try {
-      // Seed stats based on user + species id (so same pick = same stats)
-      const seedStr = String(user.id) + picked.id
-      let h = 0
-      for (let i = 0; i < seedStr.length; i++) h = (Math.imul(31, h) + seedStr.charCodeAt(i)) | 0
-      const stats = generateStats(Math.abs(h))
-
+      // Level, XP and stats are worked out by the server from the learner's activity.
       const buddy_data = {
         species: picked,
         nickname: nickname.trim() || picked.name,
-        stats,
-        level: 1,
-        xp: 0,
         assignedAt: new Date().toISOString(),
       }
 

@@ -105,12 +105,26 @@ final class PracticeTest extends ApiTestCase
         $this->assertIsInt($progress['sessions'][0]['id']);
         $this->assertSame([], $progress['answers']);
 
-        $this->assertSame(['buddy_data' => null], $this->body($this->api('get', 'buddy', [], $student['token'])));
-        $this->api('put', 'buddy', ['buddy_data' => ['species' => 'owl', 'level' => 2]], $student['token'])->assertStatus(200);
+        $this->assertSame(['buddy_data' => null, 'growth' => null], $this->body($this->api('get', 'buddy', [], $student['token'])));
+
+        // Level, XP and stats are the server's: a client-sent level is dropped.
+        $this->api('put', 'buddy', ['buddy_data' => ['species' => 'owl', 'nickname' => 'Hoot', 'level' => 9, 'stats' => ['FOCUS' => 100]]], $student['token'])->assertStatus(200);
+        $body  = $this->body($this->api('get', 'buddy', [], $student['token']));
+        $buddy = $body['buddy_data'];
         // MySQL JSON columns normalise key order, so compare keys/values/types, not order.
-        $buddy = $this->body($this->api('get', 'buddy', [], $student['token']))['buddy_data'];
         ksort($buddy);
-        $this->assertSame(['level' => 2, 'species' => 'owl'], $buddy);
+        $this->assertSame(['nickname' => 'Hoot', 'species' => 'owl'], $buddy);
+
+        // Growth from today's activity: active day 20 + one chat session 15 + one lesson topic 30.
+        $growth = $body['growth'];
+        $this->assertSame(65, $growth['xp_total']);
+        $this->assertSame(65, $growth['xp_today']);
+        $this->assertSame(1, $growth['level']);
+        $this->assertSame('Hatchling', $growth['stage']);
+        $this->assertSame(100, $growth['xp_for_next']);
+        $this->assertSame(['FOCUS', 'CURIOSITY', 'PERSISTENCE', 'COLLABORATION', 'SPEED', 'ACCURACY'], array_keys($growth['stats']));
+        $this->assertSame(10, $growth['stats']['ACCURACY']);
+
         $this->api('put', 'buddy', ['buddy_data' => [1, 2, 3]], $student['token'])->assertStatus(422);
     }
 

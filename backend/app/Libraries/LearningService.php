@@ -108,16 +108,40 @@ class LearningService
     }
 
     /**
-     * The student's buddy data, or null.
+     * Fields the server works out itself (BuddyGrowth); never taken from the client.
+     */
+    private const BUDDY_SERVER_FIELDS = ['level', 'xp', 'stats', 'xp_total', 'stage'];
+
+    /**
+     * The student's buddy (species and nickname they chose) and its growth, worked out on the
+     * server from their activity.
      *
      * @param int $userId Student
-     * @return array{buddy_data: array<mixed>|null}
+     * @return array{buddy_data: array<mixed>|null, growth: array<string, mixed>|null}
      */
     public function buddy(int $userId): array
     {
         $row = model(BuddyCompanionModel::class)->where('user_id', $userId)->first();
 
-        return ['buddy_data' => $row === null ? null : Format::jsonArray($row['buddy_data'])];
+        if ($row === null) {
+            return ['buddy_data' => null, 'growth' => null];
+        }
+
+        return [
+            'buddy_data' => self::withoutServerFields(Format::jsonArray($row['buddy_data'])),
+            'growth'     => BuddyGrowth::forUser($userId),
+        ];
+    }
+
+    /**
+     * Drops the fields the server owns from client-supplied buddy data.
+     *
+     * @param array<mixed> $data Buddy data
+     * @return array<mixed>
+     */
+    private static function withoutServerFields(array $data): array
+    {
+        return array_diff_key($data, array_flip(self::BUDDY_SERVER_FIELDS));
     }
 
     /**
@@ -125,12 +149,16 @@ class LearningService
      *
      * @param int                  $userId Student
      * @param array<string, mixed> $input  { buddy_data: object }
-     * @return array{buddy_data: array<mixed>}
+     * @return array{buddy_data: array<mixed>, growth: array<string, mixed>}
      * @throws ApiException 422 when buddy_data is not an object or exceeds 16 KB
      */
     public function saveBuddy(int $userId, array $input): array
     {
         $data = $input['buddy_data'] ?? null;
+
+        if (is_array($data) && ($data === [] || ! array_is_list($data))) {
+            $data = self::withoutServerFields($data);
+        }
 
         if (! is_array($data) || ($data !== [] && array_is_list($data))) {
             throw ApiException::validation(['buddy_data' => 'buddy_data must be an object.']);
@@ -148,7 +176,7 @@ class LearningService
         if ($existing === null) {
             $this->insert($model, ['user_id' => $userId, 'buddy_data' => $json]);
 
-            return ['buddy_data' => $data];
+            return ['buddy_data' => $data, 'growth' => BuddyGrowth::forUser($userId)];
         }
 
         try {
@@ -161,7 +189,7 @@ class LearningService
             throw $e;
         }
 
-        return ['buddy_data' => $data];
+        return ['buddy_data' => $data, 'growth' => BuddyGrowth::forUser($userId)];
     }
 
     /**

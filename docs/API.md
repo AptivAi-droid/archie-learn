@@ -84,8 +84,22 @@ This file is the contract between them. Change it first, then both sides.
 
 | Method | Path | Auth | Body | Response |
 |---|---|---|---|---|
-| GET | `/buddy` | 🔒 student | – | `{ buddy_data: object\|null }` |
-| PUT | `/buddy` | 🔒 student | `{ buddy_data: object }` (≤ 16 KB JSON) | `{ buddy_data }` |
+| GET | `/buddy` | 🔒 student | – | `{ buddy_data: object\|null, growth: Growth\|null }` (`growth` is null until a buddy is saved) |
+| PUT | `/buddy` | 🔒 student | `{ buddy_data: object }` (≤ 16 KB JSON; the learner's choice, e.g. `species`, `nickname`) | `{ buddy_data, growth }` |
+
+`buddy_data` holds only what the learner chose. The server drops `level`, `xp`, `stats`, `xp_total` and
+`stage` from it and works growth out itself from the learner's activity (`BuddyGrowth`), so the browser
+can't edit it:
+
+`Growth = { xp_total, xp_today, level, xp_into_level, xp_for_next, stage, stage_index, next_stage, next_stage_level, stats: { FOCUS, CURIOSITY, PERSISTENCE, COLLABORATION, SPEED, ACCURACY } }`
+
+- XP per UTC day (last 365 days): 20 for any activity; 15 per chat session (max 3/day); 25 per fully
+  correct and 10 per partly correct practice answer (max 10 answers/day); 30 per different lesson topic
+  opened (max 4/day).
+- Level n needs n × 100 XP to reach n + 1. Stages: Hatchling (1–2), Explorer (3–5), Scholar (6–9), Champion (10+).
+- Stats run 10–100 and are earned: FOCUS (messages per chat session), CURIOSITY (topics and subjects
+  explored), PERSISTENCE (active days in the last 30), COLLABORATION (classes joined, parent linked),
+  SPEED (practice answers in the last 30 days), ACCURACY (average on the latest 50 answers).
 
 ## Parent ↔ student linking
 

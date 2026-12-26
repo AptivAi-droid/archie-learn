@@ -1,15 +1,19 @@
 /**
- * BuddyCard — displays a learner's BUDDY companion
- * Integrates with the BUDDY system from src/lib/buddy.js
+ * BuddyCard — displays a learner's companion ("buddy").
+ * The learner chooses the species and nickname; level, XP, stats and stage come from
+ * the API (GET /buddy → growth), worked out from their real activity.
  */
 import { useState, useEffect } from 'react'
 import { buddy as buddyApi } from '../lib/api'
 import { useAuth } from '../contexts/AuthContext'
-import { assignBuddy, addXp, XP_REWARDS, RARITY_COLOURS, RARITY_BG, xpForLevel } from '../lib/buddy'
+import { assignBuddy, RARITY_COLOURS, RARITY_BG, STAGE_STYLES } from '../lib/buddy'
 
-export default function BuddyCard({ compact = false, sessionCompleted = false }) {
+const SEEN_LEVEL_KEY = 'archie.buddy.seenLevel'
+
+export default function BuddyCard({ compact = false }) {
   const { user } = useAuth()
   const [buddy, setBuddy] = useState(null)
+  const [growth, setGrowth] = useState(null)
   const [loading, setLoading] = useState(true)
   const [levelUp, setLevelUp] = useState(false)
 
@@ -17,23 +21,17 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
     if (user?.id) loadBuddy()
   }, [user?.id])
 
-  // Award XP when a session completes
-  useEffect(() => {
-    if (sessionCompleted && buddy) awardXp(XP_REWARDS.chat_session)
-  }, [sessionCompleted])
-
   async function loadBuddy() {
     setLoading(true)
     try {
-      const { buddy_data } = await buddyApi.get()
-      if (buddy_data) {
-        setBuddy(buddy_data)
-      } else {
-        // First time — assign deterministically from the user id
-        const newBuddy = assignBuddy(String(user.id))
-        setBuddy(newBuddy)
-        buddyApi.save(newBuddy).catch((err) => console.warn('Buddy save failed:', err.message))
+      let result = await buddyApi.get()
+      if (!result.buddy_data) {
+        // First time — assign a species deterministically from the user id
+        result = await buddyApi.save(assignBuddy(String(user.id)))
       }
+      setBuddy(result.buddy_data)
+      setGrowth(result.growth)
+      noteLevelUp(result.growth)
     } catch (err) {
       console.error('Buddy load failed:', err)
     } finally {
@@ -41,35 +39,32 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
     }
   }
 
-  async function awardXp(amount) {
-    if (!buddy) return
-    const prevLevel = buddy.level
-    const updated = addXp(buddy, amount)
-    setBuddy(updated)
-    if (updated.level > prevLevel) setLevelUp(true)
-    try {
-      await buddyApi.save(updated)
-    } catch (err) {
-      console.warn('Buddy XP save failed:', err.message)
-    }
+  // Celebrate once when the server-reported level is higher than the last one seen here.
+  function noteLevelUp(g) {
+    if (!g) return
+    const key = `${SEEN_LEVEL_KEY}.${user.id}`
+    const seen = Number(localStorage.getItem(key) || 0)
+    if (seen > 0 && g.level > seen) setLevelUp(true)
+    localStorage.setItem(key, String(g.level))
   }
 
   if (loading) return <BuddySkeleton compact={compact} />
-  if (!buddy) return null
+  if (!buddy?.species || !growth) return null
 
-  const { species, stats, level, xp, nickname } = buddy
+  const { species, nickname } = buddy
+  const { level, xp_into_level, xp_for_next, xp_today, stage, next_stage, next_stage_level, stats } = growth
+  const style = STAGE_STYLES[stage] || STAGE_STYLES.Hatchling
   const displayName = nickname || species.name
-  const xpNeeded = xpForLevel(level)
-  const xpPct = Math.min(100, Math.round((xp / xpNeeded) * 100))
-  const topStats = Object.entries(stats).sort((a, b) => b[1] - a[1]).slice(0, 3)
+  const xpPct = Math.min(100, Math.round((xp_into_level / xp_for_next) * 100))
+  const topStats = Object.entries(stats || {}).sort((a, b) => b[1] - a[1]).slice(0, 3)
 
   if (compact) {
     return (
       <div className={`rounded-2xl p-3 flex items-center gap-3 ${RARITY_BG[species.rarity]}`}>
-        <span className="text-3xl">{species.emoji}</span>
+        <span className={`text-3xl rounded-full ${style.ring}`}>{species.emoji}</span>
         <div className="flex-1 min-w-0">
           <p className="text-navy font-bold text-sm truncate">{displayName}</p>
-          <p className={`text-xs font-semibold ${RARITY_COLOURS[species.rarity]}`}>{species.rarity} · Lv {level}</p>
+          <p className={`text-xs font-semibold ${RARITY_COLOURS[species.rarity]}`}>{stage} · Lv {level}</p>
           <div className="mt-1 h-1.5 bg-gray-200 rounded-full overflow-hidden">
             <div className="h-full bg-gold rounded-full transition-all duration-500" style={{ width: `${xpPct}%` }} />
           </div>
@@ -85,19 +80,22 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
     <div className={`rounded-2xl p-5 shadow-sm ${RARITY_BG[species.rarity]}`}>
       {levelUp && (
         <div className="mb-3 bg-gold text-navy text-center text-sm font-bold py-2 rounded-xl animate-pulse">
-          🎉 {species.name} reached Level {level}!
+          🎉 {displayName} reached Level {level}!
         </div>
       )}
 
       {/* Header */}
       <div className="flex items-center gap-4 mb-4">
-        <div className="text-6xl leading-none">{species.emoji}</div>
+        <div className={`leading-none rounded-full p-2 ${style.size} ${style.ring}`} aria-hidden="true">{species.emoji}</div>
         <div>
           <h3 className="text-navy font-bold text-lg">{displayName}</h3>
           {nickname && nickname !== species.name && (
             <p className="text-xs text-gray-400 -mt-0.5">{species.name}</p>
           )}
-          <p className={`text-sm font-bold ${RARITY_COLOURS[species.rarity]}`}>{species.rarity}</p>
+          <p className="text-sm">
+            <span className={`font-bold ${RARITY_COLOURS[species.rarity]}`}>{species.rarity}</span>
+            <span className={`ml-2 text-xs font-bold px-2 py-0.5 rounded-full ${style.badge}`}>{style.icon} {stage}</span>
+          </p>
           <p className="text-xs text-gray-500 mt-0.5 italic">"{species.soul}"</p>
         </div>
       </div>
@@ -106,7 +104,7 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
       <div className="mb-4">
         <div className="flex justify-between text-xs text-gray-500 mb-1">
           <span className="font-bold text-navy">Level {level}</span>
-          <span>{xp} / {xpNeeded} XP</span>
+          <span>{xp_into_level} / {xp_for_next} XP</span>
         </div>
         <div className="h-2.5 bg-gray-200 rounded-full overflow-hidden">
           <div
@@ -114,6 +112,10 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
             style={{ width: `${xpPct}%` }}
           />
         </div>
+        <p className="mt-1 text-xs text-gray-500">
+          {xp_today > 0 ? `+${xp_today} XP today` : 'Study today to earn XP'}
+          {next_stage ? ` · becomes ${next_stage} at Level ${next_stage_level}` : ''}
+        </p>
       </div>
 
       {/* Top Stats */}
@@ -135,7 +137,7 @@ export default function BuddyCard({ compact = false, sessionCompleted = false })
 
       {/* Archie note */}
       <p className="mt-4 text-xs text-gray-400 italic text-center">
-        Your companion grows as you learn. Keep the streak going.
+        Your companion grows when you chat with Archie, practise and open lessons. Keep the streak going.
       </p>
     </div>
   )

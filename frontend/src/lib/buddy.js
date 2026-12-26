@@ -52,60 +52,32 @@ export const SPECIES = [
 
 const RARITY_WEIGHTS = { Common: 55, Uncommon: 25, Rare: 12, Epic: 6, Legendary: 2 }
 
-// ─── Learner Stats (renamed from Claude Code's DEBUGGING/CHAOS/SNARK) ───────
-const STAT_NAMES = ['FOCUS', 'CURIOSITY', 'PERSISTENCE', 'COLLABORATION', 'SPEED', 'ACCURACY']
-
 // ─── Core Assignment (deterministic — same userId always → same species) ────
+// Only the species is chosen here. Level, XP, stats and stage are worked out by
+// the API from the learner's activity (GET /buddy → growth), so they can't be edited
+// in the browser.
 export function assignBuddy(userId) {
   const seed = hashUserId(userId)
   const rng = mulberry32(seed)
 
-  // Build weighted pool
   const pool = []
   for (const species of SPECIES) {
     const weight = RARITY_WEIGHTS[species.rarity]
     for (let i = 0; i < weight; i++) pool.push(species)
   }
 
-  const species = pool[Math.floor(rng() * pool.length)]
-
-  // Generate stats (0–100)
-  const stats = {}
-  for (const stat of STAT_NAMES) {
-    stats[stat] = Math.floor(rng() * 60) + 40 // 40–100 range
-  }
-
   return {
-    species,
-    stats,
+    species: pool[Math.floor(rng() * pool.length)],
     assignedAt: new Date().toISOString(),
-    level: 1,
-    xp: 0,
   }
 }
 
-// ─── XP & Levelling ──────────────────────────────────────────────────────────
-export function xpForLevel(level) {
-  return level * 100
-}
-
-export function addXp(buddy, amount) {
-  const updated = { ...buddy, xp: (buddy.xp || 0) + amount }
-  while (updated.xp >= xpForLevel(updated.level)) {
-    updated.xp -= xpForLevel(updated.level)
-    updated.level = (updated.level || 1) + 1
-  }
-  return updated
-}
-
-// XP rewards
-export const XP_REWARDS = {
-  chat_session: 15,
-  question_correct: 25,
-  question_partial: 10,
-  streak_day: 20,
-  lesson_complete: 30,
-  dream_consolidation: 50,
+// ─── Growth stages (names match the API's BuddyGrowth::STAGES) ───────────────
+export const STAGE_STYLES = {
+  Hatchling: { size: 'text-5xl', ring: 'ring-2 ring-gray-200', badge: 'bg-gray-100 text-gray-600', icon: '🥚' },
+  Explorer:  { size: 'text-6xl', ring: 'ring-4 ring-green-200', badge: 'bg-green-100 text-green-700', icon: '🧭' },
+  Scholar:   { size: 'text-7xl', ring: 'ring-4 ring-blue-300', badge: 'bg-blue-100 text-blue-700', icon: '📚' },
+  Champion:  { size: 'text-8xl', ring: 'ring-4 ring-yellow-400 shadow-lg shadow-yellow-200', badge: 'bg-yellow-100 text-yellow-800', icon: '🏆' },
 }
 
 // ─── Rarity display helpers ───────────────────────────────────────────────────
