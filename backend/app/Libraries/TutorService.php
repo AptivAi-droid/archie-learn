@@ -193,13 +193,28 @@ class TutorService
     {
         $name   = mb_substr(Format::cleanText((string) ($profile['first_name'] ?? 'Learner')), 0, 50) ?: 'Learner';
         $grade  = $profile['grade'] ?? 10;
-        $system = Prompts::tutorSystem($name, $grade, Format::cleanText((string) $session['subject']));
+        $subject = Format::cleanText((string) $session['subject']);
+        $history = $this->history((int) $session['id']);
+        $caps    = '';
+
+        if (config(Archie::class)->capsFeed) {
+            $latest = '';
+            foreach (array_reverse($history) as $m) {
+                if ($m['role'] === 'user') {
+                    $latest = $m['content'];
+                    break;
+                }
+            }
+            $caps = CapsContext::forPrompt($subject, $grade, $latest);
+        }
+
+        $system = Prompts::tutorSystem($name, $grade, $subject, $caps);
 
         try {
             $response = service('claude')->message(
                 config(Archie::class)->tutorModel,
                 $system,
-                $this->history((int) $session['id']),
+                $history,
                 4096,
                 'low',
             );

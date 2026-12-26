@@ -21,4 +21,9 @@ Project-specific facts and approved exceptions:
   POPIA applies, students join classes only by entering the teacher's code (consent).
 - Tutoring: `claude-sonnet-5-5` (effort `low`). Marking: `claude-haiku-4-5`. The server builds every
   prompt; the browser never sends a system prompt or model answers.
+- Optional AI provider for free testing: `AI_PROVIDER=cloudflare` switches all three AI calls to
+  Cloudflare Workers AI (`CloudflareClient`, same interface). Claude stays the default.
+- CAPS feed: `CapsContext` appends the learner's grade/subject topic map and the matching topic notes
+  after the verbatim tutor prompt (never inside or before SAFEGUARDING). Source: `backend/app/Data/caps.json`,
+  regenerated from the frontend lesson library with `node frontend/scripts/export-caps.mjs`.
 - No quiz-based assessment of learning style (behavioural inference only).

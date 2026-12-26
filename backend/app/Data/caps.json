@@ -1,0 +1,3723 @@
+{
+ "Mathematics": {
+  "8": [
+   {
+    "topic": "Whole Numbers & Integers",
+    "capsRef": "Grade 8 – Numbers, Operations & Relationships",
+    "summary": "Counting, ordering, comparing and calculating with whole numbers and integers, including order of operations (BODMAS).",
+    "keyConcepts": [
+     "Place value up to billions",
+     "Rounding to significant figures",
+     "Integers: positive and negative numbers",
+     "Order of operations: Brackets, Orders, Division/Multiplication, Addition/Subtraction",
+     "Multiples, factors, prime numbers, LCM and HCF"
+    ],
+    "workedExample": {
+     "question": "Calculate: 3 + 4 × (6 − 2)²",
+     "steps": [
+      "Step 1 (Brackets): 6 − 2 = 4",
+      "Step 2 (Orders/Exponents): 4² = 16",
+      "Step 3 (Multiplication): 4 × 16 = 64",
+      "Step 4 (Addition): 3 + 64 = 67"
+     ],
+     "answer": "67"
+    }
+   },
+   {
+    "topic": "Fractions & Decimals",
+    "capsRef": "Grade 8 – Numbers, Operations & Relationships",
+    "summary": "Working with common fractions, mixed numbers, decimal fractions and percentages.",
+    "keyConcepts": [
+     "Equivalent fractions and simplification",
+     "Adding and subtracting fractions with unlike denominators",
+     "Multiplying and dividing fractions",
+     "Converting between fractions, decimals and percentages",
+     "Percentage increase and decrease"
+    ],
+    "workedExample": {
+     "question": "Calculate: 2½ + 1¾",
+     "steps": [
+      "Convert to improper fractions: 5/2 + 7/4",
+      "Find common denominator: 10/4 + 7/4",
+      "Add: 17/4 = 4¼"
+     ],
+     "answer": "4¼"
+    }
+   },
+   {
+    "topic": "Ratio & Proportion",
+    "capsRef": "Grade 8 – Numbers, Operations & Relationships",
+    "summary": "Ratios, rate and proportion in real-world contexts.",
+    "keyConcepts": [
+     "Simplifying ratios",
+     "Dividing quantities in a given ratio",
+     "Direct and indirect proportion",
+     "Rate (e.g. km/h, R/kg)"
+    ],
+    "workedExample": {
+     "question": "Divide R600 in the ratio 2:3.",
+     "steps": [
+      "Total parts: 2 + 3 = 5",
+      "One part: R600 ÷ 5 = R120",
+      "First share: 2 × R120 = R240",
+      "Second share: 3 × R120 = R360"
+     ],
+     "answer": "R240 and R360"
+    }
+   },
+   {
+    "topic": "Algebraic Expressions",
+    "capsRef": "Grade 8 – Algebra",
+    "summary": "Introducing algebra: writing, simplifying and substituting into expressions.",
+    "keyConcepts": [
+     "Variables, constants, coefficients and terms",
+     "Like and unlike terms",
+     "Collecting like terms (simplifying)",
+     "Multiplying a monomial by a polynomial",
+     "Substituting values into expressions"
+    ],
+    "workedExample": {
+     "question": "Simplify: 3x + 5y − 2x + y",
+     "steps": [
+      "Group like terms: (3x − 2x) + (5y + y)",
+      "Simplify: x + 6y"
+     ],
+     "answer": "x + 6y"
+    }
+   },
+   {
+    "topic": "Equations",
+    "capsRef": "Grade 8 – Algebra",
+    "summary": "Solving one-variable linear equations.",
+    "keyConcepts": [
+     "Solving equations using inverse operations",
+     "Equations with variables on both sides",
+     "Checking solutions by substitution",
+     "Word problems leading to equations"
+    ],
+    "workedExample": {
+     "question": "Solve for x: 3x − 4 = 11",
+     "steps": [
+      "Add 4 to both sides: 3x = 15",
+      "Divide both sides by 3: x = 5"
+     ],
+     "answer": "x = 5"
+    }
+   },
+   {
+    "topic": "Geometry: Lines & Angles",
+    "capsRef": "Grade 8 – Space & Shape",
+    "summary": "Properties of lines, angles and polygons.",
+    "keyConcepts": [
+     "Types of angles: acute, right, obtuse, straight, reflex",
+     "Complementary and supplementary angles",
+     "Vertically opposite angles",
+     "Parallel lines and transversals: co-interior, alternate, corresponding angles",
+     "Angle sum of a triangle = 180°"
+    ],
+    "workedExample": {
+     "question": "Two angles on a straight line are in the ratio 2:3. Find each angle.",
+     "steps": [
+      "Total: 180° (straight line)",
+      "Parts: 2 + 3 = 5",
+      "One part: 180 ÷ 5 = 36°",
+      "Angles: 2 × 36 = 72° and 3 × 36 = 108°"
+     ],
+     "answer": "72° and 108°"
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Exponents",
+    "capsRef": "Grade 9 – Numbers, Operations & Relationships",
+    "summary": "Laws of exponents and scientific notation.",
+    "keyConcepts": [
+     "Product law: aᵐ × aⁿ = aᵐ⁺ⁿ",
+     "Quotient law: aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+     "Power law: (aᵐ)ⁿ = aᵐⁿ",
+     "Zero exponent: a⁰ = 1",
+     "Negative exponents: a⁻ⁿ = 1/aⁿ",
+     "Scientific notation"
+    ],
+    "workedExample": {
+     "question": "Simplify: (2x²)³ ÷ 4x⁴",
+     "steps": [
+      "Expand cube: 8x⁶ ÷ 4x⁴",
+      "Divide coefficients: 8÷4 = 2",
+      "Apply quotient law: x⁶⁻⁴ = x²"
+     ],
+     "answer": "2x²"
+    }
+   },
+   {
+    "topic": "Algebraic Expressions",
+    "capsRef": "Grade 9 – Algebra",
+    "summary": "Products, factorisation and algebraic fractions.",
+    "keyConcepts": [
+     "Multiplying binomials: (a+b)(c+d)",
+     "Special products: (a+b)² and (a−b)(a+b)",
+     "Factorising by taking out HCF",
+     "Factorising trinomials ax² + bx + c",
+     "Difference of two squares"
+    ],
+    "workedExample": {
+     "question": "Factorise: x² − 5x + 6",
+     "steps": [
+      "Find two numbers that multiply to 6 and add to −5: −2 and −3",
+      "Write as: (x − 2)(x − 3)"
+     ],
+     "answer": "(x − 2)(x − 3)"
+    }
+   },
+   {
+    "topic": "Equations & Inequalities",
+    "capsRef": "Grade 9 – Algebra",
+    "summary": "Solving linear and simple quadratic equations; linear inequalities.",
+    "keyConcepts": [
+     "Linear equations with fractions",
+     "Solving inequalities (flip sign when multiplying/dividing by negative)",
+     "Representing solutions on a number line",
+     "Simple equations leading to quadratics"
+    ],
+    "workedExample": {
+     "question": "Solve: (2x − 1)/3 = 5",
+     "steps": [
+      "Multiply both sides by 3: 2x − 1 = 15",
+      "Add 1: 2x = 16",
+      "Divide by 2: x = 8"
+     ],
+     "answer": "x = 8"
+    }
+   },
+   {
+    "topic": "Functions & Graphs",
+    "capsRef": "Grade 9 – Functions & Relationships",
+    "summary": "Interpreting and drawing linear graphs; introduction to functions.",
+    "keyConcepts": [
+     "Input/output tables",
+     "Cartesian plane and plotting points",
+     "y = mx + c: gradient and y-intercept",
+     "Reading and interpreting graphs",
+     "Direct and inverse proportion graphs"
+    ],
+    "workedExample": {
+     "question": "Find the gradient and y-intercept of: y = 3x − 4",
+     "steps": [
+      "Gradient (m) = 3 (coefficient of x)",
+      "y-intercept (c) = −4"
+     ],
+     "answer": "Gradient = 3; y-intercept = −4"
+    }
+   },
+   {
+    "topic": "Geometry: Triangles & Quadrilaterals",
+    "capsRef": "Grade 9 – Space & Shape",
+    "summary": "Properties and proofs involving triangles and quadrilaterals.",
+    "keyConcepts": [
+     "Congruence and similarity of triangles",
+     "Criteria for congruence: SSS, SAS, AAS, RHS",
+     "Properties of quadrilaterals: parallelogram, rhombus, rectangle, square, kite, trapezium",
+     "Mid-point theorem"
+    ],
+    "workedExample": {
+     "question": "Prove that the sum of interior angles of a quadrilateral = 360°.",
+     "steps": [
+      "Draw diagonal to split into 2 triangles.",
+      "Each triangle has angle sum 180°.",
+      "2 × 180° = 360°."
+     ],
+     "answer": "Sum = 360° (shown by dividing into two triangles)"
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Algebraic Expressions & Equations",
+    "capsRef": "Grade 10 – Algebra",
+    "summary": "Advanced factorisation, quadratic equations and simultaneous equations.",
+    "keyConcepts": [
+     "Sum and difference of cubes",
+     "Solving quadratic equations by factorising",
+     "Completing the square",
+     "Simultaneous equations: substitution and elimination",
+     "Word problems with simultaneous equations"
+    ],
+    "workedExample": {
+     "question": "Solve simultaneously: y = 2x + 1 and y = x² − 1",
+     "steps": [
+      "Substitute: 2x + 1 = x² − 1",
+      "Rearrange: x² − 2x − 2 = 0 → (x−2)(x+1) = 0… wait, x² − 2x − 2 doesn't factorise simply. Actually: 0 = x² − 2x − 2, use formula or: x² − 2x − 2 = 0",
+      "Actually: x² − 2x − 1 − 1 = 0 → rearranged: x² − 2x − 2 = 0",
+      "Discriminant check: b² − 4ac = 4 + 8 = 12 → x = (2 ± √12)/2 = 1 ± √3",
+      "Or simpler form: 2x + 1 = x² − 1 → x² − 2x − 2 = 0"
+     ],
+     "answer": "x = 1 + √3 or x = 1 − √3; find corresponding y values"
+    }
+   },
+   {
+    "topic": "Number Patterns",
+    "capsRef": "Grade 10 – Patterns, Functions & Algebra",
+    "summary": "Arithmetic and geometric sequences and their general terms.",
+    "keyConcepts": [
+     "Linear sequences: Tₙ = a + (n−1)d",
+     "Quadratic sequences",
+     "Identifying patterns and predicting terms",
+     "First and second differences"
+    ],
+    "workedExample": {
+     "question": "Find the general term (Tₙ) of: 5; 8; 11; 14; …",
+     "steps": [
+      "First differences: 3, 3, 3 → arithmetic sequence",
+      "a = 5, d = 3",
+      "Tₙ = a + (n−1)d = 5 + (n−1)3 = 5 + 3n − 3 = 3n + 2"
+     ],
+     "answer": "Tₙ = 3n + 2"
+    }
+   },
+   {
+    "topic": "Functions: Linear & Quadratic",
+    "capsRef": "Grade 10 – Functions",
+    "summary": "Properties and graphs of linear and parabolic functions.",
+    "keyConcepts": [
+     "Domain and range",
+     "y-intercept and x-intercepts (roots)",
+     "Axis of symmetry of parabola: x = −b/2a",
+     "Turning point",
+     "Sketching f(x) = ax² + bx + c",
+     "Effect of a, p, q in y = a(x+p)² + q"
+    ],
+    "workedExample": {
+     "question": "Sketch f(x) = x² − 4x + 3, showing all intercepts and turning point.",
+     "steps": [
+      "y-intercept: set x=0 → y = 3 → (0, 3)",
+      "x-intercepts: x² − 4x + 3 = 0 → (x−1)(x−3) = 0 → x=1 or x=3",
+      "Axis of symmetry: x = 4/2 = 2",
+      "Turning point: f(2) = 4 − 8 + 3 = −1 → (2, −1)"
+     ],
+     "answer": "Turning point: (2, −1); x-intercepts: (1,0) and (3,0); y-intercept: (0,3)"
+    }
+   },
+   {
+    "topic": "Euclidean Geometry",
+    "capsRef": "Grade 10 – Euclidean Geometry",
+    "summary": "Formal proofs involving lines, triangles and circles.",
+    "keyConcepts": [
+     "Axioms and theorems",
+     "Proving lines parallel",
+     "Congruent triangles",
+     "Circle terminology: chord, tangent, arc, sector, segment",
+     "Angles in a circle (introduction)"
+    ],
+    "workedExample": {
+     "question": "Prove that the exterior angle of a triangle equals the sum of the two non-adjacent interior angles.",
+     "steps": [
+      "Let triangle ABC have exterior angle d at vertex C.",
+      "Angles of triangle: A + B + C = 180° (angle sum)",
+      "C + d = 180° (straight line)",
+      "Therefore d = A + B."
+     ],
+     "answer": "Exterior angle = sum of two non-adjacent interior angles (proven)"
+    }
+   },
+   {
+    "topic": "Trigonometry: Basics",
+    "capsRef": "Grade 10 – Trigonometry",
+    "summary": "Definition and use of sin, cos and tan in right-angled triangles.",
+    "keyConcepts": [
+     "SOH-CAH-TOA",
+     "Finding sides using trig ratios",
+     "Finding angles using inverse trig",
+     "Solving 2D problems with right-angled triangles",
+     "Special angles: 30°, 45°, 60°"
+    ],
+    "workedExample": {
+     "question": "In right-angled △ABC, AB = 10 cm, angle A = 32°. Find BC.",
+     "steps": [
+      "Relative to angle A: BC is opposite, AB is hypotenuse.",
+      "sin A = opp/hyp → sin 32° = BC/10",
+      "BC = 10 × sin 32° = 10 × 0.5299 ≈ 5.3 cm"
+     ],
+     "answer": "BC ≈ 5.3 cm"
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Quadratic Equations & Inequalities",
+    "capsRef": "Grade 11 – Algebra",
+    "summary": "The quadratic formula, discriminant and quadratic inequalities.",
+    "keyConcepts": [
+     "Quadratic formula: x = (−b ± √(b²−4ac)) / 2a",
+     "Discriminant Δ = b²−4ac: nature of roots",
+     "Δ > 0: two real roots; Δ = 0: one real root; Δ < 0: no real roots",
+     "Solving quadratic inequalities",
+     "Equations with fractions leading to quadratics"
+    ],
+    "workedExample": {
+     "question": "Determine the nature of roots of 3x² − 5x + 4 = 0.",
+     "steps": [
+      "Δ = b² − 4ac = 25 − 4(3)(4) = 25 − 48 = −23",
+      "Δ < 0 → no real roots"
+     ],
+     "answer": "No real roots (Δ < 0)"
+    }
+   },
+   {
+    "topic": "Functions: Hyperbola & Exponential",
+    "capsRef": "Grade 11 – Functions",
+    "summary": "Graphs and properties of hyperbolas and exponential functions.",
+    "keyConcepts": [
+     "y = a/(x+p) + q: asymptotes, domain, range",
+     "y = a·bˣ + q: growth and decay",
+     "Effect of a, p, q on graphs",
+     "Finding equations from graphs"
+    ],
+    "workedExample": {
+     "question": "Sketch y = 2/(x−1) + 3, showing asymptotes.",
+     "steps": [
+      "Vertical asymptote: x − 1 = 0 → x = 1",
+      "Horizontal asymptote: y = 3",
+      "y-intercept: x=0 → y = 2/(-1) + 3 = 1 → (0, 1)",
+      "x-intercept: 0 = 2/(x−1) + 3 → −3 = 2/(x−1) → x−1 = −2/3 → x = 1/3"
+     ],
+     "answer": "Vertical asymptote x=1, horizontal asymptote y=3, y-int (0,1), x-int (1/3, 0)"
+    }
+   },
+   {
+    "topic": "Logarithms",
+    "capsRef": "Grade 11 – Patterns, Functions & Algebra",
+    "summary": "Definition and laws of logarithms.",
+    "keyConcepts": [
+     "Definition: logₐ(x) = y ↔ aʸ = x",
+     "Log laws: product, quotient, power",
+     "Change of base: logₐ(x) = log(x)/log(a)",
+     "Solving exponential equations using logs",
+     "Natural log (ln) introduction"
+    ],
+    "workedExample": {
+     "question": "Solve: 5^x = 80",
+     "steps": [
+      "Take log of both sides: x·log5 = log80",
+      "x = log80 / log5 = 1.9031/0.6990 ≈ 2.72"
+     ],
+     "answer": "x ≈ 2.72"
+    }
+   },
+   {
+    "topic": "Trigonometry: Compound Angles",
+    "capsRef": "Grade 11 – Trigonometry",
+    "summary": "Reduction formulae, negative angles and sine/cosine rules.",
+    "keyConcepts": [
+     "CAST diagram for signs in all quadrants",
+     "Reduction formulae: sin(180°−θ), cos(360°−θ) etc.",
+     "Co-functions: sin θ = cos(90°−θ)",
+     "Sine rule: a/sinA = b/sinB = c/sinC",
+     "Cosine rule: a² = b² + c² − 2bc·cosA",
+     "Area of triangle: ½ab sinC"
+    ],
+    "workedExample": {
+     "question": "In △PQR, PQ = 8 cm, QR = 6 cm, angle Q = 50°. Find PR.",
+     "steps": [
+      "Use cosine rule: PR² = PQ² + QR² − 2·PQ·QR·cosQ",
+      "PR² = 64 + 36 − 2(8)(6)cos50°",
+      "PR² = 100 − 96(0.6428) = 100 − 61.71 = 38.29",
+      "PR = √38.29 ≈ 6.19 cm"
+     ],
+     "answer": "PR ≈ 6.19 cm"
+    }
+   },
+   {
+    "topic": "Probability",
+    "capsRef": "Grade 11 – Probability",
+    "summary": "Mutually exclusive and complementary events, Venn diagrams and contingency tables.",
+    "keyConcepts": [
+     "P(A) + P(not A) = 1",
+     "P(A or B) = P(A) + P(B) − P(A and B)",
+     "Mutually exclusive: P(A and B) = 0",
+     "Independent events: P(A and B) = P(A)·P(B)",
+     "Tree diagrams and two-way tables"
+    ],
+    "workedExample": {
+     "question": "P(A) = 0.4, P(B) = 0.3, P(A and B) = 0.1. Find P(A or B).",
+     "steps": [
+      "P(A or B) = 0.4 + 0.3 − 0.1 = 0.6"
+     ],
+     "answer": "0.6"
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Sequences & Series",
+    "capsRef": "Grade 12 – Patterns, Functions & Algebra",
+    "summary": "Arithmetic and geometric series, sigma notation, infinite geometric series.",
+    "keyConcepts": [
+     "Arithmetic series: Sₙ = n/2(2a + (n−1)d)",
+     "Geometric series: Sₙ = a(rⁿ − 1)/(r − 1)",
+     "Infinite geometric series: S∞ = a/(1−r), |r| < 1",
+     "Sigma notation",
+     "Mixed problems"
+    ],
+    "workedExample": {
+     "question": "Find the sum of the first 20 terms of: 3 + 7 + 11 + …",
+     "steps": [
+      "a = 3, d = 4, n = 20",
+      "S₂₀ = 20/2 × (2(3) + 19(4))",
+      "= 10 × (6 + 76) = 10 × 82 = 820"
+     ],
+     "answer": "S₂₀ = 820"
+    }
+   },
+   {
+    "topic": "Calculus: Differentiation",
+    "capsRef": "Grade 12 – Calculus",
+    "summary": "Rules of differentiation, equation of tangent and cubic sketching.",
+    "keyConcepts": [
+     "Definition of derivative (first principles)",
+     "Power rule: d/dx[xⁿ] = nxⁿ⁻¹",
+     "Equation of tangent line",
+     "Increasing/decreasing intervals",
+     "Local maximum and minimum (stationary points)",
+     "Sketching cubics",
+     "Optimisation problems"
+    ],
+    "workedExample": {
+     "question": "Find f'(x) if f(x) = 3x⁴ − 2x² + 5x − 1.",
+     "steps": [
+      "Apply power rule to each term:",
+      "f'(x) = 12x³ − 4x + 5"
+     ],
+     "answer": "f'(x) = 12x³ − 4x + 5"
+    }
+   },
+   {
+    "topic": "Calculus: Integration",
+    "capsRef": "Grade 12 – Calculus",
+    "summary": "Indefinite and definite integrals; area under a curve.",
+    "keyConcepts": [
+     "Reverse of differentiation",
+     "∫xⁿ dx = xⁿ⁺¹/(n+1) + C",
+     "Definite integral: ∫[a to b] f(x) dx",
+     "Area between curve and x-axis",
+     "Area between two curves"
+    ],
+    "workedExample": {
+     "question": "Evaluate ∫₁³ (x² − 2x) dx.",
+     "steps": [
+      "Integrate: [x³/3 − x²] from 1 to 3",
+      "At x=3: 27/3 − 9 = 9 − 9 = 0",
+      "At x=1: 1/3 − 1 = −2/3",
+      "0 − (−2/3) = 2/3"
+     ],
+     "answer": "2/3"
+    }
+   },
+   {
+    "topic": "Probability: Counting Principles",
+    "capsRef": "Grade 12 – Probability",
+    "summary": "Fundamental counting principle, permutations and combinations.",
+    "keyConcepts": [
+     "Fundamental counting principle",
+     "Factorials: n!",
+     "Permutations: ⁿPᵣ = n!/(n−r)!",
+     "Combinations: ⁿCᵣ = n!/[r!(n−r)!]",
+     "Probability using combinations"
+    ],
+    "workedExample": {
+     "question": "In how many ways can 4 books be arranged on a shelf from a set of 7?",
+     "steps": [
+      "⁷P₄ = 7!/(7−4)! = 7!/3!",
+      "= 7 × 6 × 5 × 4 = 840"
+     ],
+     "answer": "840 arrangements"
+    }
+   },
+   {
+    "topic": "Analytical Geometry",
+    "capsRef": "Grade 12 – Analytical Geometry",
+    "summary": "Circles, tangents, and advanced coordinate geometry.",
+    "keyConcepts": [
+     "Equation of a circle: (x−a)² + (y−b)² = r²",
+     "Finding centre and radius from equation",
+     "Tangent to circle: perpendicular to radius at point of tangency",
+     "Equation of tangent at a given point",
+     "Distance from point to line"
+    ],
+    "workedExample": {
+     "question": "Find the equation of the tangent to x² + y² = 25 at point (3, 4).",
+     "steps": [
+      "Centre is (0,0). Gradient of radius to (3,4): m = 4/3",
+      "Tangent is perpendicular → gradient = −3/4",
+      "Equation: y − 4 = −3/4(x − 3)",
+      "y = −3x/4 + 9/4 + 4 = −3x/4 + 25/4",
+      "→ 4y = −3x + 25 → 3x + 4y = 25"
+     ],
+     "answer": "3x + 4y = 25"
+    }
+   }
+  ]
+ },
+ "Mathematical Literacy": {
+  "10": [
+   {
+    "topic": "Numbers & Calculations with Numbers",
+    "capsRef": "Grade 10 – Numbers and Calculations with Numbers",
+    "summary": "Working confidently with whole numbers, decimals, percentages, ratio and rate in everyday contexts.",
+    "keyConcepts": [
+     "Operations on whole numbers, decimals and fractions without a calculator and with one",
+     "Rounding off and estimation for sense-checking answers",
+     "Percentages: calculating a percentage of an amount, and percentage increase/decrease",
+     "Ratio and proportion: sharing amounts in a given ratio",
+     "Rate: comparing quantities measured in different units (e.g. R/kg, km/h)",
+     "Direct and indirect (inverse) proportion in daily-life situations"
+    ],
+    "workedExample": {
+     "question": "A taxi uses 9 litres of petrol to travel 108 km. At this rate, how many litres will it need for a 252 km trip, and what will the petrol cost if petrol is R21,50 per litre?",
+     "steps": [
+      "1. Find the rate: 108 km ÷ 9 ℓ = 12 km per litre.",
+      "2. Litres needed for 252 km: 252 km ÷ 12 km/ℓ = 21 litres.",
+      "3. Cost = 21 ℓ × R21,50 = R451,50.",
+      "4. Sense-check: 252 km is roughly 2,33 times 108 km, and 21 ℓ is roughly 2,33 times 9 ℓ — the answer is consistent."
+     ],
+     "answer": "The trip needs 21 litres of petrol, costing R451,50."
+    }
+   },
+   {
+    "topic": "Patterns, Relationships & Representations",
+    "capsRef": "Grade 10 – Patterns, Relationships and Representations",
+    "summary": "Recognising number patterns and representing relationships using flow diagrams, tables, equations and graphs.",
+    "keyConcepts": [
+     "Identifying and extending numeric patterns (constant difference or constant ratio)",
+     "Representing relationships in a table of values",
+     "Using a simple formula to describe a relationship (e.g. cost = number of units × price per unit)",
+     "Drawing and reading basic line graphs and bar graphs from a relationship",
+     "Independent and dependent variables in real-life relationships",
+     "Using flow diagrams to model a sequence of calculations"
+    ],
+    "workedExample": {
+     "question": "A plumber charges a call-out fee of R250 plus R180 per hour worked. Write a formula for the total cost, and use it to find the cost of a 3-hour job.",
+     "steps": [
+      "1. Identify the fixed amount (call-out fee) = R250.",
+      "2. Identify the rate per hour = R180.",
+      "3. Write the formula: Total cost = 250 + 180 × number of hours.",
+      "4. Substitute 3 hours: Total cost = 250 + 180 × 3 = 250 + 540 = R790."
+     ],
+     "answer": "Total cost = 250 + 180h. For a 3-hour job: R790."
+    }
+   },
+   {
+    "topic": "Finance: Income, Expenditure & Budgets",
+    "capsRef": "Grade 10 – Finance (Financial Documents, Income and Expenditure)",
+    "summary": "Reading payslips and till slips, and drawing up a simple personal or household budget.",
+    "keyConcepts": [
+     "Reading and interpreting a till slip, invoice and payslip",
+     "Gross income vs net (take-home) income; basic deductions (UIF, pension)",
+     "Drawing up an income and expenditure statement (personal budget)",
+     "Distinguishing fixed expenses from variable expenses",
+     "Calculating a balance: income minus expenditure (surplus or deficit)",
+     "Saving strategies for short-term financial goals"
+    ],
+    "workedExample": {
+     "question": "Lerato earns a gross monthly salary of R9 500. UIF deducts 1% and her pension fund deducts 7,5% of her gross salary. Calculate her net (take-home) salary.",
+     "steps": [
+      "1. UIF deduction = 1% of R9 500 = 0,01 × 9 500 = R95.",
+      "2. Pension deduction = 7,5% of R9 500 = 0,075 × 9 500 = R712,50.",
+      "3. Total deductions = R95 + R712,50 = R807,50.",
+      "4. Net salary = Gross salary − total deductions = R9 500 − R807,50 = R8 692,50."
+     ],
+     "answer": "Lerato's net (take-home) salary is R8 692,50."
+    }
+   },
+   {
+    "topic": "Measurement: Conversions & Perimeter/Area",
+    "capsRef": "Grade 10 – Measurement (Conversions, Perimeter, Area)",
+    "summary": "Converting between units of measurement and calculating the perimeter and area of simple 2-D shapes.",
+    "keyConcepts": [
+     "Converting between mm, cm, m and km (length)",
+     "Converting between mℓ, ℓ and kℓ (volume/capacity)",
+     "Converting between seconds, minutes, hours and 12-hour/24-hour time",
+     "Calculating perimeter of squares, rectangles and triangles",
+     "Calculating area of squares, rectangles and triangles",
+     "Choosing appropriate units and levels of accuracy for a given context"
+    ],
+    "workedExample": {
+     "question": "A rectangular vegetable garden is 8 m long and 4,5 m wide. Calculate the area of the garden, and the length of fencing needed to enclose it.",
+     "steps": [
+      "1. Area formula for a rectangle: Area = length × width.",
+      "2. Area = 8 m × 4,5 m = 36 m².",
+      "3. Perimeter formula: Perimeter = 2 × (length + width).",
+      "4. Perimeter = 2 × (8 + 4,5) = 2 × 12,5 = 25 m."
+     ],
+     "answer": "The garden has an area of 36 m² and requires 25 m of fencing."
+    }
+   },
+   {
+    "topic": "Maps, Plans & Other Representations",
+    "capsRef": "Grade 10 – Maps, Plans and Other Representations of the Physical World",
+    "summary": "Using scale to interpret maps and simple building plans, and finding direction and distance.",
+    "keyConcepts": [
+     "Understanding scale written as a ratio (e.g. 1:50 000) or as a bar scale",
+     "Calculating actual distance from map distance using scale",
+     "Reading compass directions and basic map symbols",
+     "Interpreting a simple floor plan: identifying rooms and dimensions",
+     "Estimating distance and time for a journey using a map",
+     "Understanding scale on enlarged or reduced plans (e.g. building plans)"
+    ],
+    "workedExample": {
+     "question": "On a map with a scale of 1:50 000, the distance between two towns measures 6 cm. What is the actual distance between the towns, in kilometres?",
+     "steps": [
+      "1. Scale of 1:50 000 means 1 cm on the map = 50 000 cm in reality.",
+      "2. Actual distance = 6 cm × 50 000 = 300 000 cm.",
+      "3. Convert cm to km: 300 000 cm ÷ 100 = 3 000 m, then 3 000 m ÷ 1 000 = 3 km.",
+      "4. Sense-check: a small map distance representing several real kilometres is reasonable for a town-to-town scale."
+     ],
+     "answer": "The actual distance between the towns is 3 km."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Finance: Interest, Banking & Loans",
+    "capsRef": "Grade 11 – Finance (Interest, Banking, Loans)",
+    "summary": "Calculating simple and compound interest, and comparing banking and loan options.",
+    "keyConcepts": [
+     "Simple interest formula: A = P(1 + in)",
+     "Compound interest formula: A = P(1 + i)ⁿ",
+     "Comparing simple and compound interest over time",
+     "Reading and interpreting a bank statement: deposits, withdrawals, fees, balance",
+     "Hire purchase agreements: deposit, instalments, total cost vs cash price",
+     "Comparing savings accounts and loan options based on interest rate and term"
+    ],
+    "workedExample": {
+     "question": "Sipho invests R5 000 in a savings account earning 8% per annum compound interest. Calculate the value of his investment after 3 years.",
+     "steps": [
+      "1. Write down the compound interest formula: A = P(1 + i)ⁿ.",
+      "2. Identify values: P = R5 000, i = 0,08, n = 3.",
+      "3. Substitute: A = 5 000 × (1 + 0,08)³ = 5 000 × (1,08)³.",
+      "4. Calculate (1,08)³ = 1,259712.",
+      "5. A = 5 000 × 1,259712 = R6 298,56."
+     ],
+     "answer": "After 3 years, Sipho's investment will be worth R6 298,56."
+    }
+   },
+   {
+    "topic": "Finance: Tariffs & Municipal Accounts",
+    "capsRef": "Grade 11 – Finance (Tariff Systems)",
+    "summary": "Interpreting tariff systems for electricity, water and other municipal services, including flat-rate and sliding-scale tariffs.",
+    "keyConcepts": [
+     "Flat-rate tariffs vs sliding-scale (block) tariffs",
+     "Reading a municipal account: usage, tariff rate, total charge",
+     "Calculating electricity cost from kWh usage using a tariff table",
+     "Calculating water cost from kℓ usage using a tariff table",
+     "Comparing prepaid vs accounts-based electricity costs",
+     "Identifying the cheapest tariff option for a given usage pattern"
+    ],
+    "workedExample": {
+     "question": "A municipality charges electricity on a sliding scale: R1,80/kWh for the first 100 kWh, and R2,45/kWh for any usage above 100 kWh. Calculate the total cost for a household that used 180 kWh in a month.",
+     "steps": [
+      "1. Split the usage: first 100 kWh, then the remaining (180 − 100) = 80 kWh.",
+      "2. Cost for first 100 kWh = 100 × R1,80 = R180.",
+      "3. Cost for remaining 80 kWh = 80 × R2,45 = R196.",
+      "4. Total cost = R180 + R196 = R376."
+     ],
+     "answer": "The household's electricity bill for the month is R376."
+    }
+   },
+   {
+    "topic": "Measurement: Volume, Capacity & Time",
+    "capsRef": "Grade 11 – Measurement (Volume, Capacity, Time)",
+    "summary": "Calculating the volume and capacity of 3-D objects, and solving problems involving time and time zones.",
+    "keyConcepts": [
+     "Calculating volume of rectangular prisms, cylinders and triangular prisms",
+     "Distinguishing volume (capacity of a 3-D shape) from surface area",
+     "Converting between units of volume (cm³, m³, mℓ, ℓ)",
+     "Calculating time intervals using 24-hour time and calendars",
+     "Solving problems involving different time zones",
+     "Using volume calculations in practical contexts (e.g. filling a tank, paint required)"
+    ],
+    "workedExample": {
+     "question": "A cylindrical water tank has a radius of 1,4 m and a height of 2 m. Calculate the volume of the tank in litres. (Use π ≈ 3,142, and 1 m³ = 1 000 ℓ.)",
+     "steps": [
+      "1. Volume of a cylinder formula: V = π × r² × h.",
+      "2. Substitute: V = 3,142 × (1,4)² × 2.",
+      "3. Calculate (1,4)² = 1,96.",
+      "4. V = 3,142 × 1,96 × 2 = 12,32 m³ (rounded to 2 decimal places).",
+      "5. Convert to litres: 12,32 m³ × 1 000 = 12 320 ℓ."
+     ],
+     "answer": "The tank holds approximately 12 320 litres of water."
+    }
+   },
+   {
+    "topic": "Maps, Plans & Scale Drawings",
+    "capsRef": "Grade 11 – Maps, Plans and Other Representations of the Physical World",
+    "summary": "Working with more complex scale drawings, building plans and route/elevation maps.",
+    "keyConcepts": [
+     "Interpreting scale drawings of buildings, including elevation views",
+     "Calculating actual area from a scaled plan",
+     "Using grid references and coordinates on maps",
+     "Determining the most efficient route using a route map and distance table",
+     "Interpreting national and provincial road maps for trip planning",
+     "Estimating travel time using average speed and map distance"
+    ],
+    "workedExample": {
+     "question": "A house plan is drawn at a scale of 1:200. A bedroom on the plan measures 3 cm by 2,5 cm. Calculate the actual area of the bedroom in square metres.",
+     "steps": [
+      "1. Convert each plan measurement to actual length using the scale: actual = plan measurement × 200.",
+      "2. Actual length = 3 cm × 200 = 600 cm = 6 m.",
+      "3. Actual width = 2,5 cm × 200 = 500 cm = 5 m.",
+      "4. Actual area = length × width = 6 m × 5 m = 30 m²."
+     ],
+     "answer": "The actual area of the bedroom is 30 m²."
+    }
+   },
+   {
+    "topic": "Data Handling: Collection & Representation",
+    "capsRef": "Grade 11 – Data Handling",
+    "summary": "Collecting, organising and representing data using tables, graphs and basic measures of central tendency.",
+    "keyConcepts": [
+     "Methods of data collection: surveys, questionnaires, samples",
+     "Organising data using tally tables and frequency tables",
+     "Representing data using bar graphs, pie charts, line graphs and histograms",
+     "Calculating mean, median and mode from raw data",
+     "Calculating range as a simple measure of spread",
+     "Identifying misleading representations of data (e.g. distorted scales)"
+    ],
+    "workedExample": {
+     "question": "The number of customers served at a small shop over 7 days was: 22, 18, 25, 30, 18, 27, 24. Calculate the mean, median and mode of this data set.",
+     "steps": [
+      "1. Mean = sum of values ÷ number of values = (22+18+25+30+18+27+24) ÷ 7 = 164 ÷ 7 ≈ 23,43 customers.",
+      "2. Arrange data in order for the median: 18, 18, 22, 24, 25, 27, 30.",
+      "3. Median = middle value (4th of 7 values) = 24 customers.",
+      "4. Mode = value that occurs most often = 18 (it appears twice; all others appear once)."
+     ],
+     "answer": "Mean ≈ 23,43, median = 24, mode = 18 customers."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Finance: Taxation (Income Tax & VAT)",
+    "capsRef": "Grade 12 – Finance (Taxation)",
+    "summary": "Calculating personal income tax using SARS tax tables and rebates, and working with VAT-inclusive and VAT-exclusive prices.",
+    "keyConcepts": [
+     "Taxable income vs gross income; allowable deductions",
+     "Using a SARS tax bracket table to calculate annual tax payable",
+     "Applying the primary rebate to find final tax payable",
+     "Calculating monthly PAYE from annual tax payable",
+     "VAT (15%): calculating VAT-inclusive price from VAT-exclusive price and vice versa",
+     "Identifying VAT-exempt and zero-rated items (e.g. basic foodstuffs)",
+     "UIF contributions and their effect on net pay"
+    ],
+    "workedExample": {
+     "question": "Thandeka has a taxable annual income of R280 000. Using the 2025/2026 SARS tax table below, calculate her annual tax payable after the primary rebate of R17 235.\nTax bracket: R237 101–R370 500 → R42 678 + 26% of taxable income above R237 100.",
+     "steps": [
+      "1. Determine the amount above the bracket threshold: R280 000 − R237 100 = R42 900.",
+      "2. Calculate 26% of this amount: 0,26 × R42 900 = R11 154.",
+      "3. Add the base amount for the bracket: R42 678 + R11 154 = R53 832 (tax before rebate).",
+      "4. Subtract the primary rebate: R53 832 − R17 235 = R36 597.",
+      "5. This is her annual tax payable; monthly PAYE ≈ R36 597 ÷ 12 = R3 049,75."
+     ],
+     "answer": "Thandeka's annual tax payable is R36 597, which is approximately R3 049,75 per month."
+    }
+   },
+   {
+    "topic": "Finance: Exchange Rates & Inflation",
+    "capsRef": "Grade 12 – Finance (Exchange Rates, Inflation)",
+    "summary": "Converting between currencies using exchange rates, and understanding the effect of inflation on prices and purchasing power.",
+    "keyConcepts": [
+     "Direct and indirect exchange rates between ZAR and foreign currencies",
+     "Converting an amount from ZAR to a foreign currency and back",
+     "Effect of a weakening or strengthening Rand on imports and exports/travel costs",
+     "Inflation rate as a percentage increase in prices over time",
+     "Using the inflation rate to project future prices",
+     "Comparing purchasing power of an amount over time using inflation"
+    ],
+    "workedExample": {
+     "question": "The exchange rate is R18,50 = $1. A laptop costs $650 in the USA. Calculate the cost of the laptop in Rands. If the inflation rate is 5,5% per year, estimate the Rand price of an item costing R12 000 today, in one year's time.",
+     "steps": [
+      "1. Convert dollars to Rands: R cost = $650 × 18,50 = R12 025.",
+      "2. For inflation, use: future price = current price × (1 + inflation rate).",
+      "3. Substitute: future price = R12 000 × (1 + 0,055) = R12 000 × 1,055.",
+      "4. Future price = R12 660."
+     ],
+     "answer": "The laptop costs R12 025. The R12 000 item is expected to cost R12 660 in one year, due to 5,5% inflation."
+    }
+   },
+   {
+    "topic": "Measurement: Surface Area & Complex Volume",
+    "capsRef": "Grade 12 – Measurement (Surface Area, Volume of Composite Objects)",
+    "summary": "Calculating the surface area and volume of more complex and composite 3-D objects, applied to real-world problems like painting and packaging.",
+    "keyConcepts": [
+     "Surface area of rectangular prisms, cylinders, spheres and cones",
+     "Volume of composite objects made of two or more simple shapes",
+     "Applying surface area to practical problems (e.g. paint, tiling, wrapping)",
+     "Applying volume to practical problems (e.g. capacity, material needed)",
+     "Working with the effect of doubling dimensions on area and volume",
+     "Choosing between area-based and volume-based costing in a given context"
+    ],
+    "workedExample": {
+     "question": "A cylindrical paint tin has a radius of 0,5 m and height of 1,2 m, including a flat top and bottom. Calculate the total surface area to be painted, using π ≈ 3,142.",
+     "steps": [
+      "1. Surface area of a closed cylinder formula: SA = 2πr² + 2πrh.",
+      "2. Calculate the two circular ends: 2πr² = 2 × 3,142 × (0,5)² = 2 × 3,142 × 0,25 = 1,571 m².",
+      "3. Calculate the curved surface: 2πrh = 2 × 3,142 × 0,5 × 1,2 = 3,7704 m².",
+      "4. Total surface area = 1,571 + 3,7704 = 5,3414 m², rounded to 5,34 m²."
+     ],
+     "answer": "The total surface area to be painted is approximately 5,34 m²."
+    }
+   },
+   {
+    "topic": "Maps, Plans & Scale: Models and Building Plans",
+    "capsRef": "Grade 12 – Maps, Plans and Other Representations of the Physical World",
+    "summary": "Interpreting detailed scaled models and building plans, including scale factors that affect area and volume calculations.",
+    "keyConcepts": [
+     "Working with scale models where the scale affects 3-D quantities",
+     "Calculating actual dimensions, area and volume from a 3-D scale model",
+     "Interpreting detailed architectural building plans, including multiple views",
+     "Calculating material quantities (e.g. tiles, paint, bricks) from a plan using scale",
+     "Working with non-linear scale relationships (area scale = (length scale)²)",
+     "Solving multi-step problems combining scale, measurement and cost"
+    ],
+    "workedExample": {
+     "question": "A scale model of a house is built at a scale of 1:100. The model's floor has an area of 250 cm². Calculate the actual floor area of the house, in square metres.",
+     "steps": [
+      "1. For area, the scale factor must be squared: actual area = model area × (scale factor)².",
+      "2. Scale factor = 100, so (scale factor)² = 100² = 10 000.",
+      "3. Actual area in cm² = 250 cm² × 10 000 = 2 500 000 cm².",
+      "4. Convert cm² to m²: divide by 10 000 (since 1 m² = 10 000 cm²): 2 500 000 ÷ 10 000 = 250 m²."
+     ],
+     "answer": "The actual floor area of the house is 250 m²."
+    }
+   },
+   {
+    "topic": "Data Handling: Analysis & Interpretation",
+    "capsRef": "Grade 12 – Data Handling",
+    "summary": "Analysing multiple representations of data, comparing data sets, and critically interpreting statistics used in the media.",
+    "keyConcepts": [
+     "Comparing two or more data sets using mean, median, mode and range",
+     "Interpreting box-and-whisker plots and cumulative frequency curves (ogives)",
+     "Five-number summary: minimum, lower quartile, median, upper quartile, maximum",
+     "Calculating and interpreting percentiles and quartiles",
+     "Critically evaluating statistics and graphs presented in the media",
+     "Drawing conclusions and making predictions based on represented data"
+    ],
+    "workedExample": {
+     "question": "Two classes wrote the same test (out of 100). Class A: mean = 62, range = 40. Class B: mean = 60, range = 18. Which class performed more consistently, and which had a higher average? Justify your answer.",
+     "steps": [
+      "1. Compare the means: Class A (62) has a slightly higher average than Class B (60).",
+      "2. Compare the ranges: Class A has a range of 40 (more spread out marks); Class B has a range of 18 (marks closer together).",
+      "3. A smaller range indicates more consistent performance across the class.",
+      "4. Conclusion: Class A achieved a marginally higher average, but Class B performed more consistently, since a smaller range means less variation between the highest and lowest marks."
+     ],
+     "answer": "Class A had the higher average (62 vs 60), but Class B was more consistent (range of 18 vs 40)."
+    }
+   },
+   {
+    "topic": "Probability: Single & Compound Events",
+    "capsRef": "Grade 12 – Probability",
+    "summary": "Calculating theoretical and relative probability, and using two-way tables and Venn diagrams to analyse compound events.",
+    "keyConcepts": [
+     "Expressing probability as a fraction, decimal or percentage between 0 and 1",
+     "Theoretical probability vs relative frequency (experimental probability)",
+     "Using two-way contingency tables to organise outcomes of compound events",
+     "Using Venn diagrams to represent and calculate probabilities of combined events",
+     "Identifying mutually exclusive vs complementary events",
+     "Making predictions based on calculated probabilities in real-life contexts"
+    ],
+    "workedExample": {
+     "question": "At a school of 200 learners, 120 play sport, 90 are in a club, and 50 both play sport and are in a club. Use a Venn diagram approach to calculate the probability that a learner chosen at random does NEITHER.",
+     "steps": [
+      "1. Learners who play sport only = 120 − 50 = 70.",
+      "2. Learners in a club only = 90 − 50 = 40.",
+      "3. Learners doing at least one activity = 70 + 40 + 50 (both) = 160.",
+      "4. Learners doing neither = total learners − learners doing at least one = 200 − 160 = 40.",
+      "5. Probability (neither) = 40 ÷ 200 = 0,2 = 20%."
+     ],
+     "answer": "The probability that a randomly chosen learner does neither activity is 0,2 (20%)."
+    }
+   }
+  ]
+ },
+ "Physical Sciences": {
+  "8": [
+   {
+    "topic": "Matter & Materials: Mixtures",
+    "capsRef": "Grade 8 – Matter & Materials",
+    "summary": "Classifying matter as pure substances or mixtures; methods of separation.",
+    "keyConcepts": [
+     "Pure substances: elements and compounds",
+     "Mixtures: homogeneous and heterogeneous",
+     "Separation methods: filtration, evaporation, distillation, chromatography, magnetic separation",
+     "Physical vs chemical changes"
+    ],
+    "workedExample": {
+     "question": "How would you separate salt from a salt-water mixture?",
+     "steps": [
+      "Method: Evaporation",
+      "Heat the salt water in an open container.",
+      "Water evaporates, leaving salt crystals behind.",
+      "Alternatively, distillation can recover both salt and pure water."
+     ],
+     "answer": "Evaporation (to collect salt) or distillation (to collect pure water)"
+    }
+   },
+   {
+    "topic": "Particle Model of Matter",
+    "capsRef": "Grade 8 – Matter & Materials",
+    "summary": "Using the kinetic particle theory to explain states of matter and changes of state.",
+    "keyConcepts": [
+     "Three states: solid, liquid, gas — properties and particle arrangement",
+     "Kinetic energy and temperature",
+     "Changes of state: melting, freezing, evaporation, condensation, sublimation",
+     "Diffusion and Brownian motion"
+    ],
+    "workedExample": {
+     "question": "Explain why a gas fills its container but a solid does not.",
+     "steps": [
+      "Gas particles have high kinetic energy and move rapidly in all directions.",
+      "There are large spaces between gas particles.",
+      "Solid particles vibrate in fixed positions with strong forces holding them together."
+     ],
+     "answer": "Gas particles move freely and fill available space; solid particles are held in fixed positions."
+    }
+   },
+   {
+    "topic": "Energy Transfers",
+    "capsRef": "Grade 8 – Energy & Change",
+    "summary": "Forms of energy, energy transfer and conservation.",
+    "keyConcepts": [
+     "Forms of energy: kinetic, potential, thermal, chemical, electrical, light, sound",
+     "Energy cannot be created or destroyed (Law of Conservation of Energy)",
+     "Energy transfer and transformation",
+     "Conduction, convection and radiation"
+    ],
+    "workedExample": {
+     "question": "A ball is held at the top of a ramp. Describe the energy transformation as it rolls down.",
+     "steps": [
+      "At top: maximum gravitational potential energy, zero kinetic energy.",
+      "As it rolls: potential energy converts to kinetic energy.",
+      "Some energy lost to friction as heat (thermal energy)."
+     ],
+     "answer": "Gravitational PE → Kinetic energy (+ some thermal energy from friction)"
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Atoms & the Periodic Table",
+    "capsRef": "Grade 9 – Matter & Materials",
+    "summary": "Atomic structure and how elements are organised in the periodic table.",
+    "keyConcepts": [
+     "Atomic structure: protons, neutrons, electrons",
+     "Atomic number and mass number",
+     "Isotopes",
+     "Periods and groups in the periodic table",
+     "Metals, non-metals, and metalloids",
+     "Electron configuration for first 20 elements"
+    ],
+    "workedExample": {
+     "question": "Write the electron configuration of calcium (atomic number 20).",
+     "steps": [
+      "Fill shells: 2 electrons in first shell, 8 in second, 8 in third, 2 in fourth.",
+      "Configuration: 2; 8; 8; 2"
+     ],
+     "answer": "2; 8; 8; 2"
+    }
+   },
+   {
+    "topic": "Chemical Bonding",
+    "capsRef": "Grade 9 – Matter & Materials",
+    "summary": "Ionic and covalent bonds; formation of compounds.",
+    "keyConcepts": [
+     "Valence electrons and the octet rule",
+     "Ionic bonding: metal + non-metal → ionic compound",
+     "Covalent bonding: non-metal + non-metal → molecular compound",
+     "Writing chemical formulae",
+     "Naming ionic and covalent compounds"
+    ],
+    "workedExample": {
+     "question": "Explain how NaCl (sodium chloride) forms.",
+     "steps": [
+      "Na has 1 valence electron; Cl has 7 valence electrons.",
+      "Na donates its 1 electron to Cl.",
+      "Na becomes Na⁺ (stable); Cl becomes Cl⁻ (stable with full outer shell).",
+      "Electrostatic attraction between Na⁺ and Cl⁻ forms ionic bond."
+     ],
+     "answer": "Na transfers 1 electron to Cl, forming Na⁺ and Cl⁻ ions held by electrostatic attraction."
+    }
+   },
+   {
+    "topic": "Forces & Newton's Laws",
+    "capsRef": "Grade 9 – Energy & Change",
+    "summary": "Introduction to forces and Newton's three laws of motion.",
+    "keyConcepts": [
+     "Contact forces (friction, normal) and non-contact forces (gravity, magnetism)",
+     "Newton's First Law: inertia",
+     "Newton's Second Law: F = ma",
+     "Newton's Third Law: action-reaction pairs",
+     "Free body diagrams"
+    ],
+    "workedExample": {
+     "question": "A 500 g book lies on a table. What is the normal force acting on it? (g = 9.8 m/s²)",
+     "steps": [
+      "Weight = mg = 0.5 × 9.8 = 4.9 N downward",
+      "Book is in equilibrium (not accelerating)",
+      "Normal force = Weight = 4.9 N upward"
+     ],
+     "answer": "Normal force = 4.9 N upward"
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Chemical Change: Reactions",
+    "capsRef": "Grade 10 – Matter & Materials",
+    "summary": "Types of chemical reactions, balancing equations and conservation of mass.",
+    "keyConcepts": [
+     "Law of Conservation of Mass",
+     "Balancing chemical equations",
+     "Types: synthesis, decomposition, single displacement, double displacement, combustion",
+     "Oxidation and reduction (introduction)",
+     "Exothermic and endothermic reactions"
+    ],
+    "workedExample": {
+     "question": "Balance: H₂ + O₂ → H₂O",
+     "steps": [
+      "Count atoms: Left: 2H, 2O. Right: 2H, 1O.",
+      "Add coefficient 2 for H₂O: H₂ + O₂ → 2H₂O",
+      "Now right: 4H, 2O. Left: 2H, 2O.",
+      "Add coefficient 2 for H₂: 2H₂ + O₂ → 2H₂O",
+      "Check: Left 4H, 2O. Right 4H, 2O. ✓"
+     ],
+     "answer": "2H₂ + O₂ → 2H₂O"
+    }
+   },
+   {
+    "topic": "Newton's Laws of Motion",
+    "capsRef": "Grade 10 – Mechanics",
+    "summary": "Applying Newton's Laws to solve problems, including friction and inclined planes.",
+    "keyConcepts": [
+     "Newton's First Law (equilibrium)",
+     "Newton's Second Law: F_net = ma",
+     "Newton's Third Law: action-reaction",
+     "Static and kinetic friction: f = μN",
+     "Inclined planes",
+     "Vertical motion under gravity"
+    ],
+    "workedExample": {
+     "question": "A 10 kg box on a rough surface (μ = 0.3) is pushed with 50 N horizontally. Find acceleration. (g = 9.8 m/s²)",
+     "steps": [
+      "Normal force: N = mg = 10 × 9.8 = 98 N",
+      "Friction: f = μN = 0.3 × 98 = 29.4 N",
+      "F_net = 50 − 29.4 = 20.6 N",
+      "a = F_net/m = 20.6/10 = 2.06 m/s²"
+     ],
+     "answer": "a = 2.06 m/s²"
+    }
+   },
+   {
+    "topic": "Waves, Sound & Light",
+    "capsRef": "Grade 10 – Waves, Sound & Light",
+    "summary": "Properties of waves; reflection, refraction, diffraction; electromagnetic spectrum.",
+    "keyConcepts": [
+     "Wave properties: wavelength (λ), frequency (f), amplitude, wave speed (v = fλ)",
+     "Transverse vs longitudinal waves",
+     "Reflection and refraction of light",
+     "Snell's law: n₁sinθ₁ = n₂sinθ₂",
+     "Electromagnetic spectrum"
+    ],
+    "workedExample": {
+     "question": "A wave has frequency 440 Hz and wavelength 0.75 m. Find its speed.",
+     "steps": [
+      "v = f × λ = 440 × 0.75 = 330 m/s"
+     ],
+     "answer": "v = 330 m/s (speed of sound in air at room temperature)"
+    }
+   },
+   {
+    "topic": "Electricity & Circuits",
+    "capsRef": "Grade 10 – Electricity & Magnetism",
+    "summary": "Ohm's Law, series and parallel circuits, electrical power.",
+    "keyConcepts": [
+     "Charge, current, voltage, resistance",
+     "Ohm's Law: V = IR",
+     "Series circuits: same current, voltages add",
+     "Parallel circuits: same voltage, currents add",
+     "Power: P = VI = I²R = V²/R",
+     "Energy: E = Pt"
+    ],
+    "workedExample": {
+     "question": "Two resistors of 4Ω and 6Ω are connected in series to a 20 V battery. Find the current.",
+     "steps": [
+      "Total resistance: R = 4 + 6 = 10Ω",
+      "Current: I = V/R = 20/10 = 2 A"
+     ],
+     "answer": "I = 2 A"
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Momentum & Impulse",
+    "capsRef": "Grade 11 – Mechanics",
+    "summary": "Momentum, impulse and conservation of momentum in collisions.",
+    "keyConcepts": [
+     "Momentum: p = mv",
+     "Impulse: J = FΔt = Δp",
+     "Law of Conservation of Momentum",
+     "Elastic vs inelastic collisions",
+     "Newton's Third Law and momentum"
+    ],
+    "workedExample": {
+     "question": "A 2 kg ball moving at 5 m/s collides with a stationary 3 kg ball. They stick together. Find their final velocity.",
+     "steps": [
+      "Conservation of momentum: m₁v₁ + m₂v₂ = (m₁+m₂)v_f",
+      "2(5) + 3(0) = (2+3)v_f",
+      "10 = 5v_f",
+      "v_f = 2 m/s"
+     ],
+     "answer": "v_f = 2 m/s in the direction of the original ball"
+    }
+   },
+   {
+    "topic": "Atomic Structure & Periodicity",
+    "capsRef": "Grade 11 – Matter & Materials",
+    "summary": "Ionisation energy, electronegativity and periodic trends.",
+    "keyConcepts": [
+     "Aufbau principle, Pauli exclusion principle, Hund's rule",
+     "Orbital notation and electron configuration",
+     "Ionisation energy trends across periods and down groups",
+     "Electronegativity and bond polarity",
+     "Polar and non-polar molecules"
+    ],
+    "workedExample": {
+     "question": "Explain why fluorine has the highest electronegativity of all elements.",
+     "steps": [
+      "Fluorine has 9 protons (high nuclear charge).",
+      "It has 2 electron shells (electrons are close to nucleus).",
+      "High effective nuclear charge pulls shared electrons strongly toward F.",
+      "No shielding from filled d-orbitals."
+     ],
+     "answer": "Fluorine's high nuclear charge and small atomic radius give it the strongest pull on shared electrons."
+    }
+   },
+   {
+    "topic": "Electricity: Emf & Internal Resistance",
+    "capsRef": "Grade 11 – Electricity & Magnetism",
+    "summary": "EMF, internal resistance and complex circuit analysis.",
+    "keyConcepts": [
+     "EMF vs terminal voltage",
+     "V_terminal = emf − Ir",
+     "Kirchhoff's laws",
+     "Complex series-parallel circuits",
+     "Effect of internal resistance on power delivery"
+    ],
+    "workedExample": {
+     "question": "A battery has EMF = 12 V and internal resistance 0.5 Ω. It delivers 4 A. Find terminal voltage.",
+     "steps": [
+      "V = emf − Ir = 12 − (4)(0.5) = 12 − 2 = 10 V"
+     ],
+     "answer": "Terminal voltage = 10 V"
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Gravitational Fields & Projectile Motion",
+    "capsRef": "Grade 12 – Mechanics",
+    "summary": "Newton's Law of Universal Gravitation and projectile motion analysis.",
+    "keyConcepts": [
+     "F = Gm₁m₂/r²",
+     "Gravitational field: g = GM/r²",
+     "Projectile motion: horizontal and vertical components independent",
+     "Maximum height, range, time of flight"
+    ],
+    "workedExample": {
+     "question": "A ball is launched horizontally at 15 m/s from a 20 m cliff. How far does it land from the base? (g = 9.8 m/s²)",
+     "steps": [
+      "Vertical: 20 = ½gt² → t² = 40/9.8 ≈ 4.08 → t ≈ 2.02 s",
+      "Horizontal: x = v_x × t = 15 × 2.02 ≈ 30.3 m"
+     ],
+     "answer": "x ≈ 30.3 m from the base"
+    }
+   },
+   {
+    "topic": "Electrodynamics",
+    "capsRef": "Grade 12 – Electricity & Magnetism",
+    "summary": "Electromagnetic induction, generators, motors and AC/DC current.",
+    "keyConcepts": [
+     "Faraday's Law of electromagnetic induction",
+     "Lenz's Law (direction of induced current)",
+     "AC generator vs DC generator",
+     "Transformers: Vₚ/Vₛ = Nₚ/Nₛ",
+     "RMS values: V_rms = V_peak/√2"
+    ],
+    "workedExample": {
+     "question": "A transformer has 200 primary turns and 50 secondary turns. If input voltage is 240 V, find output voltage.",
+     "steps": [
+      "Vₚ/Vₛ = Nₚ/Nₛ",
+      "240/Vₛ = 200/50 = 4",
+      "Vₛ = 240/4 = 60 V"
+     ],
+     "answer": "Output voltage = 60 V (step-down transformer)"
+    }
+   },
+   {
+    "topic": "The Doppler Effect",
+    "capsRef": "Grade 12 – Waves, Sound & Light",
+    "summary": "Frequency shift due to relative motion between source and observer.",
+    "keyConcepts": [
+     "f_L = f_s × (v ± v_L)/(v ∓ v_s)",
+     "Moving toward: higher frequency (blue shift)",
+     "Moving away: lower frequency (red shift)",
+     "Applications: speed guns, ultrasound, astronomy"
+    ],
+    "workedExample": {
+     "question": "An ambulance emits a 800 Hz siren and moves toward a stationary observer at 30 m/s. Speed of sound = 340 m/s. Find the heard frequency.",
+     "steps": [
+      "Source moving toward observer: f_L = f_s × v/(v − v_s)",
+      "f_L = 800 × 340/(340 − 30) = 800 × 340/310",
+      "f_L ≈ 877 Hz"
+     ],
+     "answer": "≈ 877 Hz"
+    }
+   }
+  ]
+ },
+ "Life Sciences": {
+  "8": [
+   {
+    "topic": "Cells: The Building Blocks of Life",
+    "capsRef": "Grade 8 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "Cell theory, structure of plant and animal cells, and cell functions.",
+    "keyConcepts": [
+     "Cell theory: all living things made of cells; cells come from existing cells",
+     "Animal cell structures: nucleus, cell membrane, cytoplasm, mitochondria, ribosomes, vacuole",
+     "Plant cell additional structures: cell wall, chloroplasts, large central vacuole",
+     "Differences between plant and animal cells",
+     "Specialised cells: muscle cells, red blood cells, nerve cells"
+    ],
+    "workedExample": {
+     "question": "Give TWO differences between a plant cell and an animal cell.",
+     "steps": [
+      "1. Plant cells have a rigid cell wall made of cellulose; animal cells do not.",
+      "2. Plant cells contain chloroplasts for photosynthesis; animal cells do not.",
+      "(Also: plant cells have a large central vacuole; animal cells have small vacuoles or none)"
+     ],
+     "answer": "Cell wall (plant only); chloroplasts (plant only)"
+    }
+   },
+   {
+    "topic": "Photosynthesis",
+    "capsRef": "Grade 8 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "How plants produce food using light energy, carbon dioxide and water.",
+    "keyConcepts": [
+     "Word equation: carbon dioxide + water → glucose + oxygen (light energy, chlorophyll)",
+     "Chemical equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+     "Role of chlorophyll in absorbing light",
+     "Factors affecting rate: light intensity, CO₂ concentration, temperature, water availability",
+     "Importance of photosynthesis: food chains, oxygen production"
+    ],
+    "workedExample": {
+     "question": "Explain what happens to the rate of photosynthesis as light intensity increases.",
+     "steps": [
+      "As light increases, photosynthesis rate increases (more energy available).",
+      "Rate increases until another factor becomes limiting.",
+      "If CO₂ or temperature is limiting, increasing light further has no effect."
+     ],
+     "answer": "Rate increases with light until a limiting factor (CO₂ or temperature) caps the rate."
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Life Processes: Nutrition",
+    "capsRef": "Grade 9 – Life Processes",
+    "summary": "Nutrition in humans: the digestive system and nutrient absorption.",
+    "keyConcepts": [
+     "Macronutrients: carbohydrates, proteins, fats",
+     "Micronutrients: vitamins and minerals",
+     "Organs of the digestive system and their roles",
+     "Mechanical and chemical digestion",
+     "Absorption in the small intestine (villi)",
+     "Food tests: iodine (starch), biuret (protein), Benedict's (reducing sugars), ethanol emulsion (fats)"
+    ],
+    "workedExample": {
+     "question": "What is the role of villi in the small intestine?",
+     "steps": [
+      "Villi are finger-like projections lining the small intestine.",
+      "They greatly increase surface area for absorption.",
+      "Each villus contains a network of blood capillaries (absorb glucose and amino acids) and lacteals (absorb fatty acids)."
+     ],
+     "answer": "Villi increase surface area for efficient absorption of digested nutrients into the bloodstream."
+    }
+   },
+   {
+    "topic": "Life Processes: Respiration & Excretion",
+    "capsRef": "Grade 9 – Life Processes",
+    "summary": "Cellular respiration and the excretory system.",
+    "keyConcepts": [
+     "Aerobic respiration: glucose + oxygen → CO₂ + water + energy (ATP)",
+     "Anaerobic respiration and lactic acid",
+     "The respiratory system: trachea, bronchi, alveoli",
+     "Gas exchange at alveoli (large surface area, thin walls, moist)",
+     "Excretion: kidneys, lungs, skin",
+     "Structure and function of the kidney (nephron)"
+    ],
+    "workedExample": {
+     "question": "Write the balanced equation for aerobic respiration.",
+     "steps": [
+      "Reactants: glucose (C₆H₁₂O₆) and oxygen (O₂)",
+      "Products: carbon dioxide (CO₂), water (H₂O) and energy (ATP)",
+      "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy"
+     ],
+     "answer": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP)"
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Molecules for Life: Organic Molecules",
+    "capsRef": "Grade 10 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "The four groups of biological macromolecules and their roles.",
+    "keyConcepts": [
+     "Carbohydrates: monosaccharides, disaccharides, polysaccharides; energy storage and structure",
+     "Proteins: amino acids, polypeptides; structural, transport, enzyme functions",
+     "Lipids: fatty acids and glycerol; long-term energy storage, insulation, membranes",
+     "Nucleic acids: DNA and RNA structure and function",
+     "Enzymes: biological catalysts, lock-and-key model, factors affecting enzyme activity"
+    ],
+    "workedExample": {
+     "question": "Explain why enzymes are specific to their substrates.",
+     "steps": [
+      "Each enzyme has a uniquely shaped active site.",
+      "Only substrates with a complementary shape can bind (lock-and-key model).",
+      "This specificity ensures only the correct reaction is catalysed."
+     ],
+     "answer": "Enzyme active site shape is complementary to its specific substrate only (lock-and-key model)."
+    }
+   },
+   {
+    "topic": "Cell Division: Mitosis & Meiosis",
+    "capsRef": "Grade 10 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "The cell cycle, mitosis for growth, and meiosis for reproduction.",
+    "keyConcepts": [
+     "Cell cycle: interphase, mitosis, cytokinesis",
+     "Phases of mitosis: PMAT (Prophase, Metaphase, Anaphase, Telophase)",
+     "Outcome of mitosis: 2 genetically identical diploid cells",
+     "Meiosis I and II",
+     "Outcome of meiosis: 4 genetically different haploid cells",
+     "Crossing over and genetic variation"
+    ],
+    "workedExample": {
+     "question": "State TWO ways meiosis produces genetic variation.",
+     "steps": [
+      "1. Crossing over (chiasmata) in Prophase I — sections of chromosomes exchange, creating new allele combinations.",
+      "2. Independent assortment — homologous chromosome pairs align randomly in Metaphase I, producing many combinations."
+     ],
+     "answer": "Crossing over during Prophase I; independent assortment during Metaphase I"
+    }
+   },
+   {
+    "topic": "Plant & Animal Tissues",
+    "capsRef": "Grade 10 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "Types of plant and animal tissues and their functions.",
+    "keyConcepts": [
+     "Plant tissues: meristematic (growth), xylem (water transport), phloem (food transport), epidermis",
+     "Animal tissues: epithelial, connective, muscle, nervous",
+     "Histology: identifying tissues under a microscope"
+    ],
+    "workedExample": {
+     "question": "Compare xylem and phloem in plants.",
+     "steps": [
+      "Xylem: transports water and minerals from roots upward; dead cells; one-directional flow",
+      "Phloem: transports sugars (sucrose) from leaves to rest of plant; living cells; bidirectional flow"
+     ],
+     "answer": "Xylem → water (upward, dead cells); Phloem → sugars (bidirectional, living cells)"
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "DNA: The Code of Life",
+    "capsRef": "Grade 11 – Life at the Molecular, Cellular & Tissue Level",
+    "summary": "DNA structure, replication, transcription and translation.",
+    "keyConcepts": [
+     "DNA double helix: nucleotides, base pairing (A-T, G-C), antiparallel strands",
+     "DNA replication: semi-conservative model",
+     "Transcription: DNA → mRNA (in nucleus)",
+     "Translation: mRNA → protein (at ribosome)",
+     "Genetic code: codons, amino acids",
+     "Mutations: point mutations, frame shifts; effects"
+    ],
+    "workedExample": {
+     "question": "A DNA strand reads: 3'-TAC-GGC-ATT-5'. Write the mRNA codon sequence.",
+     "steps": [
+      "mRNA is complementary and antiparallel to the template strand.",
+      "T → A; A → U; C → G; G → C",
+      "mRNA (5'→3'): AUG-CCG-UAA"
+     ],
+     "answer": "mRNA: 5'-AUG-CCG-UAA-3'"
+    }
+   },
+   {
+    "topic": "Evolution & Natural Selection",
+    "capsRef": "Grade 11 – Diversity, Change & Continuity",
+    "summary": "Darwin's theory of evolution by natural selection and evidence for evolution.",
+    "keyConcepts": [
+     "Charles Darwin and the voyage of the Beagle",
+     "Natural selection: variation, inheritance, selection pressure, survival of fittest",
+     "Evidence: fossil record, comparative anatomy (homologous/analogous structures), embryology, DNA analysis",
+     "Speciation and isolation",
+     "Examples from South African biodiversity"
+    ],
+    "workedExample": {
+     "question": "Describe how antibiotic resistance in bacteria develops through natural selection.",
+     "steps": [
+      "1. Variation: some bacteria naturally carry genes for antibiotic resistance (random mutation).",
+      "2. Selection pressure: antibiotic kills susceptible bacteria.",
+      "3. Survival: resistant bacteria survive and reproduce.",
+      "4. Inheritance: resistance genes passed to offspring.",
+      "5. Over time, population becomes resistant."
+     ],
+     "answer": "Variation → selection pressure (antibiotic) → survival of resistant individuals → inheritance → resistant population"
+    }
+   },
+   {
+    "topic": "Human Reproduction & Genetics",
+    "capsRef": "Grade 11 – Reproduction",
+    "summary": "Mendelian genetics, inheritance patterns and human reproductive biology.",
+    "keyConcepts": [
+     "Mendel's Laws: Law of Segregation, Law of Independent Assortment",
+     "Genotype vs phenotype",
+     "Punnett squares: monohybrid and dihybrid crosses",
+     "Dominant and recessive alleles",
+     "Codominance and incomplete dominance",
+     "Sex determination and sex-linked traits"
+    ],
+    "workedExample": {
+     "question": "In peas, tall (T) is dominant over short (t). Cross Tt × Tt. What is the phenotypic ratio?",
+     "steps": [
+      "Punnett square: TT, Tt, Tt, tt",
+      "3 tall : 1 short"
+     ],
+     "answer": "3 tall : 1 short (75% tall, 25% short)"
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Nervous System & Support Systems",
+    "capsRef": "Grade 12 – Life Processes",
+    "summary": "The nervous system: neurons, nerve impulse transmission, and homeostasis.",
+    "keyConcepts": [
+     "Neuron structure: dendrites, cell body, axon, myelin sheath",
+     "Resting potential and action potential",
+     "Synapse: neurotransmitter release and reception",
+     "Central vs peripheral nervous system",
+     "Homeostasis: negative feedback loops",
+     "Thermoregulation, blood glucose regulation (insulin/glucagon)"
+    ],
+    "workedExample": {
+     "question": "Explain how insulin helps regulate blood glucose levels.",
+     "steps": [
+      "Blood glucose rises after a meal.",
+      "Pancreas β-cells detect high glucose and secrete insulin.",
+      "Insulin signals liver and muscle cells to absorb glucose and convert it to glycogen (glycogenesis).",
+      "Blood glucose returns to normal (negative feedback)."
+     ],
+     "answer": "Insulin signals cells to absorb glucose and store it as glycogen, lowering blood glucose back to set point."
+    }
+   },
+   {
+    "topic": "Human Impact on the Environment",
+    "capsRef": "Grade 12 – Environmental Studies",
+    "summary": "Biodiversity, ecosystems, human impact and conservation in South Africa.",
+    "keyConcepts": [
+     "Biodiversity: genetic, species, ecosystem",
+     "Ecosystem services",
+     "Human impacts: habitat destruction, pollution, invasive species, climate change, overexploitation",
+     "South African biomes: fynbos, grassland, savanna, Karoo, forest, desert",
+     "Conservation: CITES, national parks, community conservancies",
+     "Sustainable development"
+    ],
+    "workedExample": {
+     "question": "Explain why the Cape Floristic Region (fynbos biome) is considered a global biodiversity hotspot.",
+     "steps": [
+      "Contains over 9 000 plant species, ~70% found nowhere else on Earth (endemic).",
+      "High concentration of unique species in a small area.",
+      "Under significant threat from invasive alien plants, agriculture and urban development.",
+      "Meets criteria: high endemism + significant habitat loss."
+     ],
+     "answer": "High endemism (9 000+ species, 70% endemic) combined with significant habitat loss qualifies it as a hotspot."
+    }
+   }
+  ]
+ },
+ "English Home Language": {
+  "8": [
+   {
+    "topic": "Reading for Meaning",
+    "capsRef": "Grade 8 – Reading & Viewing",
+    "summary": "Comprehension strategies and reading non-fiction, fiction and visual texts.",
+    "keyConcepts": [
+     "Skimming (overview) vs scanning (specific info)",
+     "Main idea vs supporting details",
+     "Inference: reading between the lines",
+     "Vocabulary in context",
+     "Purpose and audience of a text",
+     "Fact vs opinion"
+    ],
+    "workedExample": {
+     "question": "What is the difference between a fact and an opinion? Give one example of each.",
+     "steps": [
+      "A fact is a statement that can be verified and proven true or false.",
+      "An opinion is a personal view or belief that cannot be objectively proven.",
+      "Fact: \"South Africa has 11 official languages.\"",
+      "Opinion: \"Zulu is the most beautiful South African language.\""
+     ],
+     "answer": "Fact = verifiable; Opinion = personal belief. Examples as above."
+    }
+   },
+   {
+    "topic": "Language Structures: Parts of Speech",
+    "capsRef": "Grade 8 – Language Structures & Conventions",
+    "summary": "Identifying and using the eight parts of speech correctly.",
+    "keyConcepts": [
+     "Nouns (common, proper, collective, abstract)",
+     "Pronouns and antecedents",
+     "Verbs: action, linking, auxiliary",
+     "Adjectives and adverbs",
+     "Prepositions, conjunctions, interjections",
+     "Subject-verb agreement"
+    ],
+    "workedExample": {
+     "question": "Identify the part of speech of each underlined word: \"The (1)old lion roared (2)loudly in the (3)savanna.\"",
+     "steps": [
+      "(1) \"old\" — adjective (describes the lion)",
+      "(2) \"loudly\" — adverb (describes how the lion roared)",
+      "(3) \"savanna\" — noun (names a place)"
+     ],
+     "answer": "old = adjective; loudly = adverb; savanna = noun"
+    }
+   },
+   {
+    "topic": "Writing: Personal & Creative",
+    "capsRef": "Grade 8 – Writing & Presenting",
+    "summary": "Planning, drafting and editing narrative and descriptive writing.",
+    "keyConcepts": [
+     "Writing process: plan → draft → revise → edit → publish",
+     "Narrative writing: plot, character, setting, conflict, resolution",
+     "Descriptive writing: sensory details, figurative language",
+     "Paragraph structure: topic sentence, supporting sentences, conclusion",
+     "Punctuation: comma, semi-colon, colon, apostrophe"
+    ],
+    "workedExample": {
+     "question": "Write a strong topic sentence for a paragraph about load shedding in South Africa.",
+     "steps": [
+      "A topic sentence states the main idea of the paragraph clearly.",
+      "It should be specific, not vague.",
+      "Example: \"Load shedding has disrupted daily life for millions of South Africans, affecting everything from schoolwork to small businesses.\""
+     ],
+     "answer": "\"Load shedding has disrupted daily life for millions of South Africans, affecting everything from schoolwork to small businesses.\""
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Literary Devices",
+    "capsRef": "Grade 9 – Reading & Viewing",
+    "summary": "Identifying and analysing literary and rhetorical devices in texts.",
+    "keyConcepts": [
+     "Simile: comparison using \"like\" or \"as\"",
+     "Metaphor: direct comparison without \"like\" or \"as\"",
+     "Personification: giving human qualities to non-human things",
+     "Alliteration, assonance, onomatopoeia",
+     "Hyperbole and irony",
+     "Imagery: appealing to the five senses"
+    ],
+    "workedExample": {
+     "question": "Identify the literary device: \"The city never sleeps — its lights burn through the darkest nights.\"",
+     "steps": [
+      "\"The city never sleeps\" — personification (a city cannot literally sleep)",
+      "\"its lights burn\" — metaphor (lights are described as burning like a fire)",
+      "Overall effect: creates a vivid image of an energetic, restless urban environment."
+     ],
+     "answer": "Personification (\"never sleeps\") and metaphor (\"lights burn\")"
+    }
+   },
+   {
+    "topic": "Language: Sentences & Punctuation",
+    "capsRef": "Grade 9 – Language Structures & Conventions",
+    "summary": "Sentence types, clause structure, tense and punctuation for effect.",
+    "keyConcepts": [
+     "Simple, compound and complex sentences",
+     "Dependent and independent clauses",
+     "Active and passive voice",
+     "Direct and indirect speech",
+     "Tense consistency in writing",
+     "Punctuation: dash, ellipsis, brackets for effect"
+    ],
+    "workedExample": {
+     "question": "Change to passive voice: \"The teacher marked the test.\"",
+     "steps": [
+      "Identify subject (teacher), verb (marked), object (test).",
+      "In passive: object becomes subject, add \"was/were\", verb becomes past participle.",
+      "Passive: \"The test was marked by the teacher.\""
+     ],
+     "answer": "\"The test was marked by the teacher.\""
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Poetry Analysis",
+    "capsRef": "Grade 10 – Literature",
+    "summary": "Techniques for reading, interpreting and analysing poetry.",
+    "keyConcepts": [
+     "Speaker, tone and mood",
+     "Rhyme scheme (ABAB, ABBA, free verse)",
+     "Rhythm and metre",
+     "Enjambment and caesura",
+     "Denotation vs connotation",
+     "Themes: love, nature, identity, social issues",
+     "Contextualising the poem (historical/cultural background)"
+    ],
+    "workedExample": {
+     "question": "How does a poet create mood through word choice (diction)?",
+     "steps": [
+      "Poets deliberately select words for their connotations, not just their literal meaning.",
+      "Dark, heavy words (\"decay\", \"silence\", \"hollow\") create a sombre or fearful mood.",
+      "Bright, energetic words (\"burst\", \"dazzle\", \"soar\") create a joyful or hopeful mood.",
+      "Answer with: quote → technique → effect on reader."
+     ],
+     "answer": "Use the PEE method: Point (state the mood) → Evidence (quote) → Explanation (how diction creates it)"
+    }
+   },
+   {
+    "topic": "Essay Writing: Argumentative",
+    "capsRef": "Grade 10 – Writing & Presenting",
+    "summary": "Structure, argumentation and persuasion techniques in formal essays.",
+    "keyConcepts": [
+     "Essay structure: introduction (thesis), body paragraphs, conclusion",
+     "Thesis statement: clear, arguable, specific",
+     "Topic sentences and paragraph coherence",
+     "Counterargument and refutation",
+     "Persuasive devices: rhetorical question, repetition, appeal to emotion/authority/logic",
+     "Formal register: avoiding contractions and colloquial language"
+    ],
+    "workedExample": {
+     "question": "Write a thesis statement for: \"Social media does more harm than good for teenagers.\"",
+     "steps": [
+      "A thesis must: state your position clearly + preview your main arguments.",
+      "Example: \"Although social media offers teenagers a platform for connection and self-expression, its harmful effects on mental health, academic focus and social skills far outweigh these benefits.\""
+     ],
+     "answer": "\"Although social media offers connection and self-expression, its harms to mental health, academic focus and social skills far outweigh these benefits.\""
+    }
+   },
+   {
+    "topic": "Drama: Conflict & Character",
+    "capsRef": "Grade 10 – Literature (Drama)",
+    "summary": "Analysing dramatic texts — character, conflict, theme and theatrical elements.",
+    "keyConcepts": [
+     "Types of conflict: person vs person, self, society, nature",
+     "Protagonist and antagonist",
+     "Stage directions and their purpose",
+     "Dramatic irony, foreshadowing, soliloquy, aside",
+     "Themes in prescribed South African and international dramas"
+    ],
+    "workedExample": {
+     "question": "What is dramatic irony? Give an example.",
+     "steps": [
+      "Dramatic irony: the audience knows something a character does not.",
+      "Example: In Shakespeare's Othello, the audience knows Iago is manipulating Othello, but Othello trusts Iago completely.",
+      "Effect: creates tension, suspense and sometimes dark humour."
+     ],
+     "answer": "Dramatic irony = audience knows more than characters. Creates tension and emotional impact."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Novel Study: Themes & Characterisation",
+    "capsRef": "Grade 11 – Literature",
+    "summary": "In-depth analysis of a prescribed novel — theme, character, narrative technique.",
+    "keyConcepts": [
+     "Identifying and discussing themes with textual evidence",
+     "Characterisation: direct vs indirect; static vs dynamic characters",
+     "Narrative perspective: first person, third person limited/omniscient",
+     "Symbolism and motifs",
+     "Author's purpose and social commentary",
+     "Contextualising the novel (historical period)"
+    ],
+    "workedExample": {
+     "question": "How do you write a strong literary analysis paragraph?",
+     "steps": [
+      "Use the PEEL structure:",
+      "P – Point: State the argument/theme.",
+      "E – Evidence: Give a direct quote or scene reference.",
+      "E – Explain: Unpack how the evidence supports your point.",
+      "L – Link: Connect back to the broader theme or author's purpose."
+     ],
+     "answer": "PEEL: Point → Evidence (quote) → Explanation (analysis) → Link (to theme/author's purpose)"
+    }
+   },
+   {
+    "topic": "Transactional Writing",
+    "capsRef": "Grade 11 – Writing & Presenting",
+    "summary": "Formal and informal transactional texts: letters, emails, reports, speeches.",
+    "keyConcepts": [
+     "Formal letter format: date, address, salutation, body, closing",
+     "Informal letter and email conventions",
+     "Report structure: heading, findings, recommendations",
+     "Speech writing: opening hook, body, call to action, register",
+     "Audience-appropriate register (formal vs informal)"
+    ],
+    "workedExample": {
+     "question": "What are the key differences between a formal and informal letter?",
+     "steps": [
+      "Formal letter: full address, date, formal salutation (Dear Mr/Ms...), formal closing (Yours sincerely/faithfully), no contractions, professional tone.",
+      "Informal letter: first name salutation, casual tone, contractions allowed, may omit full address."
+     ],
+     "answer": "Formal: full address, professional register, \"Yours sincerely\". Informal: casual, first names, contractions OK."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Unseen Poetry & Contextual Questions",
+    "capsRef": "Grade 12 – Reading & Viewing",
+    "summary": "Approaching unseen texts with analytical skill and using PEE for contextual answers.",
+    "keyConcepts": [
+     "Reading unfamiliar poems independently",
+     "Answering contextual questions at different cognitive levels",
+     "Exam technique: allocate time per mark",
+     "Language question types: figures of speech, grammar, vocabulary, sentence construction",
+     "Structuring open-ended responses"
+    ],
+    "workedExample": {
+     "question": "How do you approach a 4-mark contextual \"explain\" question?",
+     "steps": [
+      "4 marks = 4 distinct points expected, OR 2 detailed points with analysis.",
+      "Read question carefully — underline key words.",
+      "Locate the evidence in the text — quote or reference.",
+      "Explain the effect using subject terminology.",
+      "Example answer structure: \"The poet uses [device] in [quote] to [effect], showing [theme].\""
+     ],
+     "answer": "Use PEE — 2 well-developed points for a 4-mark question; quote + explain technique + effect."
+    }
+   },
+   {
+    "topic": "Exam Writing: Essay & Summary",
+    "capsRef": "Grade 12 – Writing & Presenting",
+    "summary": "Exam essay technique, summary skills and written response planning under timed conditions.",
+    "keyConcepts": [
+     "Matric essay types: creative (narrative/descriptive/reflective), transactional, literary essay",
+     "Time management: allocate ~40 min for essays, ~20 min for summary",
+     "Summary: identify main points, re-express in own words, condensed form",
+     "Markers look for: structure, coherence, language, insight",
+     "Proofreading: grammar, spelling, punctuation in last 5 minutes"
+    ],
+    "workedExample": {
+     "question": "Write a plan (outline) for an argumentative essay: \"Community service should be compulsory for all South African matriculants.\"",
+     "steps": [
+      "Intro: Hook about youth unemployment/inequality + Thesis: compulsory community service benefits students and society.",
+      "Para 1: Builds empathy and social responsibility (evidence from international examples).",
+      "Para 2: Develops practical skills and CV experience.",
+      "Para 3: Counterargument (takes time away from studies) + Refutation (can be structured to not interfere).",
+      "Conclusion: Restate thesis + broader vision for South Africa."
+     ],
+     "answer": "Plan: Hook → Thesis → 2 arguments → counterargument + refutation → conclusion with vision."
+    }
+   }
+  ]
+ },
+ "History": {
+  "8": [
+   {
+    "topic": "Historical Skills & Concepts",
+    "capsRef": "Grade 8 – Introduction to Historical Skills",
+    "summary": "How historians work: sources, evidence, time and chronology.",
+    "keyConcepts": [
+     "Primary vs secondary sources",
+     "Reliability, bias and purpose of sources",
+     "Chronology: BCE/CE, timelines, centuries",
+     "Cause and effect in history",
+     "Historical vocabulary: chronology, evidence, interpretation, bias, perspective",
+     "Asking historical questions: Who? What? When? Where? Why? How?"
+    ],
+    "workedExample": {
+     "question": "Explain what bias means in the context of historical sources.",
+     "steps": [
+      "Bias means the source presents a one-sided or prejudiced viewpoint.",
+      "All sources reflect the perspective of their creator — their background, culture, political views.",
+      "Example: A colonial government report about African resistance may underplay African motivations and portray colonisers positively.",
+      "Historians must identify bias and use multiple sources to get a fuller picture."
+     ],
+     "answer": "Bias = one-sided viewpoint reflecting the author's perspective. Must be identified and balanced with other sources."
+    }
+   },
+   {
+    "topic": "Early Civilisations: Ancient Egypt",
+    "capsRef": "Grade 8 – Ancient Societies",
+    "summary": "The rise, achievements and legacy of ancient Egypt.",
+    "keyConcepts": [
+     "Geography of ancient Egypt: Nile River as lifeline",
+     "Social structure: pharaoh, priests, scribes, farmers, slaves",
+     "Religion: polytheistic; role of pharaoh as god-king",
+     "Achievements: pyramids, hieroglyphics, embalming, mathematics",
+     "The significance of the Rosetta Stone",
+     "Decline and conquest (Persians, Greeks, Romans)"
+    ],
+    "workedExample": {
+     "question": "Why was the Nile River central to Egyptian civilisation?",
+     "steps": [
+      "1. Annual floods deposited rich black soil (silt) ideal for farming.",
+      "2. Water for irrigation in desert conditions.",
+      "3. Transportation route linking Upper and Lower Egypt.",
+      "4. Fish and wildlife provided food.",
+      "5. Trade route connecting Egypt to Mediterranean and sub-Saharan Africa."
+     ],
+     "answer": "The Nile provided fertile soil, water for farming, a transportation route and supported food production — without it, Egyptian civilisation could not have flourished."
+    }
+   },
+   {
+    "topic": "The Transatlantic Slave Trade",
+    "capsRef": "Grade 8 – Diversity & Unity in South Africa",
+    "summary": "The causes, conduct and consequences of the transatlantic slave trade.",
+    "keyConcepts": [
+     "Origins: Portuguese, then European expansion into Africa",
+     "The Middle Passage: conditions aboard slave ships",
+     "Scale: estimated 12 million Africans transported (1500–1900)",
+     "Impact on Africa: depopulation, political destabilisation, warfare",
+     "Impact on the Americas: plantation economies, cultural legacy",
+     "Abolition movement: key figures and events"
+    ],
+    "workedExample": {
+     "question": "Explain TWO long-term effects of the slave trade on Africa.",
+     "steps": [
+      "1. Political destabilisation: African kingdoms raided neighbours for captives, leading to wars and weakened states — making them easier for European colonisers to control later.",
+      "2. Economic underdevelopment: Loss of millions of productive working-age adults hampered agricultural and economic development across the continent for centuries."
+     ],
+     "answer": "Political destabilisation (inter-kingdom warfare) and economic underdevelopment (loss of millions of workers)."
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Colonisation of South Africa",
+    "capsRef": "Grade 9 – South African History",
+    "summary": "Dutch and British colonisation of the Cape; impact on indigenous peoples.",
+    "keyConcepts": [
+     "VOC (Dutch East India Company) and the establishment of the Cape Colony (1652)",
+     "Jan van Riebeeck and the purpose of the refreshment station",
+     "Impact on Khoekhoe and San people: dispossession, disease, labour exploitation",
+     "British takeover (1806) and policy changes",
+     "The Great Trek (1836–1840s): causes and significance",
+     "Boer Republics: Transvaal (ZAR) and Orange Free State"
+    ],
+    "workedExample": {
+     "question": "Why did the Boers (Voortrekkers) leave the Cape Colony in the 1830s?",
+     "steps": [
+      "1. Opposition to British policies — especially English as the official language.",
+      "2. Dissatisfaction with the emancipation of slaves (1833) and insufficient compensation.",
+      "3. Shortage of land in the Cape and desire for independence.",
+      "4. Frontier conflicts and the insecurity of the eastern frontier."
+     ],
+     "answer": "Voortrekkers left due to British language policy, slave emancipation, land shortage and desire for independence — this became known as the Great Trek."
+    }
+   },
+   {
+    "topic": "The Mineral Revolution",
+    "capsRef": "Grade 9 – South African History",
+    "summary": "Discovery of diamonds and gold and the transformation of South Africa.",
+    "keyConcepts": [
+     "Discovery of diamonds (Kimberley, 1867) and gold (Witwatersrand, 1886)",
+     "Migrant labour system",
+     "Cecil John Rhodes and the role of mining magnates",
+     "Compound system and control of African labour",
+     "Growth of Johannesburg",
+     "Link to the Anglo-Boer War (1899–1902)"
+    ],
+    "workedExample": {
+     "question": "Explain how the discovery of gold changed South African society.",
+     "steps": [
+      "Rapid urbanisation: Johannesburg grew from nothing to a city of 100 000 in 10 years.",
+      "Migrant labour: African men forced into mines under pass laws.",
+      "British interest in the region intensified, leading to political conflict with Boer Republics.",
+      "Infrastructure developed: railways, roads, modern banking.",
+      "Laid foundation for apartheid labour system."
+     ],
+     "answer": "Gold brought rapid urbanisation, migrant labour systems, British imperial interest and transformed the political landscape — leading to the Anglo-Boer War."
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Scramble for Africa & Imperialism",
+    "capsRef": "Grade 10 – Colonisation & Resistance",
+    "summary": "European imperialism and the colonisation of Africa in the 19th century.",
+    "keyConcepts": [
+     "Causes of imperialism: economic (raw materials, markets), political (nationalism, competition) and social (Social Darwinism, \"civilising mission\")",
+     "Berlin Conference (1884–1885): partition of Africa without African input",
+     "Methods of colonisation: military conquest, treaties, chartered companies",
+     "African resistance: armed resistance (Zulu, Ndebele, Herero, Nama) and collaboration",
+     "Long-term effects: arbitrary borders, economic exploitation, cultural disruption"
+    ],
+    "workedExample": {
+     "question": "Why is the Berlin Conference (1884–85) considered a turning point for Africa?",
+     "steps": [
+      "European powers divided Africa into colonies without any African representation.",
+      "Established the principle that effective occupation = colonial claim.",
+      "Resulted in 54 modern nations with arbitrary borders that split ethnic groups and created artificial states.",
+      "Accelerated extraction of African resources (rubber, ivory, minerals).",
+      "Triggered armed resistance across the continent."
+     ],
+     "answer": "The Berlin Conference formalised European control of Africa, created arbitrary borders, excluded Africans from decision-making and accelerated exploitation — reshaping the continent permanently."
+    }
+   },
+   {
+    "topic": "Apartheid: Origins & System",
+    "capsRef": "Grade 10 – South African History",
+    "summary": "The introduction and structure of apartheid in South Africa from 1948.",
+    "keyConcepts": [
+     "National Party election victory 1948; Hendrik Verwoerd as \"architect of apartheid\"",
+     "Key apartheid legislation: Population Registration Act, Group Areas Act, Pass Laws, Bantu Education Act, Immorality Act",
+     "Grand apartheid (homelands/bantustans) vs petty apartheid (separate facilities)",
+     "Forced removals: Sophiatown, District Six",
+     "The role of the apartheid economy in exploiting Black labour",
+     "Resistance: ANC, PAC, trade unions"
+    ],
+    "workedExample": {
+     "question": "What was the Bantu Education Act (1953) and why was it significant?",
+     "steps": [
+      "Removed control of Black education from churches and put it under state control.",
+      "Curriculum designed to prepare Black South Africans for manual labour, not intellectual development.",
+      "Verwoerd stated Africans should not be educated above their \"station in life.\"",
+      "Long-term effect: entrenched educational inequality that still affects South Africa today."
+     ],
+     "answer": "Bantu Education Act (1953) created an inferior, state-controlled curriculum for Black learners, designed to produce a subservient labour force. Its legacy of educational inequality persists today."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "World War I: Causes & Consequences",
+    "capsRef": "Grade 11 – World History",
+    "summary": "The origins, events and consequences of the First World War (1914–1918).",
+    "keyConcepts": [
+     "Long-term causes: MAIN — Militarism, Alliance system, Imperialism, Nationalism",
+     "Short-term trigger: assassination of Archduke Franz Ferdinand (Sarajevo, June 1914)",
+     "Schlieffen Plan and the opening of the war",
+     "Trench warfare: conditions, stalemate, new weapons (gas, tanks, aircraft)",
+     "The role of the British Dominions including South Africa",
+     "Treaty of Versailles (1919): terms and impact on Germany",
+     "Link to rise of Hitler and World War II"
+    ],
+    "workedExample": {
+     "question": "Explain how the Alliance system turned a local dispute into a world war in 1914.",
+     "steps": [
+      "Austria-Hungary declared war on Serbia (after assassination).",
+      "Russia mobilised to support Serbia (Pan-Slavic solidarity).",
+      "Germany declared war on Russia and France (Triple Alliance obligations).",
+      "Germany invaded Belgium, bringing Britain into the war (Entente Cordiale + Treaty of London).",
+      "Within weeks, the alliance system dragged multiple empires into a conflict that began as a Balkan dispute."
+     ],
+     "answer": "Interlocking alliances meant a regional conflict escalated rapidly — one declaration of war triggered obligations across Europe within weeks."
+    }
+   },
+   {
+    "topic": "The Cold War",
+    "capsRef": "Grade 11 – World History",
+    "summary": "The ideological conflict between the USA and USSR from 1945 to 1991.",
+    "keyConcepts": [
+     "Origins: post-WW2 power vacuum, Yalta Conference, Iron Curtain",
+     "Truman Doctrine and Marshall Plan",
+     "NATO vs Warsaw Pact",
+     "Key events: Berlin Blockade (1948), Korean War, Cuban Missile Crisis (1962), Vietnam War",
+     "Nuclear deterrence: MAD (Mutually Assured Destruction)",
+     "Decolonisation and the Cold War in Africa",
+     "End of the Cold War: Gorbachev, collapse of the USSR (1991)"
+    ],
+    "workedExample": {
+     "question": "Why did the Cuban Missile Crisis (1962) bring the world to the brink of nuclear war?",
+     "steps": [
+      "The USSR placed nuclear missiles in Cuba, 90 miles from the US coast.",
+      "US imposed a naval blockade of Cuba.",
+      "For 13 days, both superpowers were on nuclear alert.",
+      "Kennedy and Khrushchev negotiated: USSR removed missiles; USA pledged not to invade Cuba and quietly removed missiles from Turkey.",
+      "Showed how quickly Cold War tensions could escalate to potential annihilation."
+     ],
+     "answer": "Soviet missiles in Cuba directly threatened US territory. The 13-day standoff between nuclear powers showed how close the Cold War came to actual warfare."
+    }
+   },
+   {
+    "topic": "The Anti-Apartheid Struggle",
+    "capsRef": "Grade 11 – South African History",
+    "summary": "Resistance to apartheid from the 1950s through to the 1980s.",
+    "keyConcepts": [
+     "ANC Youth League and the 1949 Programme of Action",
+     "Defiance Campaign (1952)",
+     "Freedom Charter (1955)",
+     "Sharpeville Massacre (1960) and banning of the ANC/PAC",
+     "MK: armed struggle; Rivonia Trial (1964)",
+     "Black Consciousness Movement: Steve Biko",
+     "Soweto Uprising (1976)",
+     "UDF and the 1980s State of Emergency"
+    ],
+    "workedExample": {
+     "question": "Explain the significance of the Soweto Uprising of 1976.",
+     "steps": [
+      "Triggered by the Bantu Education directive that Afrikaans be used as a medium of instruction.",
+      "June 16, 1976: students marched; police shot live ammunition into the crowd. Hector Pieterson became the symbol.",
+      "Death toll: hundreds; thousands fled to join MK in exile.",
+      "International outrage led to increased sanctions pressure on South Africa.",
+      "Marked a generational shift — young people became central to the liberation struggle."
+     ],
+     "answer": "Soweto 1976 radicalised a generation, drew international attention, increased sanctions pressure and confirmed that apartheid could not be maintained through repression alone."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "End of Apartheid & Democratic Transition",
+    "capsRef": "Grade 12 – South African History",
+    "summary": "The negotiations process and South Africa's transition to democracy (1990–1994).",
+    "keyConcepts": [
+     "F.W. de Klerk's February 1990 speech: unbanning of ANC/PAC, release of Mandela",
+     "CODESA negotiations (1991–1992)",
+     "Violence of the transition period: hostel dwellers, IFP, \"Third Force\"",
+     "Boipatong Massacre (1992) and breakdown of talks",
+     "Record of Understanding and bilateral negotiations",
+     "April 1994 elections: South Africa's first democratic election",
+     "Government of National Unity and Truth & Reconciliation Commission"
+    ],
+    "workedExample": {
+     "question": "Evaluate the role of F.W. de Klerk in the transition to democracy.",
+     "steps": [
+      "De Klerk made the strategic decision to negotiate rather than continue repression — recognising that apartheid was economically and internationally unsustainable.",
+      "His February 1990 speech was a turning point: he unbanned the ANC, released Mandela and repealed apartheid legislation.",
+      "Critics argue he moved slowly, denied knowledge of security force abuses, and sought to protect white minority interests in negotiations.",
+      "He shared the Nobel Peace Prize with Mandela in 1993.",
+      "Conclusion: A complex figure — pragmatic reformer and negotiating partner, but also a defender of the apartheid system for most of his career."
+     ],
+     "answer": "De Klerk was a pragmatic reformer who made necessary concessions, but his role must be assessed alongside his years of complicity in apartheid — a contested legacy."
+    }
+   },
+   {
+    "topic": "The Holocaust",
+    "capsRef": "Grade 12 – World History (Genocide Studies)",
+    "summary": "The systematic murder of six million Jews and others by Nazi Germany.",
+    "keyConcepts": [
+     "Rise of the Nazi Party: scapegoating, propaganda, anti-Semitism",
+     "Nuremberg Laws (1935): legal exclusion of Jews",
+     "Kristallnacht (1938)",
+     "The \"Final Solution\": Wannsee Conference (1942)",
+     "Concentration and extermination camps: Auschwitz-Birkenau",
+     "Bystanders, perpetrators and rescuers",
+     "Post-war reckoning: Nuremberg Trials, creation of Israel",
+     "Lessons for South Africa and the world"
+    ],
+    "workedExample": {
+     "question": "Explain the role of propaganda in enabling the Holocaust.",
+     "steps": [
+      "Nazi propaganda systematically dehumanised Jews, Roma, disabled people and others.",
+      "Goebbels' Ministry of Propaganda controlled all media: newspapers, radio, film, posters.",
+      "Propaganda portrayed Jews as economic parasites and racial threats (Der Stürmer).",
+      "Dehumanisation made ordinary Germans more willing to comply with increasingly extreme measures.",
+      "Propaganda demonstrates how state-controlled information can make mass atrocity psychologically possible."
+     ],
+     "answer": "Nazi propaganda dehumanised targeted groups through total media control, making ordinary people complicit in genocide by removing moral barriers to violence."
+    }
+   },
+   {
+    "topic": "Civil Society & Human Rights",
+    "capsRef": "Grade 12 – Rights & Responsibilities",
+    "summary": "The role of civil society in challenging injustice, with South African and global examples.",
+    "keyConcepts": [
+     "Definition and role of civil society",
+     "Universal Declaration of Human Rights (1948)",
+     "South African Constitution: Bill of Rights",
+     "TAC (Treatment Action Campaign) and HIV/AIDS activism in SA",
+     "Global examples: Amnesty International, Greenpeace, #MeToo, #FeesMustFall",
+     "Methods: protest, legal challenge, media campaigns, boycotts"
+    ],
+    "workedExample": {
+     "question": "How did the Treatment Action Campaign (TAC) successfully challenge the South African government?",
+     "steps": [
+      "Context: Thabo Mbeki's government denied the link between HIV and AIDS and refused antiretroviral provision.",
+      "TAC used legal challenge (Constitutional Court case Minister of Health v TAC, 2002) — won.",
+      "Court ruled that government's refusal to provide nevirapine to pregnant women violated the right to healthcare.",
+      "TAC also used mass protest, international solidarity and media campaigns.",
+      "Result: government was compelled to roll out antiretroviral treatment — saving hundreds of thousands of lives."
+     ],
+     "answer": "TAC combined Constitutional Court litigation with mass mobilisation and international pressure, forcing the state to provide life-saving ARVs — demonstrating that civil society can hold governments accountable."
+    }
+   }
+  ]
+ },
+ "Geography": {
+  "8": [
+   {
+    "topic": "Map Skills & GIS",
+    "capsRef": "Grade 8 – Maps and Globes",
+    "summary": "Reading maps: scale, direction, grid references and an introduction to GIS.",
+    "keyConcepts": [
+     "Types of maps: atlas, topographic, street and thematic maps",
+     "Scale: word (1 cm represents 1 km), line and ratio (1:50 000) scale",
+     "Direction: the 16-point compass and using a North arrow",
+     "Alphanumeric grid references to locate places",
+     "Map symbols, the key/legend and contour lines for height",
+     "GIS: storing geographic information in layers (roads, rivers, settlements)"
+    ],
+    "workedExample": {
+     "question": "On a 1:50 000 map two schools are 6 cm apart. What is the real distance on the ground?",
+     "steps": [
+      "1:50 000 means 1 cm on the map = 50 000 cm on the ground.",
+      "6 cm × 50 000 = 300 000 cm.",
+      "Convert to metres: 300 000 ÷ 100 = 3 000 m.",
+      "Convert to kilometres: 3 000 ÷ 1 000 = 3 km."
+     ],
+     "answer": "The real distance between the schools is 3 km."
+    }
+   },
+   {
+    "topic": "Weather, Climate & Climate Regions",
+    "capsRef": "Grade 8 – Climate Regions of the World",
+    "summary": "The difference between weather and climate and the world's major climate regions.",
+    "keyConcepts": [
+     "Weather = day-to-day conditions; climate = average weather over ~30 years",
+     "Elements of weather: temperature, rainfall, wind, humidity, cloud cover",
+     "Factors affecting climate: latitude, altitude, distance from the sea, ocean currents",
+     "Major climate regions: tropical, desert, Mediterranean, temperate, polar",
+     "Reading a climate graph (bars for rainfall, line for temperature)",
+     "South Africa's climate regions, including the Mediterranean climate of the Western Cape"
+    ],
+    "workedExample": {
+     "question": "A climate graph shows a maximum average temperature of 28 °C in January and a minimum of 11 °C in July. Calculate the annual temperature range.",
+     "steps": [
+      "The temperature range = highest monthly average − lowest monthly average.",
+      "Range = 28 °C − 11 °C.",
+      "Range = 17 °C."
+     ],
+     "answer": "The annual temperature range is 17 °C."
+    }
+   },
+   {
+    "topic": "Settlement: Rural & Urban",
+    "capsRef": "Grade 8 – Settlement",
+    "summary": "Why and where people settle, and the patterns settlements form.",
+    "keyConcepts": [
+     "Rural (farming, low density) vs urban (towns/cities, high density) settlements",
+     "Settlement patterns: nucleated (clustered), dispersed (scattered), linear (in a line)",
+     "Site (the actual land) vs situation (location relative to other features)",
+     "Reasons people settle: water, fertile soil, shelter, resources, transport routes",
+     "Urbanisation: the movement of people from rural areas to cities",
+     "Push factors (drought, few jobs) and pull factors (work, services) of migration"
+    ],
+    "workedExample": {
+     "question": "A village has grown in a straight line along a single main road. Name and explain this settlement pattern.",
+     "steps": [
+      "Houses arranged in a line usually follow a route or feature.",
+      "This is a linear (ribbon) settlement pattern.",
+      "It develops along roads, rivers or valleys because these give access and resources."
+     ],
+     "answer": "It is a linear settlement, formed because building follows the line of the main road."
+    }
+   },
+   {
+    "topic": "Transport & Trade",
+    "capsRef": "Grade 8 – Transport and Trade",
+    "summary": "How transport networks move goods and link South Africa to world trade.",
+    "keyConcepts": [
+     "Modes of transport: road, rail, air, water (sea) and pipelines",
+     "Choosing transport: cost, speed, distance, and type of goods (bulky vs perishable)",
+     "Imports (goods bought from other countries) vs exports (goods sold abroad)",
+     "South Africa's major ports: Durban, Cape Town, Gqeberha, Richards Bay",
+     "Trade routes link producers to markets nationally and internationally",
+     "Transport infrastructure supports economic development"
+    ],
+    "workedExample": {
+     "question": "A company must move iron ore from a mine to Richards Bay harbour. Which transport mode is best and why?",
+     "steps": [
+      "Iron ore is heavy and bulky, transported in very large quantities.",
+      "Rail can carry huge bulk loads cheaply over long distances.",
+      "Road would need many trucks and cost far more; air is impossible for bulk ore."
+     ],
+     "answer": "Rail transport is best — it moves heavy bulk ore cheaply and efficiently to the port."
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Topographic Map Skills",
+    "capsRef": "Grade 9 – Map Skills",
+    "summary": "Interpreting topographic maps: contours, gradient and cross-sections.",
+    "keyConcepts": [
+     "Contour lines join points of equal height; close contours = steep slope",
+     "Spot heights, trigonometrical (trig) beacons and bench marks show height",
+     "Gradient = vertical interval (VI) ÷ horizontal equivalent (HE)",
+     "Cross-sections show the shape of the land between two points",
+     "Magnetic declination: the angle between true north and magnetic north",
+     "Calculating area and distance using the map scale"
+    ],
+    "workedExample": {
+     "question": "Calculate the average gradient between a trig beacon at 1 200 m and a dam wall at 1 000 m that are 4 km apart.",
+     "steps": [
+      "Vertical interval (VI) = 1 200 m − 1 000 m = 200 m.",
+      "Horizontal equivalent (HE) = 4 km = 4 000 m.",
+      "Gradient = VI ÷ HE = 200 ÷ 4 000 = 1 ÷ 20."
+     ],
+     "answer": "The average gradient is 1:20 (a moderate slope)."
+    }
+   },
+   {
+    "topic": "Development & Inequality",
+    "capsRef": "Grade 9 – Development Issues",
+    "summary": "Why some countries are more developed than others, and how we measure it.",
+    "keyConcepts": [
+     "Developed (high-income) vs developing (lower-income) countries",
+     "Development indicators: GDP per capita, life expectancy, literacy, HDI",
+     "The development gap between the Global North and Global South",
+     "Causes of inequality: colonial history, trade rules, debt, conflict",
+     "Fair trade gives producers in developing countries a better price",
+     "Aid, investment and education as routes to development"
+    ],
+    "workedExample": {
+     "question": "Country A has an HDI of 0.92 and Country B an HDI of 0.45. What does this tell you about their development?",
+     "steps": [
+      "The Human Development Index (HDI) ranges from 0 to 1; higher = more developed.",
+      "Country A (0.92) has high income, long life expectancy and good education.",
+      "Country B (0.45) is far less developed, with lower income, schooling and health."
+     ],
+     "answer": "Country A is highly developed; Country B is much less developed — a large development gap."
+    }
+   },
+   {
+    "topic": "Surface Forces: Plate Tectonics, Earthquakes & Volcanoes",
+    "capsRef": "Grade 9 – Surface Forces that Shape the Earth",
+    "summary": "How moving tectonic plates cause earthquakes and volcanoes.",
+    "keyConcepts": [
+     "The Earth's crust is broken into tectonic plates that move slowly",
+     "Plate boundaries: constructive (move apart), destructive (collide), transform (slide past)",
+     "Earthquakes: focus (origin underground) and epicentre (point on surface above it)",
+     "Earthquake strength measured on the Richter scale",
+     "Volcanoes form where magma reaches the surface, often at plate boundaries",
+     "Reducing risk: building codes, early-warning systems, hazard mapping"
+    ],
+    "workedExample": {
+     "question": "Explain the difference between the focus and the epicentre of an earthquake.",
+     "steps": [
+      "The focus is the point underground where the earthquake actually starts and energy is released.",
+      "The epicentre is the point on the Earth's surface directly above the focus.",
+      "Shaking is usually strongest at the epicentre because it is closest to the focus."
+     ],
+     "answer": "The focus is underground where it begins; the epicentre is on the surface directly above it."
+    }
+   },
+   {
+    "topic": "Resource Use & Sustainability",
+    "capsRef": "Grade 9 – Resource Use and Sustainability",
+    "summary": "Using natural resources without destroying them for future generations.",
+    "keyConcepts": [
+     "Renewable (sun, wind, water) vs non-renewable (coal, oil, minerals) resources",
+     "Sustainability: meeting today's needs without harming future generations",
+     "Water as a scarce resource in South Africa; the need for conservation",
+     "Soil erosion and how overgrazing and poor farming worsen it",
+     "Conservation strategies: recycling, renewable energy, protected areas",
+     "The link between resource use, pollution and climate change"
+    ],
+    "workedExample": {
+     "question": "Classify coal and solar energy as renewable or non-renewable, and explain why.",
+     "steps": [
+      "Coal took millions of years to form and cannot be replaced once used — it is non-renewable.",
+      "Solar energy comes from the sun, which provides energy continuously — it is renewable.",
+      "Sustainable energy planning favours renewables like solar to reduce reliance on coal."
+     ],
+     "answer": "Coal is non-renewable (finite); solar is renewable (continuously available)."
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "The Atmosphere",
+    "capsRef": "Grade 10 – The Atmosphere",
+    "summary": "The structure of the atmosphere, how it is heated, and global air circulation.",
+    "keyConcepts": [
+     "Layers: troposphere, stratosphere, mesosphere, thermosphere",
+     "Composition: nitrogen (78%), oxygen (21%), and trace gases including CO₂",
+     "Insolation: incoming solar radiation heats the Earth, which heats the air above it",
+     "The greenhouse effect and enhanced (human-caused) global warming",
+     "Global air circulation: Hadley, Ferrel and Polar cells",
+     "Why temperature decreases with altitude in the troposphere"
+    ],
+    "workedExample": {
+     "question": "Explain why the air at the top of the Drakensberg is colder than at the foot of the mountain.",
+     "steps": [
+      "The atmosphere is heated mainly from below — by the Earth's surface absorbing insolation.",
+      "Air higher up is further from this heat source and the air is thinner, holding less heat.",
+      "Temperature therefore drops with altitude (about 6.5 °C per 1 000 m on average)."
+     ],
+     "answer": "It is colder at the top because the atmosphere is heated from the surface upwards, so temperature falls with altitude."
+    }
+   },
+   {
+    "topic": "Geomorphology: Topography & Drainage Basins",
+    "capsRef": "Grade 10 – Geomorphology",
+    "summary": "Drainage basins, watersheds and the patterns rivers form.",
+    "keyConcepts": [
+     "Drainage basin: the area drained by a river and its tributaries",
+     "Watershed: the high land separating two drainage basins",
+     "Tributary (joins a river) and confluence (where they meet)",
+     "Drainage patterns: dendritic, trellis, radial and rectangular",
+     "River features: source, mouth, meanders, tributaries",
+     "How underlying rock and slope control the drainage pattern"
+    ],
+    "workedExample": {
+     "question": "A river system looks like the branches of a tree, with tributaries joining at acute angles. Name and explain this drainage pattern.",
+     "steps": [
+      "A tree-like branching pattern with acute-angle junctions is the most common pattern.",
+      "It is a dendritic drainage pattern.",
+      "It forms where the underlying rock is uniform (equal resistance), so rivers branch freely."
+     ],
+     "answer": "It is a dendritic pattern, formed on uniform rock of equal hardness."
+    }
+   },
+   {
+    "topic": "Population",
+    "capsRef": "Grade 10 – Population",
+    "summary": "Population structure, growth and movement, with South African examples.",
+    "keyConcepts": [
+     "Birth rate, death rate and natural increase rate",
+     "Population pyramids show age and sex structure",
+     "A wide-based pyramid = many young people (developing); narrow base = ageing population",
+     "Migration: push factors, pull factors, internal and international movement",
+     "Population density = number of people ÷ area",
+     "South Africa's youthful population and urbanisation trends"
+    ],
+    "workedExample": {
+     "question": "A country has a birth rate of 28 per 1 000 and a death rate of 9 per 1 000. Calculate the natural increase rate as a percentage.",
+     "steps": [
+      "Natural increase = birth rate − death rate = 28 − 9 = 19 per 1 000.",
+      "Convert to a percentage: 19 ÷ 1 000 × 100.",
+      "= 1.9%."
+     ],
+     "answer": "The natural increase rate is 1.9% per year."
+    }
+   },
+   {
+    "topic": "Water Resources",
+    "capsRef": "Grade 10 – Water Resources",
+    "summary": "The water cycle and the management of South Africa's scarce water.",
+    "keyConcepts": [
+     "The hydrological (water) cycle: evaporation, condensation, precipitation, runoff",
+     "Surface water (rivers, dams) vs groundwater (aquifers)",
+     "South Africa is a water-scarce country with uneven rainfall",
+     "Floods and droughts and their human impacts",
+     "Water management: dams, inter-basin transfers, recycling, saving water",
+     "Catchment management and protecting water quality"
+    ],
+    "workedExample": {
+     "question": "Describe what happens during the evaporation and condensation stages of the water cycle.",
+     "steps": [
+      "Evaporation: heat from the sun turns liquid water (oceans, dams) into invisible water vapour that rises.",
+      "As the vapour rises it cools.",
+      "Condensation: the cooled vapour changes back into tiny water droplets, forming clouds."
+     ],
+     "answer": "Evaporation turns water into vapour using solar heat; condensation cools that vapour back into cloud droplets."
+    }
+   },
+   {
+    "topic": "Map Work & GIS",
+    "capsRef": "Grade 10 – Mapwork",
+    "summary": "Measuring distance and area on maps and the basics of GIS.",
+    "keyConcepts": [
+     "Using a line scale and ratio scale to measure real distance",
+     "Calculating area = length × breadth (in real ground units)",
+     "GIS: capturing, storing and analysing spatial data in layers",
+     "Remote sensing: gathering data from satellites and aircraft",
+     "Vertical and oblique aerial photographs",
+     "Applications: town planning, disaster management, agriculture"
+    ],
+    "workedExample": {
+     "question": "On a 1:50 000 map a road measures 8 cm. How long is the road in reality?",
+     "steps": [
+      "1:50 000 means 1 cm = 50 000 cm on the ground.",
+      "8 cm × 50 000 = 400 000 cm.",
+      "400 000 cm ÷ 100 000 = 4 km."
+     ],
+     "answer": "The road is 4 km long."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "The Atmosphere: Mid-latitude & Tropical Cyclones",
+    "capsRef": "Grade 11 – The Atmosphere",
+    "summary": "Travelling weather systems and the dangerous storms they bring.",
+    "keyConcepts": [
+     "Mid-latitude cyclones: low-pressure systems with warm and cold fronts",
+     "They form along the polar front and move from west to east, affecting the Cape in winter",
+     "Tropical cyclones: intense low-pressure storms forming over warm tropical oceans (≥ 26.5 °C)",
+     "Structure of a tropical cyclone: the calm eye, the destructive eye wall, spiral rain bands",
+     "Subtropical anticyclones (high pressure) bring stable, dry weather over South Africa",
+     "Impacts: flooding, strong winds, storm surges (e.g. cyclones affecting Mozambique)"
+    ],
+    "workedExample": {
+     "question": "Describe the sequence of weather as the warm front, warm sector and cold front of a mid-latitude cyclone pass over a town.",
+     "steps": [
+      "Warm front approaches: cloud thickens and lowers, steady rain begins, temperature slowly rises.",
+      "Warm sector: skies clear a little, temperatures are mild, light rain or drizzle.",
+      "Cold front passes: heavy showers, gusty winds, a sharp temperature drop and clearing skies behind."
+     ],
+     "answer": "Steady rain and warming (warm front) → mild warm sector → heavy showers and a temperature drop (cold front)."
+    }
+   },
+   {
+    "topic": "Geomorphology: Slopes & Fluvial Processes",
+    "capsRef": "Grade 11 – Geomorphology",
+    "summary": "How slopes form and how rivers erode, transport and deposit material.",
+    "keyConcepts": [
+     "Slope elements: crest, free face, debris/scree slope, pediment",
+     "Mass movement: soil creep, slumping, rockfalls and landslides",
+     "Fluvial processes: erosion, transportation and deposition",
+     "Upper course: vertical erosion, steep V-shaped valleys, waterfalls",
+     "Lower course: lateral erosion, meanders, floodplains and deposition",
+     "A graded river profile and the concept of base level"
+    ],
+    "workedExample": {
+     "question": "Explain why erosion dominates in a river's upper course but deposition dominates in its lower course.",
+     "steps": [
+      "In the upper course the gradient is steep, so the river has high energy and erodes downwards (vertical erosion).",
+      "This carves steep V-shaped valleys and waterfalls.",
+      "In the lower course the gradient is gentle and velocity drops, so the river drops its load — deposition forms floodplains and deltas."
+     ],
+     "answer": "Steep gradient = high energy = erosion upstream; gentle gradient = low energy = deposition downstream."
+    }
+   },
+   {
+    "topic": "Development Geography",
+    "capsRef": "Grade 11 – Development Geography",
+    "summary": "Why development is uneven and how trade, aid and globalisation shape it.",
+    "keyConcepts": [
+     "Concepts of development: economic, social and sustainable development",
+     "Factors affecting development: physical, historical, economic and political",
+     "Globalisation links economies through trade, technology and movement",
+     "Trade imbalances and the role of multinational companies",
+     "Development aid: emergency, bilateral, multilateral and its limits",
+     "Frameworks such as the UN Sustainable Development Goals (SDGs)"
+    ],
+    "workedExample": {
+     "question": "Give two reasons why a former colony may still be less developed today.",
+     "steps": [
+      "Colonial economies were built to export raw materials, leaving little local industry behind.",
+      "Borders and institutions imposed during colonialism often created instability and weak governance.",
+      "Both factors limit income, investment and development long after independence."
+     ],
+     "answer": "Dependence on raw-material exports (little industry) and weak/unstable institutions inherited from colonial rule."
+    }
+   },
+   {
+    "topic": "Resources, Sustainability & Map Work",
+    "capsRef": "Grade 11 – Resources and Mapwork",
+    "summary": "Managing South Africa's energy resources and applying map and GIS skills.",
+    "keyConcepts": [
+     "South Africa's heavy reliance on coal for electricity and its environmental cost",
+     "Renewable alternatives: solar (Northern Cape), wind (Eastern/Western Cape), hydro",
+     "Sustainable resource management and the move to a low-carbon economy",
+     "Map work: gradient, cross-sections, vertical exaggeration",
+     "GIS buffering and overlay analysis for planning",
+     "Using GIS for environmental management and service delivery"
+    ],
+    "workedExample": {
+     "question": "State one advantage and one disadvantage of South Africa generating electricity from coal.",
+     "steps": [
+      "Advantage: South Africa has large, cheap coal reserves, so electricity can be produced at relatively low cost.",
+      "Disadvantage: burning coal releases CO₂ and other pollutants, contributing to climate change and poor air quality.",
+      "This trade-off drives the shift towards renewables."
+     ],
+     "answer": "Advantage: abundant, cheap coal; Disadvantage: high CO₂/pollution and climate impact."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Climate & Weather: Synoptic Maps & SA Weather",
+    "capsRef": "Grade 12 – Climate and Weather",
+    "summary": "Interpreting synoptic weather maps and South Africa's distinctive weather.",
+    "keyConcepts": [
+     "Synoptic maps show isobars, pressure cells, fronts and station models",
+     "Isobars join points of equal pressure; close isobars = strong wind",
+     "The South Atlantic and South Indian high-pressure cells steer SA's weather",
+     "Berg winds: hot, dry, descending winds ahead of an approaching cold front",
+     "Line thunderstorms (squall lines) over the interior in summer",
+     "Urban heat islands and valley climates (temperature inversions, frost pockets)"
+    ],
+    "workedExample": {
+     "question": "A synoptic map shows a strong high-pressure cell over the interior in winter, with a coastal low on the east coast. Explain why berg winds occur.",
+     "steps": [
+      "Air moves from the high-pressure cell on the plateau towards the coastal low.",
+      "As this air descends from the high interior to the coast it is compressed and warms rapidly.",
+      "It also loses moisture descending, arriving hot and very dry — a berg wind."
+     ],
+     "answer": "Air descending from the interior high to a coastal low is compressed and warmed, producing hot, dry berg winds."
+    }
+   },
+   {
+    "topic": "Geomorphology: Drainage Systems & Fluvial Landforms",
+    "capsRef": "Grade 12 – Geomorphology",
+    "summary": "South African drainage systems, river capture and catchment management.",
+    "keyConcepts": [
+     "Drainage density and drainage patterns across South Africa",
+     "River rejuvenation and knick points",
+     "River capture (river piracy): how one river diverts another's flow",
+     "Fluvial landforms: waterfalls, meanders, oxbow lakes, floodplains, deltas",
+     "Catchment and river management; the importance of healthy catchments",
+     "Human impact: dams, water transfer schemes and pollution"
+    ],
+    "workedExample": {
+     "question": "Explain how river capture (river piracy) takes place.",
+     "steps": [
+      "A more powerful river with a steeper gradient erodes headward (backwards) faster than its neighbour.",
+      "It eventually cuts into the valley of a weaker river.",
+      "The weaker river's water is diverted into the capturing river at the point of capture (the elbow of capture), leaving a dry \"wind gap\"."
+     ],
+     "answer": "A stronger, headward-eroding river cuts into and diverts the flow of a weaker river, capturing its water."
+    }
+   },
+   {
+    "topic": "Rural & Urban Settlement",
+    "capsRef": "Grade 12 – Settlement Geography",
+    "summary": "Rural settlement issues and the structure and problems of urban settlements.",
+    "keyConcepts": [
+     "Rural settlement issues: depopulation, ageing population, limited services",
+     "Urban land-use zones: CBD, residential, industrial, transition zone",
+     "Urban hierarchy and the basics of central place theory (range and threshold)",
+     "Urban profiles and the rural–urban fringe",
+     "Urban challenges: informal settlements, congestion, urban sprawl, service backlogs",
+     "Urban renewal and densification strategies in South African cities"
+    ],
+    "workedExample": {
+     "question": "Identify the urban zone with the highest land values and tallest buildings, and explain why.",
+     "steps": [
+      "The Central Business District (CBD) is the most accessible, central point of the city.",
+      "High demand for this limited, accessible land pushes land values up.",
+      "To use expensive land efficiently, buildings are built upwards (high-rise), giving the tallest skyline."
+     ],
+     "answer": "The CBD — its central accessibility creates the highest land values, so buildings rise vertically."
+    }
+   },
+   {
+    "topic": "Economic Geography of South Africa",
+    "capsRef": "Grade 12 – Economic Geography of South Africa",
+    "summary": "South Africa's economic sectors, key activities and development initiatives.",
+    "keyConcepts": [
+     "Primary (mining, agriculture), secondary (manufacturing) and tertiary (services) sectors",
+     "Mining: gold, platinum and coal, and their role in the economy",
+     "Agriculture: commercial vs subsistence farming and food security",
+     "Major industrial regions, e.g. Gauteng (the economic core)",
+     "The informal sector and its role in employment",
+     "Development initiatives: Industrial Development Zones (IDZs) and Spatial Development Initiatives (SDIs)"
+    ],
+    "workedExample": {
+     "question": "Classify these activities into economic sectors: (a) a platinum mine, (b) a car-assembly plant, (c) a bank.",
+     "steps": [
+      "A platinum mine extracts raw materials from nature — primary sector.",
+      "A car-assembly plant manufactures goods from raw materials — secondary sector.",
+      "A bank provides a service rather than a product — tertiary sector."
+     ],
+     "answer": "(a) primary, (b) secondary, (c) tertiary."
+    }
+   },
+   {
+    "topic": "Map Work (1:50 000) & GIS",
+    "capsRef": "Grade 12 – Mapwork and GIS",
+    "summary": "Advanced topographic map calculations and GIS analysis.",
+    "keyConcepts": [
+     "Calculating distance, area, gradient and average speed from a 1:50 000 map",
+     "Vertical exaggeration of a cross-section = vertical scale ÷ horizontal scale",
+     "Magnetic declination and calculating magnetic bearing",
+     "Interpreting contour patterns to identify landforms",
+     "GIS data types: raster vs vector; buffering and overlay",
+     "Linking topographic maps with orthophoto maps"
+    ],
+    "workedExample": {
+     "question": "A cross-section uses a vertical scale of 1 cm to 20 m and a horizontal scale of 1:50 000. Calculate the vertical exaggeration.",
+     "steps": [
+      "Express both scales as ratios. Vertical: 1 cm = 20 m = 2 000 cm, so 1:2 000. Horizontal: 1:50 000.",
+      "Vertical exaggeration = horizontal scale number ÷ vertical scale number = 50 000 ÷ 2 000.",
+      "= 25."
+     ],
+     "answer": "The vertical exaggeration is 25 times (25×)."
+    }
+   }
+  ]
+ },
+ "Accounting": {
+  "8": [
+   {
+    "topic": "Introduction to Accounting Concepts",
+    "capsRef": "Grade 8 – EMS Financial Literacy: Accounting Concepts",
+    "summary": "The basic language of accounting: assets, liabilities, owner's equity, income and expenses.",
+    "keyConcepts": [
+     "Assets: things a business owns (e.g. cash, equipment, vehicles)",
+     "Liabilities: what a business owes to others (e.g. loans, creditors)",
+     "Owner's equity: the owner's claim on the business (Assets − Liabilities)",
+     "Income: money earned from selling goods or services",
+     "Expenses: money spent to run the business (rent, wages, stationery)",
+     "Difference between a service business and a trading business"
+    ],
+    "workedExample": {
+     "question": "Thabo's business has assets of R45 000 and liabilities of R12 000. Calculate his owner's equity.",
+     "steps": [
+      "1. Owner's equity = Assets − Liabilities.",
+      "2. Owner's equity = R45 000 − R12 000.",
+      "3. Owner's equity = R33 000."
+     ],
+     "answer": "Owner's equity = R33 000."
+    }
+   },
+   {
+    "topic": "Source Documents",
+    "capsRef": "Grade 8 – EMS Financial Literacy: Accounting Cycle",
+    "summary": "The original documents that prove a business transaction took place and start the accounting cycle.",
+    "keyConcepts": [
+     "Source documents are proof that a transaction happened",
+     "Receipt: proof that cash was received",
+     "Cash invoice: proof of a cash sale or purchase",
+     "Cheque counterfoil / EFT proof: proof of payment made",
+     "Deposit slip: proof that money was deposited into a bank account",
+     "Petty cash voucher: proof of small cash payments"
+    ],
+    "workedExample": {
+     "question": "Which source document would a business use as proof that it received R500 cash from a customer?",
+     "steps": [
+      "1. Identify what happened: cash was received from a customer.",
+      "2. A receipt is issued whenever cash is received.",
+      "3. The duplicate receipt is kept by the business as the source document."
+     ],
+     "answer": "A (duplicate) receipt."
+    }
+   },
+   {
+    "topic": "Cash Receipts Journal (Service Business)",
+    "capsRef": "Grade 8 – EMS Financial Literacy: Accounting Cycle of a Service Business",
+    "summary": "Recording all cash received by a service business in the Cash Receipts Journal (CRJ).",
+    "keyConcepts": [
+     "The CRJ records every cash amount received by the business",
+     "Columns typically include: Doc no., Day, Details, Fees income, Sundry accounts, Bank",
+     "Capital contributed by the owner is recorded in the CRJ",
+     "Totals of the CRJ are posted to the General Ledger at month end",
+     "Only cash/bank receipts are recorded here — credit transactions are not"
+    ],
+    "workedExample": {
+     "question": "On 3 March, Lindiwe deposited R2 000 capital into the business bank account. Show how this is recorded in the CRJ.",
+     "steps": [
+      "1. Identify the source document: deposit slip.",
+      "2. Identify the account: Capital (an owner's equity account).",
+      "3. Record in the Sundry accounts column: \"Capital\" with amount R2 000.",
+      "4. Record R2 000 in the Bank column (money received increases bank)."
+     ],
+     "answer": "CRJ entry: Bank R2 000; Sundry account = Capital R2 000."
+    }
+   },
+   {
+    "topic": "Cash Payments Journal (Service Business)",
+    "capsRef": "Grade 8 – EMS Financial Literacy: Accounting Cycle of a Service Business",
+    "summary": "Recording all cash paid out by a service business in the Cash Payments Journal (CPJ).",
+    "keyConcepts": [
+     "The CPJ records every cash amount paid out by the business",
+     "Columns typically include: Doc no., Day, Details, Wages, Stationery, Sundry accounts, Bank",
+     "Drawings (owner taking cash for personal use) is recorded in the CPJ",
+     "Totals of the CPJ are posted to the General Ledger at month end",
+     "Every payment must have a source document (cheque counterfoil, EFT proof)"
+    ],
+    "workedExample": {
+     "question": "On 10 March, the business paid R800 rent by EFT. Show how this is recorded in the CPJ.",
+     "steps": [
+      "1. Identify the source document: EFT/bank statement proof of payment.",
+      "2. Identify the account: Rent expense.",
+      "3. Record R800 in the Rent expense column (or Sundry accounts if no dedicated column).",
+      "4. Record R800 in the Bank column (money paid out decreases bank)."
+     ],
+     "answer": "CPJ entry: Bank R800; Rent expense R800."
+    }
+   },
+   {
+    "topic": "Income, Expenses and Simple Profit/Loss",
+    "capsRef": "Grade 8 – EMS Financial Literacy: Accounting Concepts",
+    "summary": "Distinguishing income from expenses and calculating whether a business made a profit or a loss.",
+    "keyConcepts": [
+     "Income increases owner's equity (e.g. fees earned, sales)",
+     "Expenses decrease owner's equity (e.g. rent, wages, stationery)",
+     "Profit = Total income − Total expenses (when income is greater)",
+     "Loss = Total expenses − Total income (when expenses are greater)",
+     "Profit increases the value of the business; a loss decreases it"
+    ],
+    "workedExample": {
+     "question": "A small business earned R8 500 in fees income for the month and paid R6 200 in total expenses. Did it make a profit or a loss, and by how much?",
+     "steps": [
+      "1. Compare income to expenses: R8 500 (income) vs R6 200 (expenses).",
+      "2. Since income is greater than expenses, the business made a profit.",
+      "3. Profit = R8 500 − R6 200.",
+      "4. Profit = R2 300."
+     ],
+     "answer": "The business made a profit of R2 300."
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Accounting Concepts for a Trading Business",
+    "capsRef": "Grade 9 – EMS Financial Literacy: Accounting Concepts",
+    "summary": "Extending Grade 8 concepts to a trading business that buys and sells stock.",
+    "keyConcepts": [
+     "Trading business: buys goods and resells them at a profit (vs a service business)",
+     "Trading stock: goods bought specifically for resale",
+     "Gross profit = Sales − Cost of sales",
+     "Mark-up: the percentage added to cost price to determine selling price",
+     "Debtors (people who owe the business money) and creditors (people the business owes)"
+    ],
+    "workedExample": {
+     "question": "A shop buys a jacket for R400 (cost price) and sells it for R600. Calculate the gross profit and the mark-up percentage on cost.",
+     "steps": [
+      "1. Gross profit = Selling price − Cost price.",
+      "2. Gross profit = R600 − R400 = R200.",
+      "3. Mark-up % = (Gross profit ÷ Cost price) × 100.",
+      "4. Mark-up % = (R200 ÷ R400) × 100 = 50%."
+     ],
+     "answer": "Gross profit = R200; mark-up = 50% on cost."
+    }
+   },
+   {
+    "topic": "Cash Receipts and Cash Payments Journals of a Trading Business",
+    "capsRef": "Grade 9 – EMS Financial Literacy: Accounting Cycle of a Trading Business",
+    "summary": "Recording cash sales, cash purchases of stock, and other receipts/payments for a trading business.",
+    "keyConcepts": [
+     "CRJ now includes a Sales column and a Cost of sales column for cash sales",
+     "CPJ now includes a Trading stock/Purchases column for cash purchases of stock",
+     "Every cash sale reduces trading stock at cost price (perpetual-style thinking introduced)",
+     "Sundry account columns still used for items without a dedicated column",
+     "Both journals are totalled and posted to the General Ledger monthly"
+    ],
+    "workedExample": {
+     "question": "A shop sold stock for R1 200 cash. The stock had cost R750. Show the CRJ entries.",
+     "steps": [
+      "1. Record the selling price in the Sales column: R1 200.",
+      "2. Record the cost price in the Cost of sales column: R750.",
+      "3. Record R1 200 in the Bank column (full selling price received in cash).",
+      "4. Note: trading stock account decreases by R750 (the cost of the goods sold)."
+     ],
+     "answer": "Sales R1 200; Cost of sales R750; Bank R1 200."
+    }
+   },
+   {
+    "topic": "Posting to the General Ledger",
+    "capsRef": "Grade 9 – EMS Financial Literacy: Accounting Cycle",
+    "summary": "Transferring journal totals and entries into individual General Ledger accounts.",
+    "keyConcepts": [
+     "The General Ledger groups transactions by account (e.g. Bank, Capital, Sales)",
+     "Each ledger account has a debit (left) side and a credit (right) side",
+     "CRJ totals are posted as debits to Bank and credits to the relevant income/sundry accounts",
+     "CPJ totals are posted as credits to Bank and debits to the relevant expense/sundry accounts",
+     "Posting reference (folio) links the ledger entry back to its journal"
+    ],
+    "workedExample": {
+     "question": "The CRJ for March shows a Bank column total of R5 000 and a Sales column total of R3 000. How is the Sales total posted to the General Ledger?",
+     "steps": [
+      "1. Identify which side of the Sales account increases with income: the credit side.",
+      "2. Post R3 000 to the credit side of the Sales account in the General Ledger.",
+      "3. The corresponding debit of R3 000 (part of the Bank total) goes to the debit side of the Bank account."
+     ],
+     "answer": "R3 000 is posted to the credit side of the Sales account."
+    }
+   },
+   {
+    "topic": "The Trial Balance",
+    "capsRef": "Grade 9 – EMS Financial Literacy: Accounting Cycle",
+    "summary": "Drawing up a trial balance to check that the books balance before preparing statements.",
+    "keyConcepts": [
+     "A trial balance lists every General Ledger account and its balance",
+     "Debit balances and credit balances are listed in separate columns",
+     "Total debits must equal total credits — this checks for recording errors",
+     "A trial balance is not a financial statement, only an internal check",
+     "Asset and expense accounts normally have debit balances; liability, equity and income accounts normally have credit balances"
+    ],
+    "workedExample": {
+     "question": "A trial balance shows: Bank R6 000 (debit), Capital R8 000 (credit), Equipment R4 000 (debit), Creditors R2 000 (credit). Does it balance?",
+     "steps": [
+      "1. Add the debit column: R6 000 + R4 000 = R10 000.",
+      "2. Add the credit column: R8 000 + R2 000 = R10 000.",
+      "3. Compare the two totals: R10 000 = R10 000."
+     ],
+     "answer": "Yes, the trial balance balances — both columns total R10 000."
+    }
+   },
+   {
+    "topic": "Simple Cash Budget",
+    "capsRef": "Grade 9 – EMS Financial Literacy: Budgeting",
+    "summary": "Planning future cash receipts and payments to manage a business's cash flow.",
+    "keyConcepts": [
+     "A cash budget estimates future cash receipts and payments for a period",
+     "Helps a business plan whether it will have enough cash to pay its expenses",
+     "Expected cash inflows: cash sales, debtors paying, capital contributions",
+     "Expected cash outflows: stock purchases, wages, rent, loan repayments",
+     "Closing cash balance = Opening balance + Total receipts − Total payments"
+    ],
+    "workedExample": {
+     "question": "A business starts the month with R1 500 cash. It expects R4 000 in receipts and R3 200 in payments. Calculate the expected closing cash balance.",
+     "steps": [
+      "1. Closing balance = Opening balance + Receipts − Payments.",
+      "2. Closing balance = R1 500 + R4 000 − R3 200.",
+      "3. Closing balance = R5 500 − R3 200.",
+      "4. Closing balance = R2 300."
+     ],
+     "answer": "Expected closing cash balance = R2 300."
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "The Accounting Equation",
+    "capsRef": "Grade 10 – FET Accounting: Basic Concepts of Accounting",
+    "summary": "The foundation of double-entry accounting: Assets = Owner's Equity + Liabilities.",
+    "keyConcepts": [
+     "Accounting equation: Assets = Owner's Equity + Liabilities (A = OE + L)",
+     "Every transaction affects at least two accounts, keeping the equation balanced",
+     "Income increases owner's equity; expenses and drawings decrease it",
+     "Double-entry principle: every debit has an equal and opposite credit",
+     "GAAP principles introduced: business entity rule, historical cost, matching concept, prudence"
+    ],
+    "workedExample": {
+     "question": "The owner deposits R20 000 capital and the business buys equipment for R5 000 cash. Show the effect on the accounting equation.",
+     "steps": [
+      "1. Capital deposited: Bank +R20 000; Capital (OE) +R20 000. Equation: A20 000 = OE20 000 + L0.",
+      "2. Equipment bought for cash: Equipment +R5 000; Bank −R5 000 (asset swap, no change to total assets).",
+      "3. New totals: Bank R15 000 + Equipment R5 000 = Assets R20 000.",
+      "4. Check: Assets R20 000 = Owner's Equity R20 000 + Liabilities R0."
+     ],
+     "answer": "Assets R20 000 = Owner's Equity R20 000 + Liabilities R0 — the equation remains balanced."
+    }
+   },
+   {
+    "topic": "GAAP Principles",
+    "capsRef": "Grade 10 – FET Accounting: GAAP",
+    "summary": "Generally Accepted Accounting Practice principles that guide how transactions are recorded and reported.",
+    "keyConcepts": [
+     "Business entity rule: the business is a separate entity from its owner",
+     "Historical cost: assets are recorded at their original purchase price",
+     "Matching concept: expenses are matched to the income they help generate in the same period",
+     "Prudence: do not overstate income/assets or understate expenses/liabilities",
+     "Going concern: assumes the business will continue operating in the foreseeable future",
+     "Materiality: only information significant enough to affect decisions needs separate disclosure"
+    ],
+    "workedExample": {
+     "question": "The owner of a business pays his personal cellphone contract from the business bank account. Which GAAP principle is being violated, and why?",
+     "steps": [
+      "1. Identify the transaction: a personal expense paid from business funds.",
+      "2. The business entity rule states the business and owner are separate accounting entities.",
+      "3. By paying a personal expense from the business, the owner is mixing personal and business finances.",
+      "4. Correct treatment: record the payment as Drawings, not as a business expense."
+     ],
+     "answer": "The business entity rule is violated; the correct treatment is to record the payment as Drawings, reducing owner's equity."
+    }
+   },
+   {
+    "topic": "General Ledger and Trial Balance of a Sole Trader",
+    "capsRef": "Grade 10 – FET Accounting: Accounting Cycle of a Sole Trader",
+    "summary": "Recording transactions through subsidiary journals, posting to the General Ledger, and balancing accounts in a trial balance.",
+    "keyConcepts": [
+     "Subsidiary journals: CRJ, CPJ, Debtors Journal, Creditors Journal, General Journal",
+     "Posting: transferring journal entries to the correct side of each ledger account",
+     "Balancing an account: finding the difference between debit and credit sides",
+     "A pre-adjustment trial balance is drawn up before year-end adjustments",
+     "Trial balance proves arithmetic accuracy, not the absence of errors in classification"
+    ],
+    "workedExample": {
+     "question": "The Bank account in the General Ledger has total debits of R45 000 and total credits of R32 000. What is the closing balance, and on which side?",
+     "steps": [
+      "1. Compare the two sides: debits R45 000 vs credits R32 000.",
+      "2. Since debits exceed credits, the account has a debit balance.",
+      "3. Balance = R45 000 − R32 000 = R13 000.",
+      "4. A debit balance on the Bank account means a positive bank balance (asset)."
+     ],
+     "answer": "Closing balance = R13 000 debit (a positive bank balance)."
+    }
+   },
+   {
+    "topic": "Year-End Adjustments",
+    "capsRef": "Grade 10 – FET Accounting: Year-End Adjustments",
+    "summary": "Adjusting the trial balance at year-end so that income and expenses are matched correctly to the financial period.",
+    "keyConcepts": [
+     "Trading stock deficit: physical stock count is less than the stock account balance",
+     "Consumable stores on hand: unused stationery/packaging at year-end, treated as an asset",
+     "Depreciation: allocating the cost of an asset over its useful life (straight-line or diminishing balance)",
+     "Accrued expenses: expenses incurred but not yet paid (e.g. wages owing)",
+     "Income received in advance: income received but not yet earned",
+     "Prepaid expenses: expenses paid in advance for a future period"
+    ],
+    "workedExample": {
+     "question": "Equipment cost R40 000 and is depreciated at 10% p.a. on the straight-line method. Calculate the depreciation for the year.",
+     "steps": [
+      "1. Straight-line depreciation = Cost price × Rate × Time.",
+      "2. Depreciation = R40 000 × 10% × 1 (full year).",
+      "3. Depreciation = R40 000 × 0.10.",
+      "4. Depreciation = R4 000."
+     ],
+     "answer": "Depreciation for the year = R4 000."
+    }
+   },
+   {
+    "topic": "Financial Statements of a Sole Trader",
+    "capsRef": "Grade 10 – FET Accounting: Financial Statements",
+    "summary": "Preparing the Income Statement and Balance Sheet of a sole trader after adjustments.",
+    "keyConcepts": [
+     "Income Statement shows performance: Sales, Cost of sales, Gross profit, Operating expenses, Net profit",
+     "Net profit = Gross profit + Other income − Operating expenses",
+     "Balance Sheet shows financial position at a point in time: Assets, Equity and Liabilities",
+     "Net profit for the year increases owner's equity; drawings decrease it",
+     "Final accounts are only prepared after all year-end adjustments are recorded"
+    ],
+    "workedExample": {
+     "question": "A sole trader had a gross profit of R60 000 and operating expenses of R38 000 for the year. Calculate the net profit.",
+     "steps": [
+      "1. Net profit = Gross profit − Operating expenses (assuming no other income).",
+      "2. Net profit = R60 000 − R38 000.",
+      "3. Net profit = R22 000."
+     ],
+     "answer": "Net profit for the year = R22 000."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Partnerships: Financial Statements",
+    "capsRef": "Grade 11 – FET Accounting: Partnerships",
+    "summary": "Preparing the financial statements of a partnership, where two or more partners share ownership.",
+    "keyConcepts": [
+     "A partnership has two or more owners (partners) sharing profits, losses and capital",
+     "Each partner has separate Capital, Current and Drawings accounts",
+     "Partnership agreement governs profit-sharing ratio, salaries and interest on capital",
+     "Income Statement of a partnership is similar to a sole trader, ending in net profit",
+     "Net profit is then distributed to partners via the Appropriation Account"
+    ],
+    "workedExample": {
+     "question": "A partnership has a net profit of R90 000. Partners A and B share profits equally. Calculate each partner's share.",
+     "steps": [
+      "1. Equal sharing means the ratio is 1:1.",
+      "2. Each partner's share = Net profit ÷ Number of partners.",
+      "3. Each share = R90 000 ÷ 2.",
+      "4. Each share = R45 000."
+     ],
+     "answer": "Partner A receives R45 000 and Partner B receives R45 000."
+    }
+   },
+   {
+    "topic": "Partnerships: The Appropriation Account",
+    "capsRef": "Grade 11 – FET Accounting: Partnerships",
+    "summary": "Distributing partnership net profit through salaries, interest on capital, and the final profit-sharing ratio.",
+    "keyConcepts": [
+     "The Appropriation Account starts with net profit transferred from the Income Statement",
+     "Partners' salaries are an appropriation of profit, not a business expense",
+     "Interest on capital rewards partners for the capital they have invested",
+     "Interest on a partner's drawings reduces that partner's share of profit",
+     "The remaining (residual) profit is split according to the agreed ratio"
+    ],
+    "workedExample": {
+     "question": "Net profit is R120 000. Partner X gets a salary of R30 000; the remainder is shared equally between X and Y. Calculate Y's total share.",
+     "steps": [
+      "1. Deduct X's salary first: R120 000 − R30 000 = R90 000 remaining.",
+      "2. Remaining profit is shared equally (1:1): R90 000 ÷ 2 = R45 000 each.",
+      "3. Y receives only the residual share (no salary): R45 000.",
+      "4. X receives salary R30 000 + residual share R45 000 = R75 000."
+     ],
+     "answer": "Y's total share = R45 000; X's total share = R75 000."
+    }
+   },
+   {
+    "topic": "Clubs and Non-Profit Organisations",
+    "capsRef": "Grade 11 – FET Accounting: Clubs (NPOs)",
+    "summary": "Accounting for non-profit organisations such as sports clubs, using a Receipts and Payments Statement and Income Statement.",
+    "keyConcepts": [
+     "Clubs are not profit-driven; they aim to serve members, not generate profit for owners",
+     "Members pay a subscription fee instead of the club earning \"sales\"",
+     "Receipts and Payments Statement summarises all cash movements for the period",
+     "Income Statement for a club shows a surplus (instead of net profit) or a deficit (instead of net loss)",
+     "Accumulated Fund replaces Capital as the equity account for a club"
+    ],
+    "workedExample": {
+     "question": "A club had total income of R55 000 and total expenses of R61 000 for the year. Was there a surplus or a deficit, and how much?",
+     "steps": [
+      "1. Compare income to expenses: R55 000 (income) vs R61 000 (expenses).",
+      "2. Since expenses exceed income, the club has a deficit, not a surplus.",
+      "3. Deficit = Expenses − Income = R61 000 − R55 000.",
+      "4. Deficit = R6 000."
+     ],
+     "answer": "The club recorded a deficit of R6 000."
+    }
+   },
+   {
+    "topic": "Cost Accounting (Manufacturing)",
+    "capsRef": "Grade 11 – FET Accounting: Cost Accounting",
+    "summary": "Calculating the cost of producing goods in a manufacturing business using direct and indirect costs.",
+    "keyConcepts": [
+     "Direct material cost: raw materials directly used to manufacture a product",
+     "Direct labour cost: wages of workers directly involved in production",
+     "Factory overheads: indirect manufacturing costs (e.g. factory rent, factory electricity, depreciation on factory machinery)",
+     "Total cost of production = Direct material + Direct labour + Factory overheads",
+     "Unit cost = Total cost of production ÷ Number of units produced"
+    ],
+    "workedExample": {
+     "question": "A factory's direct materials cost R80 000, direct labour R50 000, and factory overheads R30 000 to produce 4 000 units. Calculate the unit cost.",
+     "steps": [
+      "1. Total cost of production = Direct material + Direct labour + Factory overheads.",
+      "2. Total cost = R80 000 + R50 000 + R30 000 = R160 000.",
+      "3. Unit cost = Total cost ÷ Number of units.",
+      "4. Unit cost = R160 000 ÷ 4 000 = R40 per unit."
+     ],
+     "answer": "Unit cost of production = R40 per unit."
+    }
+   },
+   {
+    "topic": "Inventory Systems: Perpetual and Periodic",
+    "capsRef": "Grade 11 – FET Accounting: Inventory Systems",
+    "summary": "Comparing the perpetual and periodic inventory systems for recording trading stock.",
+    "keyConcepts": [
+     "Perpetual inventory system: the Trading Stock account is updated after every purchase and every sale",
+     "Periodic inventory system: stock is only counted and valued at the end of the period; a Purchases account is used during the year",
+     "Cost of sales under the perpetual system is recorded with every sale transaction",
+     "Cost of sales under the periodic system is calculated at year-end: Opening stock + Purchases − Closing stock",
+     "Most CAPS exam questions for Grade 11 use the perpetual system"
+    ],
+    "workedExample": {
+     "question": "Using the periodic system: Opening stock R20 000, Purchases R150 000, Closing stock (counted) R25 000. Calculate the cost of sales.",
+     "steps": [
+      "1. Cost of sales = Opening stock + Purchases − Closing stock.",
+      "2. Cost of sales = R20 000 + R150 000 − R25 000.",
+      "3. Cost of sales = R170 000 − R25 000.",
+      "4. Cost of sales = R145 000."
+     ],
+     "answer": "Cost of sales = R145 000."
+    }
+   },
+   {
+    "topic": "Value-Added Tax (VAT)",
+    "capsRef": "Grade 11 – FET Accounting: VAT",
+    "summary": "Recording and calculating Value-Added Tax (VAT) on sales and purchases at the South African rate of 15%.",
+    "keyConcepts": [
+     "VAT is currently levied at 15% in South Africa, charged by SARS-registered vendors",
+     "Output VAT: VAT charged by the business on its sales (a liability owed to SARS)",
+     "Input VAT: VAT paid by the business on its purchases (a deduction from VAT owed)",
+     "VAT payable to SARS = Output VAT − Input VAT (if output is greater)",
+     "VAT refundable from SARS = Input VAT − Output VAT (if input is greater)",
+     "Selling price including VAT = Selling price excluding VAT × 1.15"
+    ],
+    "workedExample": {
+     "question": "A business sells goods for R2 300 including VAT. Calculate the VAT amount and the selling price excluding VAT (VAT at 15%).",
+     "steps": [
+      "1. Price including VAT represents 115% of the price excluding VAT (100% + 15%).",
+      "2. Price excluding VAT = R2 300 ÷ 1.15 = R2 000.",
+      "3. VAT amount = Price including VAT − Price excluding VAT.",
+      "4. VAT amount = R2 300 − R2 000 = R300."
+     ],
+     "answer": "Price excluding VAT = R2 000; VAT amount = R300."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Companies: Financial Statements",
+    "capsRef": "Grade 12 – FET Accounting: Companies",
+    "summary": "Preparing the Income Statement and Balance Sheet of a public or private company under the Companies Act.",
+    "keyConcepts": [
+     "A company is a separate legal entity from its shareholders (limited liability)",
+     "Share capital replaces Capital as the main equity account",
+     "Retained income accumulates undistributed profit over the years",
+     "Dividends are a distribution of profit to shareholders, not a business expense",
+     "Companies Act, 71 of 2008 governs the formation and reporting of companies in South Africa",
+     "Directors are responsible for preparing financial statements that fairly present the company's position"
+    ],
+    "workedExample": {
+     "question": "A company had a net profit after tax of R500 000 and declared dividends of R180 000 for the year. Calculate the amount transferred to Retained Income.",
+     "steps": [
+      "1. Amount to Retained Income = Net profit after tax − Dividends declared.",
+      "2. Amount = R500 000 − R180 000.",
+      "3. Amount = R320 000."
+     ],
+     "answer": "R320 000 is added to Retained Income for the year."
+    }
+   },
+   {
+    "topic": "Companies: Ledger Accounts for Share Capital and Dividends",
+    "capsRef": "Grade 12 – FET Accounting: Companies",
+    "summary": "Recording the issue of shares and the declaration and payment of dividends in the company's ledger.",
+    "keyConcepts": [
+     "Ordinary Share Capital account increases when new shares are issued",
+     "Number of shares × issue price = total share capital raised",
+     "Dividends are declared per share and recorded as a debit to Retained Income (via the Dividends account)",
+     "Interim dividends are paid during the year; final dividends are declared at year-end",
+     "Shareholders for Dividends account shows dividends declared but not yet paid (a current liability)"
+    ],
+    "workedExample": {
+     "question": "A company issued 50 000 ordinary shares at R4 each during the year. Calculate the value of share capital raised.",
+     "steps": [
+      "1. Share capital raised = Number of shares issued × Issue price per share.",
+      "2. Share capital raised = 50 000 × R4.",
+      "3. Share capital raised = R200 000."
+     ],
+     "answer": "Share capital raised = R200 000."
+    }
+   },
+   {
+    "topic": "Cash Flow Statement",
+    "capsRef": "Grade 12 – FET Accounting: Cash Flow Statement",
+    "summary": "Reporting how cash moved in and out of a company through operating, investing and financing activities.",
+    "keyConcepts": [
+     "Cash flow from operating activities: cash generated from normal trading operations",
+     "Cash flow from investing activities: buying/selling of fixed assets and investments",
+     "Cash flow from financing activities: share issues, loans raised/repaid, dividends paid",
+     "Net profit must be adjusted for non-cash items (e.g. depreciation is added back)",
+     "Net change in cash = Operating + Investing + Financing cash flows",
+     "The Cash Flow Statement explains the change in the Bank/Cash balance between two Balance Sheets"
+    ],
+    "workedExample": {
+     "question": "A company's net profit before tax was R300 000. Depreciation of R40 000 was charged during the year. Calculate the cash generated before working capital changes.",
+     "steps": [
+      "1. Start with net profit before tax: R300 000.",
+      "2. Add back depreciation, as it is a non-cash expense: R300 000 + R40 000.",
+      "3. Cash generated before working capital changes = R340 000."
+     ],
+     "answer": "Cash generated before working capital changes = R340 000."
+    }
+   },
+   {
+    "topic": "Analysis and Interpretation: Financial Ratios",
+    "capsRef": "Grade 12 – FET Accounting: Analysis & Interpretation of Financial Statements",
+    "summary": "Using ratios to analyse a company's liquidity, solvency, profitability and gearing.",
+    "keyConcepts": [
+     "Current ratio = Current assets : Current liabilities (liquidity measure; ideal is around 2:1)",
+     "Acid-test ratio = (Current assets − Inventory) : Current liabilities (stricter liquidity test)",
+     "Gross profit margin = (Gross profit ÷ Sales) × 100 (profitability on trading)",
+     "Net profit margin = (Net profit ÷ Sales) × 100 (overall profitability)",
+     "Return on equity / return on average shareholders' equity measures returns to shareholders",
+     "Debt-equity ratio measures gearing: how much the company relies on borrowed funds vs equity"
+    ],
+    "workedExample": {
+     "question": "A company has current assets of R240 000 and current liabilities of R120 000. Calculate the current ratio and comment on liquidity.",
+     "steps": [
+      "1. Current ratio = Current assets ÷ Current liabilities.",
+      "2. Current ratio = R240 000 ÷ R120 000.",
+      "3. Current ratio = 2 : 1.",
+      "4. Comment: a 2:1 ratio is considered a healthy liquidity position, meaning the company has R2 of current assets for every R1 of current liabilities."
+     ],
+     "answer": "Current ratio = 2:1 — a healthy liquidity position."
+    }
+   },
+   {
+    "topic": "Corporate Governance",
+    "capsRef": "Grade 12 – FET Accounting: Corporate Governance",
+    "summary": "The principles of ethical, accountable and transparent management of companies, guided by the King Code.",
+    "keyConcepts": [
+     "Corporate governance: the system of rules and practices by which a company is directed and controlled",
+     "King Code (King IV) sets out principles for good governance in South African companies",
+     "Key principles: accountability, fairness, transparency, responsibility",
+     "Role of the Board of Directors in overseeing management on behalf of shareholders",
+     "Role of independent auditors in providing assurance on financial statements",
+     "Consequences of poor corporate governance: fraud, financial collapse, loss of shareholder confidence"
+    ],
+    "workedExample": {
+     "question": "Explain why an independent external auditor is important for good corporate governance in a company.",
+     "steps": [
+      "1. Directors prepare the financial statements, but they have a personal interest in how the company looks.",
+      "2. An independent external auditor has no personal interest in the outcome and checks the statements objectively.",
+      "3. The auditor verifies that the financial statements fairly present the company's position in line with GAAP/IFRS.",
+      "4. This protects shareholders, lenders and the public from misleading or fraudulent reporting."
+     ],
+     "answer": "Independent auditors provide objective assurance that financial statements are fair and accurate, protecting shareholders and the public — a cornerstone of good corporate governance."
+    }
+   },
+   {
+    "topic": "Inventory Valuation: FIFO and Weighted Average",
+    "capsRef": "Grade 12 – FET Accounting: Inventory Valuation Methods",
+    "summary": "Valuing closing stock and cost of sales using the FIFO and weighted average cost methods.",
+    "keyConcepts": [
+     "FIFO (First-In-First-Out): assumes the oldest stock is sold first; closing stock is valued at the most recent purchase prices",
+     "Weighted average method: calculates an average cost per unit across all stock available during the period",
+     "Weighted average cost per unit = Total cost of stock available ÷ Total units available",
+     "Choice of method affects the value of closing stock and therefore gross profit",
+     "A business must apply its chosen method consistently from year to year (consistency principle)"
+    ],
+    "workedExample": {
+     "question": "A business had 100 units at R20 each (opening stock) and bought 100 more units at R24 each. Using the weighted average method, calculate the cost per unit.",
+     "steps": [
+      "1. Total cost of stock available = (100 × R20) + (100 × R24).",
+      "2. Total cost = R2 000 + R2 400 = R4 400.",
+      "3. Total units available = 100 + 100 = 200 units.",
+      "4. Weighted average cost per unit = R4 400 ÷ 200 = R22."
+     ],
+     "answer": "Weighted average cost per unit = R22."
+    }
+   }
+  ]
+ },
+ "Business Studies": {
+  "8": [
+   {
+    "topic": "Forms of Ownership",
+    "capsRef": "Grade 8 – EMS: The Economy (Forms of Ownership)",
+    "summary": "The basic types of business ownership in South Africa and their key characteristics.",
+    "keyConcepts": [
+     "Sole trader: one owner, unlimited liability, easy and cheap to start",
+     "Partnership: 2–20 partners sharing capital, profits and liability",
+     "Close corporation (CC): no new CCs may be formed since 2011, but existing ones may continue",
+     "Private company (Pty Ltd): limited liability, shares not offered to the public",
+     "Public company (Ltd): shares traded on the JSE, owned by shareholders",
+     "Co-operative: owned and controlled by its members for their mutual benefit"
+    ],
+    "workedExample": {
+     "question": "Sipho wants to start a small spaza shop on his own with minimal paperwork. Which form of ownership suits him best, and why?",
+     "steps": [
+      "1. Identify Sipho's needs: quick to start, low cost, full control.",
+      "2. A sole trader requires no registration with CIPC and the owner keeps all profits.",
+      "3. The main drawback is unlimited liability — Sipho is personally responsible for business debts.",
+      "4. Given the small scale and Sipho's wish for simplicity, a sole trader is the most suitable choice."
+     ],
+     "answer": "Sole trader — quick and cheap to establish, full control, though Sipho carries unlimited personal liability."
+    }
+   },
+   {
+    "topic": "The Production Process",
+    "capsRef": "Grade 8 – EMS: The Economy (Production)",
+    "summary": "How factors of production are combined to create goods and services that satisfy needs and wants.",
+    "keyConcepts": [
+     "Factors of production: land (natural resources), labour, capital, entrepreneurship",
+     "Production process: input → process → output",
+     "Primary sector: extracting raw materials (farming, mining, fishing)",
+     "Secondary sector: manufacturing raw materials into finished goods",
+     "Tertiary sector: providing services (retail, banking, transport, tourism)",
+     "Productivity: producing more output with the same or fewer inputs"
+    ],
+    "workedExample": {
+     "question": "A furniture factory buys timber, uses workers and machines to make chairs, then sells the chairs. Identify the input, process and output, and name the sector.",
+     "steps": [
+      "1. Input: timber, labour and machines (factors of production).",
+      "2. Process: cutting, assembling and finishing the timber into chairs.",
+      "3. Output: finished chairs ready for sale.",
+      "4. Sector: secondary sector, because raw material (timber) is manufactured into a finished product."
+     ],
+     "answer": "Input = timber/labour/machines; Process = manufacturing; Output = chairs; Sector = secondary."
+    }
+   },
+   {
+    "topic": "The Economic Problem and Circular Flow",
+    "capsRef": "Grade 8 – EMS: The Economy (Basic Economic Problem)",
+    "summary": "Scarcity forces households, businesses and government to make choices, illustrated by the circular flow of money.",
+    "keyConcepts": [
+     "The economic problem: unlimited needs and wants vs limited resources (scarcity)",
+     "Opportunity cost: the next-best alternative given up when a choice is made",
+     "Circular flow: money flows between households, businesses and government",
+     "Households supply factors of production to businesses and receive rent, wages, interest and profit in return",
+     "Businesses supply goods and services to households in exchange for spending",
+     "Government collects taxes and provides public goods and services"
+    ],
+    "workedExample": {
+     "question": "Explain how money flows between households and businesses in the circular flow model.",
+     "steps": [
+      "1. Households provide factors of production (land, labour, capital, entrepreneurship) to businesses.",
+      "2. Businesses pay households rent, wages, interest and profit for these factors.",
+      "3. Households use this income to buy goods and services from businesses.",
+      "4. This spending becomes income for businesses, and the cycle repeats."
+     ],
+     "answer": "Households supply factors of production to businesses in exchange for income, then spend that income on goods and services — creating a continuous circular flow of money."
+    }
+   },
+   {
+    "topic": "Introduction to Entrepreneurship",
+    "capsRef": "Grade 8 – EMS: Entrepreneurship",
+    "summary": "The characteristics of a successful entrepreneur and the role entrepreneurs play in the economy.",
+    "keyConcepts": [
+     "Entrepreneur: a person who identifies an opportunity and takes the risk of starting a business",
+     "Key characteristics: innovative, risk-taking, hard-working, self-disciplined, persistent",
+     "Entrepreneurs create jobs and contribute to economic growth",
+     "Difference between an entrepreneur (starts something new) and a manager (runs an existing operation)",
+     "Identifying a business opportunity: a need or gap in the market"
+    ],
+    "workedExample": {
+     "question": "Name and explain TWO characteristics an entrepreneur needs to succeed.",
+     "steps": [
+      "1. Risk-taking: entrepreneurs must be willing to invest time and money without a guaranteed return.",
+      "2. Innovative: entrepreneurs must find new or better ways of doing things to stand out from competitors."
+     ],
+     "answer": "Risk-taking (willingness to invest without certainty of success) and innovation (finding new ways to meet customer needs)."
+    }
+   }
+  ],
+  "9": [
+   {
+    "topic": "Sectors of the Economy",
+    "capsRef": "Grade 9 – EMS: The Economy (Sectors)",
+    "summary": "The primary, secondary and tertiary sectors, and how they are linked through the value chain.",
+    "keyConcepts": [
+     "Primary sector: extraction of raw materials directly from nature",
+     "Secondary sector: processing and manufacturing raw materials into finished products",
+     "Tertiary sector: providing services to support production and consumption",
+     "Quaternary sector (knowledge-based services: IT, research) is sometimes added",
+     "Interdependence: the secondary sector relies on the primary sector for raw materials, and the tertiary sector supports both",
+     "South Africa's economy: historically mining-driven, increasingly services-driven"
+    ],
+    "workedExample": {
+     "question": "A cotton farm sells cotton to a clothing factory, which sells T-shirts to a retail store. Identify the sector of each business in the chain.",
+     "steps": [
+      "1. Cotton farm: extracts raw cotton from the land — primary sector.",
+      "2. Clothing factory: manufactures cotton into T-shirts — secondary sector.",
+      "3. Retail store: sells the finished T-shirts to consumers — tertiary sector.",
+      "4. Each sector depends on the one before it to supply its inputs."
+     ],
+     "answer": "Cotton farm = primary; clothing factory = secondary; retail store = tertiary."
+    }
+   },
+   {
+    "topic": "The Entrepreneur and Business Opportunities",
+    "capsRef": "Grade 9 – EMS: Entrepreneurship",
+    "summary": "How entrepreneurs identify viable business opportunities and assess the risks and rewards involved.",
+    "keyConcepts": [
+     "A business opportunity arises from an unmet need, a problem to solve, or a gap in the market",
+     "SWOT analysis: Strengths, Weaknesses, Opportunities, Threats",
+     "Feasibility: whether an idea can realistically be turned into a profitable business",
+     "Risk vs reward: entrepreneurs must weigh potential losses against potential profit",
+     "Local SA examples: township entrepreneurs identifying gaps (e.g. data resellers, mobile car wash services)"
+    ],
+    "workedExample": {
+     "question": "Use a simple SWOT analysis to assess an idea: starting a mobile phone repair business near a busy taxi rank.",
+     "steps": [
+      "1. Strength: low overheads if run from a small stall; high foot traffic at the taxi rank.",
+      "2. Weakness: limited technical skill if the owner is self-taught; few tools at start-up.",
+      "3. Opportunity: many commuters need quick, affordable repairs; few formal competitors nearby.",
+      "4. Threat: established phone shops could undercut prices; theft risk at a busy rank."
+     ],
+     "answer": "The SWOT shows a viable opportunity (high foot traffic, low overheads) balanced against real risks (skills gap, competition, theft) that the entrepreneur must manage."
+    }
+   },
+   {
+    "topic": "Business Financial Literacy: Budgeting for a New Business",
+    "capsRef": "Grade 9 – EMS: Financial Literacy",
+    "summary": "Drawing up a start-up budget to estimate the costs and funding needed to launch a small business.",
+    "keyConcepts": [
+     "Start-up costs: once-off expenses needed before trading begins (equipment, registration, stock)",
+     "Operating costs: ongoing monthly expenses (rent, wages, electricity)",
+     "Sources of start-up capital: personal savings, loans, family contributions, grants",
+     "Break-even point: the level of sales where total income equals total costs",
+     "A simple budget compares expected income against expected expenses"
+    ],
+    "workedExample": {
+     "question": "Lerato needs R3 000 for equipment and R1 500 for stock to start a baking business. She has R2 000 savings. How much additional funding does she need?",
+     "steps": [
+      "1. Total start-up cost = Equipment + Stock.",
+      "2. Total start-up cost = R3 000 + R1 500 = R4 500.",
+      "3. Additional funding needed = Total cost − Savings.",
+      "4. Additional funding needed = R4 500 − R2 000 = R2 500."
+     ],
+     "answer": "Lerato needs an additional R2 500 in funding (e.g. from a loan or family contribution)."
+    }
+   },
+   {
+    "topic": "Forms of Ownership: Choosing the Right Structure",
+    "capsRef": "Grade 9 – EMS: The Economy (Forms of Ownership)",
+    "summary": "Comparing forms of ownership in more depth, including liability, capital requirements and continuity.",
+    "keyConcepts": [
+     "Liability: sole traders and partners have unlimited liability; company shareholders have limited liability",
+     "Continuity: companies continue to exist even if an owner dies or leaves (perpetual succession); sole traders do not",
+     "Capital-raising ability: public companies can raise large amounts of capital by selling shares on the JSE",
+     "Co-operatives: each member usually has one vote regardless of investment, promoting equal control",
+     "Registration: companies must register with the Companies and Intellectual Property Commission (CIPC)"
+    ],
+    "workedExample": {
+     "question": "Explain why a group of investors planning a large manufacturing plant would choose a public company rather than a partnership.",
+     "steps": [
+      "1. A large manufacturing plant needs significant start-up capital.",
+      "2. A public company can raise capital by issuing shares to the public via the JSE.",
+      "3. Shareholders have limited liability, reducing personal financial risk for investors.",
+      "4. The company has perpetual succession, so the business is not disrupted if an owner sells shares or dies."
+     ],
+     "answer": "A public company allows large-scale capital raising through share issues and limits investors' personal risk through limited liability — better suited to a capital-intensive venture than a partnership."
+    }
+   }
+  ],
+  "10": [
+   {
+    "topic": "Business Environments: Micro, Market and Macro",
+    "capsRef": "Grade 10 – Business Studies: Business Environments",
+    "summary": "The three levels of the business environment and the factors that influence a business from within and outside.",
+    "keyConcepts": [
+     "Micro-environment: factors a business can control (mission, resources, management)",
+     "Market environment: factors a business partially controls (customers, suppliers, competitors, intermediaries)",
+     "Macro-environment: factors a business cannot control (political, economic, social, technological, legal, environmental — PESTLE)",
+     "PESTLE analysis is used to scan the macro-environment systematically",
+     "Sectors of the economy: primary, secondary, tertiary and their interdependence"
+    ],
+    "workedExample": {
+     "question": "A bakery is affected by rising flour prices due to a drought, and also by a new local cupcake shop opening nearby. Classify each factor using the three environments.",
+     "steps": [
+      "1. Rising flour prices from a drought: an economic factor outside the business's control — macro-environment.",
+      "2. A new competing cupcake shop: directly affects competition the business faces — market environment.",
+      "3. The business cannot stop the drought, but it can choose how to respond (e.g. adjust prices, find new suppliers).",
+      "4. Classifying environments helps a business plan appropriate responses to each type of factor."
+     ],
+     "answer": "Drought/flour prices = macro-environment (economic factor); new cupcake shop = market environment (competition)."
+    }
+   },
+   {
+    "topic": "Business Operations: The Production Function",
+    "capsRef": "Grade 10 – Business Studies: Business Operations",
+    "summary": "How businesses plan and manage the production of goods and services efficiently.",
+    "keyConcepts": [
+     "Production methods: job, batch, mass and continuous (flow) production",
+     "Quality control: checking products against set standards during and after production",
+     "Productivity: output produced per unit of input (labour, time, capital)",
+     "Factors affecting productivity: training, technology, working conditions, motivation",
+     "Production planning: scheduling resources to meet demand without waste"
+    ],
+    "workedExample": {
+     "question": "A factory makes 5 000 identical plastic chairs per day using a continuous assembly line. Which production method is this, and why is it suitable?",
+     "steps": [
+      "1. Identify the key feature: large quantities of an identical, standardised product.",
+      "2. Continuous (flow) production is used for high-volume, standardised goods made non-stop on an assembly line.",
+      "3. This method lowers the cost per unit through economies of scale.",
+      "4. It is suitable because demand for plastic chairs is high and the product does not need customisation."
+     ],
+     "answer": "Continuous (flow) production — suited to high-volume, standardised goods where cost efficiency matters more than customisation."
+    }
+   },
+   {
+    "topic": "Business Roles: Professionalism and Ethics",
+    "capsRef": "Grade 10 – Business Studies: Business Roles",
+    "summary": "The difference between professionalism and ethical behaviour, and why both matter in the workplace.",
+    "keyConcepts": [
+     "Professionalism: competence, reliability, accountability and respect in the workplace",
+     "Business ethics: moral principles that guide right and wrong conduct in business",
+     "Examples of unethical behaviour: bribery, fraud, exploiting workers, false advertising",
+     "A code of conduct sets out expected standards of behaviour for employees",
+     "Consequences of unethical conduct: reputational damage, legal penalties, loss of customer trust"
+    ],
+    "workedExample": {
+     "question": "A sales employee tells a customer a product has a feature it does not have, to close the sale. Identify the ethical issue and explain the likely consequence.",
+     "steps": [
+      "1. The employee is making a false claim about the product — this is dishonest, unethical conduct.",
+      "2. It violates the principle of honesty expected of a professional employee.",
+      "3. The customer may discover the deception, leading to complaints, returns or legal action.",
+      "4. The business risks reputational damage and loss of customer trust beyond this one sale."
+     ],
+     "answer": "The employee acted unethically by misrepresenting the product; the likely consequence is loss of customer trust and damage to the business's reputation."
+    }
+   },
+   {
+    "topic": "Business Ventures: Forms of Ownership Revisited",
+    "capsRef": "Grade 10 – Business Studies: Business Ventures",
+    "summary": "A deeper FET-level study of forms of ownership, including formation requirements and suitability for different ventures.",
+    "keyConcepts": [
+     "Sole trader, partnership, private company, public company, co-operative — formation requirements for each",
+     "Memorandum of Incorporation (MOI): governs how a company is run",
+     "Partnership agreement: should cover profit-sharing, capital contributions and dispute resolution",
+     "Factors influencing choice of ownership: capital needed, liability, control, continuity, legal requirements",
+     "Public companies must comply with stricter reporting and disclosure rules than private companies"
+    ],
+    "workedExample": {
+     "question": "Two friends want to start a small accounting practice together. They want to share decision-making but limit paperwork. Recommend a suitable form of ownership and justify it.",
+     "steps": [
+      "1. They want shared control and minimal red tape, ruling out a public company (heavy compliance).",
+      "2. A partnership allows two or more owners to share capital, decision-making and profits.",
+      "3. A written partnership agreement should define each partner's role and profit share to prevent disputes.",
+      "4. The main risk is unlimited liability, which they must accept or mitigate through professional indemnity insurance."
+     ],
+     "answer": "A partnership — allows shared control and simple formation, provided a clear partnership agreement manages the risk of unlimited liability."
+    }
+   }
+  ],
+  "11": [
+   {
+    "topic": "Business Environments: PESTLE and Contemporary Issues",
+    "capsRef": "Grade 11 – Business Studies: Business Environments",
+    "summary": "Applying PESTLE analysis to real businesses and examining contemporary socio-economic issues affecting business.",
+    "keyConcepts": [
+     "PESTLE: Political, Economic, Social, Technological, Legal, Environmental factors",
+     "Contemporary issues: load shedding, inflation, unemployment, crime and their effect on business operations",
+     "Globalisation: increased trade and competition across borders affecting local businesses",
+     "Environmental sustainability: businesses adapting to climate change and resource scarcity",
+     "Strategies to respond to macro-environmental change: diversification, innovation, lobbying"
+    ],
+    "workedExample": {
+     "question": "Apply PESTLE to explain how load shedding affects a small bakery in South Africa, and suggest ONE strategy to respond.",
+     "steps": [
+      "1. Classify load shedding as a Political/Economic factor — caused by Eskom's capacity constraints, a macro-environment issue.",
+      "2. Effect: production stops during outages, stock (e.g. dough, baked goods) can spoil, and electricity costs rise with generator use.",
+      "3. This raises operating costs and may cause the bakery to miss delivery deadlines, harming customer relationships.",
+      "4. Strategy: invest in a generator or solar inverter system, or schedule baking around the load-shedding timetable to minimise disruption."
+     ],
+     "answer": "Load shedding is a macro-environment (political/economic) factor that disrupts production and raises costs; an inverter/generator or adjusted production schedule helps the bakery cope."
+    }
+   },
+   {
+    "topic": "Business Operations: Marketing Function",
+    "capsRef": "Grade 11 – Business Studies: Business Operations",
+    "summary": "The marketing mix and how businesses position products to meet customer needs profitably.",
+    "keyConcepts": [
+     "Marketing mix (4 Ps): Product, Price, Place, Promotion",
+     "Market segmentation: dividing customers into groups by age, income, location or behaviour",
+     "Pricing strategies: cost-plus pricing, competitive pricing, penetration pricing",
+     "Promotion methods: advertising, sales promotions, public relations, personal selling",
+     "Distribution channels: direct (business to consumer) vs indirect (via wholesalers/retailers)"
+    ],
+    "workedExample": {
+     "question": "A new energy drink brand wants to enter a market dominated by two big competitors. Recommend a pricing strategy and justify it using the marketing mix.",
+     "steps": [
+      "1. The brand needs to attract price-sensitive customers away from established competitors.",
+      "2. Penetration pricing — setting an initially low price to gain market share quickly — suits a new entrant.",
+      "3. This must be supported by the Promotion element: sampling campaigns and social media advertising to build awareness fast.",
+      "4. Once a customer base is established, price can be gradually increased toward competitive levels."
+     ],
+     "answer": "Penetration pricing, supported by strong promotional activity, helps a new entrant build market share quickly against established competitors."
+    }
+   },
+   {
+    "topic": "Business Roles: Teams, Conflict and Creative Thinking",
+    "capsRef": "Grade 11 – Business Studies: Business Roles",
+    "summary": "How effective teams function, how workplace conflict arises and is resolved, and the value of creative problem-solving.",
+    "keyConcepts": [
+     "Characteristics of an effective team: shared goals, clear roles, trust, open communication",
+     "Causes of workplace conflict: poor communication, competition for resources, differing values",
+     "Conflict-resolution steps: identify the issue, listen to all sides, negotiate, agree on a solution",
+     "Creative thinking techniques: brainstorming, mind mapping, SCAMPER",
+     "Role of the CCMA (Commission for Conciliation, Mediation and Arbitration) in resolving labour disputes"
+    ],
+    "workedExample": {
+     "question": "Two employees disagree over how to divide commission on a joint sale, and the dispute is affecting team morale. Outline the steps a manager should follow to resolve it.",
+     "steps": [
+      "1. Identify the issue clearly: disagreement over commission split on a specific sale.",
+      "2. Meet with both employees separately first, then together, to hear each side without interruption.",
+      "3. Refer to any existing company policy on shared sales/commission as an objective reference point.",
+      "4. Negotiate a fair resolution both parties accept, and document the agreement to prevent future disputes.",
+      "5. If unresolved internally, either party may escalate to the CCMA for conciliation."
+     ],
+     "answer": "The manager should identify the issue, hear both sides, apply company policy, negotiate a documented resolution, and escalate to the CCMA only if internal resolution fails."
+    }
+   },
+   {
+    "topic": "Business Ventures: Investment — Securities and Insurance",
+    "capsRef": "Grade 11 – Business Studies: Business Ventures",
+    "summary": "How businesses and individuals grow and protect wealth through investment in securities and insurance.",
+    "keyConcepts": [
+     "Securities: shares (equity) and bonds/debentures (debt instruments) traded on the JSE",
+     "Shares: ordinary shares (voting rights, variable dividend) vs preference shares (fixed dividend, priority on liquidation)",
+     "Risk vs return: shares offer higher potential return but higher risk than bonds",
+     "Insurance principle: pooling risk — many pay premiums so the few who suffer a loss are compensated",
+     "Types of business insurance: fire, theft, liability, business interruption",
+     "Diversification: spreading investment across different assets to reduce overall risk"
+    ],
+    "workedExample": {
+     "question": "Explain why a business owner would take out business interruption insurance, using an example.",
+     "steps": [
+      "1. Business interruption insurance compensates for lost income if a business cannot trade due to an insured event (e.g. fire).",
+      "2. Example: a restaurant damaged by fire cannot trade for three months while repairs are completed.",
+      "3. Without this cover, the owner would still need to pay rent and staff costs with no income coming in.",
+      "4. The insurance payout replaces the lost income, helping the business survive until it reopens."
+     ],
+     "answer": "Business interruption insurance protects income during a forced closure (e.g. after a fire), allowing the business to cover costs and survive until normal trading resumes."
+    }
+   }
+  ],
+  "12": [
+   {
+    "topic": "Business Environments: Recent Legislation and BBBEE",
+    "capsRef": "Grade 12 – Business Studies: Business Environments",
+    "summary": "How recent legislation, including BBBEE, shapes the South African business environment and promotes economic transformation.",
+    "keyConcepts": [
+     "Broad-Based Black Economic Empowerment (BBBEE): redresses past economic inequality",
+     "BBBEE scorecard elements: ownership, management control, skills development, enterprise and supplier development, socio-economic development",
+     "BBBEE compliance levels affect a company's ability to win government and corporate tenders",
+     "Consumer Protection Act (CPA): protects consumer rights against unfair business practices",
+     "National Credit Act (NCA): regulates responsible lending and protects borrowers",
+     "Impact of legislation on business: compliance costs, reporting obligations, competitive positioning"
+    ],
+    "workedExample": {
+     "question": "Explain TWO ways a company can improve its BBBEE scorecard rating to qualify for government tenders.",
+     "steps": [
+      "1. Ownership: sell a percentage of company shares to Black South Africans, increasing Black ownership.",
+      "2. Skills development: invest in training programmes for Black employees, improving the skills development score.",
+      "3. A higher BBBEE level increases the company's competitiveness when bidding for government and corporate contracts.",
+      "4. Other elements (management control, enterprise/supplier development, socio-economic development) can be improved similarly."
+     ],
+     "answer": "Increasing Black ownership (selling shares) and investing in skills development for Black employees both raise the BBBEE score and improve tender competitiveness."
+    }
+   },
+   {
+    "topic": "Business Operations: Labour Legislation and Human Resources",
+    "capsRef": "Grade 12 – Business Studies: Business Operations",
+    "summary": "The South African labour laws that govern recruitment, employment contracts and fair treatment of workers.",
+    "keyConcepts": [
+     "Labour Relations Act (LRA): governs collective bargaining, strikes, lockouts and unfair dismissal",
+     "Basic Conditions of Employment Act (BCEA): sets minimum standards — working hours, leave, notice periods",
+     "Employment Equity Act (EEA): prohibits unfair discrimination and promotes affirmative action",
+     "Skills Development Act: promotes workplace training through SETAs and skills levies",
+     "Recruitment process: job analysis, advertising, shortlisting, interviewing, selection",
+     "Fair dismissal requires a valid reason (misconduct, incapacity or operational requirements) and a fair procedure"
+    ],
+    "workedExample": {
+     "question": "An employer dismisses an employee for poor performance without any warnings or a hearing. Identify which Act has been violated and explain why.",
+     "steps": [
+      "1. The Labour Relations Act (LRA) requires dismissals to be both substantively and procedurally fair.",
+      "2. Substantive fairness: poor performance alone may justify dismissal only after the employee was given a fair chance to improve.",
+      "3. Procedural fairness: the employer must give warnings, allow the employee to respond, and hold a disciplinary hearing.",
+      "4. Since no warnings or hearing took place, the dismissal is both substantively questionable and procedurally unfair under the LRA."
+     ],
+     "answer": "The Labour Relations Act (LRA) has been violated — the dismissal lacked procedural fairness because no warnings or hearing were given before termination."
+    }
+   },
+   {
+    "topic": "Business Roles: Total Quality Management (TQM)",
+    "capsRef": "Grade 12 – Business Studies: Business Roles",
+    "summary": "Applying Total Quality Management principles to continuously improve products, processes and customer satisfaction.",
+    "keyConcepts": [
+     "TQM: a management approach focused on long-term success through customer satisfaction and continuous improvement",
+     "Key TQM principles: customer focus, total employee involvement, process-centred approach, continuous improvement (Kaizen)",
+     "Quality circles: small employee groups that meet regularly to identify and solve quality problems",
+     "Benchmarking: comparing business processes against industry best practice",
+     "Benefits of TQM: reduced waste, improved customer loyalty, increased competitiveness"
+    ],
+    "workedExample": {
+     "question": "A clothing manufacturer has a high rate of customer returns due to faulty stitching. Recommend how TQM principles could address this problem.",
+     "steps": [
+      "1. Apply continuous improvement (Kaizen): regularly review the stitching process to find and fix the root cause of defects.",
+      "2. Total employee involvement: train machine operators and involve them in identifying quality issues on the line, since they are closest to the problem.",
+      "3. Introduce quality circles where production staff meet weekly to discuss recurring stitching faults and propose solutions.",
+      "4. Benchmark against competitors' defect rates to set a realistic quality improvement target."
+     ],
+     "answer": "Applying Kaizen, employee involvement and quality circles allows the manufacturer to identify the root cause of stitching faults and continuously reduce the return rate."
+    }
+   },
+   {
+    "topic": "Business Ventures: Investment Decisions and Presentations",
+    "capsRef": "Grade 12 – Business Studies: Business Ventures",
+    "summary": "Evaluating investment options for a growing business and presenting business information professionally and persuasively.",
+    "keyConcepts": [
+     "Investment options: shares, unit trusts, fixed deposits, property, retirement annuities",
+     "Factors to consider when investing: risk, return, liquidity, time horizon, diversification",
+     "JSE (Johannesburg Stock Exchange): South Africa's main platform for trading listed company shares",
+     "Compound interest grows investment value faster than simple interest over time",
+     "Effective business presentations: clear structure, visual aids, audience awareness, confident delivery",
+     "Leadership and management styles: autocratic, democratic, laissez-faire — matching style to context"
+    ],
+    "workedExample": {
+     "question": "A business has R100 000 in surplus cash to invest for 5 years and wants a balance of growth and reasonable safety. Recommend a suitable investment option and justify it.",
+     "steps": [
+      "1. A 5-year horizon allows for some risk-taking since the funds are not needed immediately.",
+      "2. Unit trusts, which pool money to invest across many shares and bonds, offer diversification and reduce single-share risk.",
+      "3. Compared to a fixed deposit (lower but guaranteed return) or direct shares in one company (higher risk), a unit trust balances growth potential with reduced risk through diversification.",
+      "4. The business should also keep some funds liquid in case of unexpected operational needs."
+     ],
+     "answer": "A diversified unit trust over the 5-year period balances growth potential with reduced risk, better suiting the business's goals than a single share or a low-growth fixed deposit alone."
+    }
+   }
+  ]
+ }
+}

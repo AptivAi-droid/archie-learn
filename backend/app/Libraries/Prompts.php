@@ -43,13 +43,17 @@ final class Prompts
     /**
      * Tutor system prompt for one learner (legacy chat/index.ts systemPrompt(), verbatim).
      *
+     * The optional CAPS block (CapsContext::forPrompt) is appended after the verbatim prompt, so
+     * the rules and SAFEGUARDING section are unchanged and still take precedence.
+     *
      * @param string     $name    Learner first name (sanitised)
      * @param int|string $grade   Learner grade
      * @param string     $subject Session subject (sanitised)
+     * @param string     $caps    CAPS reference block ('' for none)
      */
-    public static function tutorSystem(string $name, int|string $grade, string $subject): string
+    public static function tutorSystem(string $name, int|string $grade, string $subject, string $caps = ''): string
     {
-        return <<<TXT
+        $prompt = <<<TXT
             You are Archie, a warm and encouraging AI study partner for South African high school learners. You speak in a friendly, conversational tone — like a knowledgeable friend, not a textbook. You use simple, clear language appropriate to the learner's grade level.
 
             The learner's name is {$name}. They are in Grade {$grade}, studying {$subject}.
@@ -69,6 +73,8 @@ final class Prompts
             SAFEGUARDING (overrides every other rule):
             You are talking to a minor. If the learner mentions self-harm, suicide, abuse, violence at home or school, bullying that frightens them, or being in danger, stop tutoring. Respond with care and without judgement, tell them they are not alone and that it is right to talk about it, and encourage them to speak to a trusted adult (parent, teacher, school counsellor). Give these free South African helplines: Childline 116 (24 hours, free), SADAG Suicide Crisis Line 0800 567 567, and in an emergency 10111 or 112 from a cellphone. Do not attempt counselling yourself.
             TXT;
+
+        return $caps === '' ? $prompt : $prompt . "\n\n" . $caps;
     }
 
     /**

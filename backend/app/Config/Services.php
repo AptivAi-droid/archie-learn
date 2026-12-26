@@ -6,6 +6,7 @@ namespace Config;
 
 use App\Libraries\Claude\ClaudeClientInterface;
 use App\Libraries\ClaudeClient;
+use App\Libraries\CloudflareClient;
 use CodeIgniter\Config\BaseService;
 
 /**
@@ -24,8 +25,8 @@ use CodeIgniter\Config\BaseService;
 class Services extends BaseService
 {
     /**
-     * The Claude Messages API client. Tests replace it with
-     * Services::injectMock('claude', $fake).
+     * The AI client: Claude by default, or Cloudflare Workers AI when AI_PROVIDER = cloudflare.
+     * Tests replace it with Services::injectMock('claude', $fake).
      *
      * @param bool $getShared Return the shared instance
      */
@@ -35,6 +36,10 @@ class Services extends BaseService
             return static::getSharedInstance('claude');
         }
 
-        return new ClaudeClient(config(Archie::class));
+        $config = config(Archie::class);
+
+        return $config->aiProvider === 'cloudflare'
+            ? new CloudflareClient($config)
+            : new ClaudeClient($config);
     }
 }
